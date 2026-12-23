@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-70",
+  "year": 1402,
+  "number": 70,
+  "subject": "هوش مصنوعی",
+  "topic": "منطق مرتبه اول",
+  "text": "جهت استفاده از روش تجزیه در منطق مرتبه اول، جمله منطقی $\\forall x(\\exists yG(x)\\Rightarrow H(x,y))\\lor(\neg\\forall yF(x,y))$ به کدام جمله زیر باید تبدیل شود؟",
+  "options": [
+    "$\neg G(x)\\lor H(x,f(x))\\lor\neg F(x,f(x))$",
+    "$\neg G(x)\\lor H(x,f(x))\\lor\neg F(x,g(x))$",
+    "$G(x)\\lor\neg H(x,f(x))\\lor\neg F(x,g(x))$",
+    "$(G(x)\\Rightarrow H(x,f(x)))\\lor\neg F(x,f(x))$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

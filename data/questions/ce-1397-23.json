@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-23",
+  "year": 1397,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following titles is most appropriate for this passage?",
+  "options": [
+    "DevOps: A Brief History",
+    "DevOps: Capabilities and Limitations",
+    "DevOps: Why Is It Considered Harmful?",
+    "DevOps: A Total Solution for All Your problems"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-3"
+}

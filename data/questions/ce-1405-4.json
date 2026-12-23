@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-4",
+  "year": 1405,
+  "number": 4,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "A defining ………… of online art is that it can be seen anywhere by anyone with an Internet-connected computer.",
+  "options": [
+    "characteristic",
+    "inspiration",
+    "spectator",
+    "artifact"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

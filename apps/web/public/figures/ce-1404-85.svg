@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="205" viewBox="0 0 442 205" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>انتخاب S1 و S0 بین b، صفر، یک و نقیض b. ورودی‌های تمام‌افزا خروجی مالتی‌پلکسر، a و نقلی ورودی هستند.</title>
+<rect x="103" y="45" width="95" height="134" fill="white"/>
+<text x="150.5" y="118.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">MUX</text>
+<rect x="302" y="56" width="89" height="87" fill="white"/>
+<text x="346.5" y="105.5" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">FAᵢ</text>
+<text x="41" y="70" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">bᵢ</text>
+<text x="117" y="70" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">0</text>
+<path d="M55 65H103" />
+<text x="41" y="101" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">0</text>
+<text x="117" y="101" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M55 96H103" />
+<text x="41" y="132" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<text x="117" y="132" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">2</text>
+<path d="M55 127H103" />
+<text x="41" y="163" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">b̅ᵢ</text>
+<text x="117" y="163" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">3</text>
+<path d="M55 158H103" />
+<path d="M130 27V45M168 27V45M198 112H302M256 79H302M347 28V56M347 143V172M391 98H431" />
+<text x="130" y="21" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">S₁</text>
+<text x="168" y="21" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">S₀</text>
+<text x="244" y="84" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">aᵢ</text>
+<text x="347" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Cᵢ</text>
+<text x="347" y="190" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Cᵢ₊₁</text>
+</svg>

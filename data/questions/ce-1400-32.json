@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-32",
+  "year": 1400,
+  "number": 32,
+  "subject": "ریاضی عمومی",
+  "topic": "مشتق جزئی",
+  "text": "اگر $z=x^n e^{y^2/x}$ باشد، برای کدام مقدار $n$، تساوی $\\frac1{4y^3}\\frac{\\partial}{\\partial y}\\left(-y^3\\frac{\\partial z}{\\partial y}\\right)=\\frac{\\partial z}{\\partial x}$ برقرار است؟",
+  "options": [
+    "$2$",
+    "$\\frac12$",
+    "$-\\frac12$",
+    "$-2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

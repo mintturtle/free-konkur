@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-8",
+  "number": 8,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Attention is essential in achieving anything. If you can’t pay attention, you can’t get the job ………….",
+  "options": [
+    "taken",
+    "made",
+    "tried",
+    "done"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

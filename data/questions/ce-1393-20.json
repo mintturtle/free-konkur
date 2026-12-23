@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-20",
+  "year": 1393,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined term “Autonomous” in the provided text means:",
+  "options": [
+    "Independent",
+    "Automatic",
+    "Autonomic",
+    "Driven"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-1"
+}

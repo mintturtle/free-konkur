@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-27",
+  "year": 1396,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “it” in Paragraph 1 refers to __________.",
+  "options": [
+    "fields",
+    "computers",
+    "computer science",
+    "computer graphics"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-3"
+}

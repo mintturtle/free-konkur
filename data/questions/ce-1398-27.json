@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-27",
+  "year": 1398,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following has NOT been mentioned as a benefit of SOLID?",
+  "options": [
+    "Increased robustness",
+    "Increased maintainability",
+    "Increased flexibility",
+    "Increased comprehensibility"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-3"
+}

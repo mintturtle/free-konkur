@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-14",
+  "year": 1390,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "a population estimating",
+    "a population estimated",
+    "an estimated population",
+    "estimated a population"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-0"
+}

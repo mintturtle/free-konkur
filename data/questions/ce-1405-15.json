@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-15",
+  "year": 1405,
+  "number": 15,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following is true?",
+  "options": [
+    "It is difficult now to evaluate how much management research has employed the potentials offered by AI algorithms.",
+    "Our understanding of the use of AI algorithms is currently limited, primarily because of a lack of AI-related literature.",
+    "Current evaluations show that there are no optimistic prospects regarding the application of AI in business research.",
+    "A comprehensive overview of present trends and future possibilities in applied AI is currently made available."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-15"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-12",
+  "year": 1399,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "to endure",
+    "they endure",
+    "by enduring",
+    "endure"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-0"
+}

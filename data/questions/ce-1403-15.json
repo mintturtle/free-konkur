@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-15",
+  "year": 1403,
+  "number": 15,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following statements is true?",
+  "options": [
+    "Few among the audience agreed that Dr. Cohen’s report was interesting.",
+    "It is possible that the community of computer scientists will soon agree on an “official” definition of the virus.",
+    "One security director from a major multinational corporation dismissed Dr. Cohen’s research as something not very serious.",
+    "National Computer Security Conference was sponsored by IFIP Technical Committee 11 responsible for information processing security."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-1"
+}

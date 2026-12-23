@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-30",
+  "year": 1399,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In paragraph 2, the author mentions “random interpersonal interactions” as ______.",
+  "options": [
+    "a reason why new types of questionnaires are needed for studying social networks",
+    "an example of the unpredictability of social networks",
+    "a new and sophisticated feature in social networks",
+    "what dynamic network structures include"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-3"
+}

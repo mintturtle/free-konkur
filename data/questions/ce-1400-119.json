@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-119",
+  "year": 1400,
+  "number": 119,
+  "subject": "پایگاه داده",
+  "topic": "جبر رابطه‌ای",
+  "text": "شمای رابطه‌ای زیر، پایگاه داده مؤسسات آموزش هنر است. در این پایگاه داده اسامی هنرجویانی که در هر مؤسسه عضو هستند ذخیره شده است. جدول هنرهای مورد علاقه نام رشته‌های هنری مورد علاقه هر هنرجو را نشان می‌دهد. جدول دوره‌های هنری نشان می‌دهد در هر مؤسسه چه رشته‌های هنری‌ای ارائه می‌شود.\nStudent(SID, Name)\nInstitute(IID, IName, IAddress)\nMembership(SID, IID)\nFavoriteField(SID, Field)\nOfferedField(IID, Field)\nکدام جبر رابطه‌ای لیست تمام هنرجوها را می‌دهد که فقط در مؤسسه‌هایی عضو هستند که هیچ رشته هنری خارج از علاقه‌مندی آن‌ها را ارائه نمی‌دهند؟",
+  "options": [
+    "$\\pi_{SID}(\\mathrm{FavoriteField}\\bowtie\\mathrm{Membership}\\bowtie\\mathrm{OfferedField})$",
+    "$\\pi_{SID}(\\mathrm{Membership})-\\pi_{SID}(\\mathrm{FavoriteField}\\bowtie\\mathrm{Membership}\\bowtie\\mathrm{OfferedField})$",
+    "$\\pi_{SID}(\\mathrm{Membership})-\\pi_{SID}(\\mathrm{Membership}-\\pi_{SID,IID}(\\mathrm{FavoriteField}\\bowtie\\mathrm{OfferedField}))$",
+    "$\\pi_{SID}(\\mathrm{Membership})-\\pi_{SID}[\\pi_{SID,Field}(\\mathrm{Membership}\\bowtie\\mathrm{OfferedField})-\\mathrm{FavoriteField}]$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

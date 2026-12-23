@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-21",
+  "year": 1405,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is NOT mentioned with reference to the Von Neumann architecture in paragraph 1?",
+  "options": [
+    "A limitation observed in its function",
+    "A development associated with it",
+    "One of the features that it enjoys",
+    "The century when it was designed"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-25"
+}

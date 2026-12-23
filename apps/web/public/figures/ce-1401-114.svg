@@ -1,0 +1,101 @@
+<svg width="685pt" height="137pt"
+ viewBox="0.00 0.00 684.57 137.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 133)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-133 680.57,-133 680.57,4 -4,4"/>
+<!-- VLAN1 -->
+<g id="node1" class="node">
+<title>VLAN1</title>
+<ellipse fill="none" stroke="black" cx="42.9" cy="-111" rx="42.79" ry="18"/>
+<text text-anchor="middle" x="42.9" y="-107.3" font-family="Times,serif" font-size="14.00">VLAN1</text>
+</g>
+<!-- S1 -->
+<g id="node2" class="node">
+<title>S1</title>
+<ellipse fill="none" stroke="black" cx="165.69" cy="-84" rx="27" ry="18"/>
+<text text-anchor="middle" x="165.69" y="-80.3" font-family="Times,serif" font-size="14.00">S1</text>
+</g>
+<!-- VLAN1&#45;&#45;S1 -->
+<g id="edge1" class="edge">
+<title>VLAN1&#45;&#45;S1</title>
+<path fill="none" stroke="black" d="M81.12,-102.68C100.26,-98.4 123.04,-93.31 139.99,-89.52"/>
+</g>
+<!-- S2 -->
+<g id="node5" class="node">
+<title>S2</title>
+<ellipse fill="none" stroke="black" cx="272.58" cy="-55" rx="27" ry="18"/>
+<text text-anchor="middle" x="272.58" y="-51.3" font-family="Times,serif" font-size="14.00">S2</text>
+</g>
+<!-- S1&#45;&#45;S2 -->
+<g id="edge5" class="edge">
+<title>S1&#45;&#45;S2</title>
+<path fill="none" stroke="black" d="M191.02,-77.27C207.96,-72.59 230.47,-66.37 247.39,-61.69"/>
+</g>
+<!-- S3 -->
+<g id="node6" class="node">
+<title>S3</title>
+<ellipse fill="none" stroke="black" cx="363.58" cy="-55" rx="27" ry="18"/>
+<text text-anchor="middle" x="363.58" y="-51.3" font-family="Times,serif" font-size="14.00">S3</text>
+</g>
+<!-- S1&#45;&#45;S3 -->
+<g id="edge6" class="edge">
+<title>S1&#45;&#45;S3</title>
+<path fill="none" stroke="black" d="M192.5,-86.54C219.52,-88.52 263.02,-89.79 299.58,-82 314.48,-78.83 330.23,-72.08 342.26,-66.12"/>
+</g>
+<!-- VLAN2 -->
+<g id="node3" class="node">
+<title>VLAN2</title>
+<ellipse fill="none" stroke="black" cx="42.9" cy="-57" rx="42.79" ry="18"/>
+<text text-anchor="middle" x="42.9" y="-53.3" font-family="Times,serif" font-size="14.00">VLAN2</text>
+</g>
+<!-- VLAN2&#45;&#45;S1 -->
+<g id="edge2" class="edge">
+<title>VLAN2&#45;&#45;S1</title>
+<path fill="none" stroke="black" d="M81.12,-65.32C100.26,-69.6 123.04,-74.69 139.99,-78.48"/>
+</g>
+<!-- VLAN3 -->
+<g id="node4" class="node">
+<title>VLAN3</title>
+<ellipse fill="none" stroke="black" cx="165.69" cy="-18" rx="42.79" ry="18"/>
+<text text-anchor="middle" x="165.69" y="-14.3" font-family="Times,serif" font-size="14.00">VLAN3</text>
+</g>
+<!-- VLAN3&#45;&#45;S2 -->
+<g id="edge3" class="edge">
+<title>VLAN3&#45;&#45;S2</title>
+<path fill="none" stroke="black" d="M199.02,-29.4C214.91,-35.01 233.71,-41.64 248.19,-46.75"/>
+</g>
+<!-- VLAN3&#45;&#45;S3 -->
+<g id="edge4" class="edge">
+<title>VLAN3&#45;&#45;S3</title>
+<path fill="none" stroke="black" d="M208.84,-17.65C235.25,-18.29 269.81,-20.71 299.58,-28 314.26,-31.59 329.88,-38.27 341.9,-44.08"/>
+</g>
+<!-- S2&#45;&#45;S3 -->
+<g id="edge7" class="edge">
+<title>S2&#45;&#45;S3</title>
+<path fill="none" stroke="black" d="M299.81,-55C311.39,-55 324.98,-55 336.55,-55"/>
+</g>
+<!-- Router -->
+<g id="node7" class="node">
+<title>Router</title>
+<ellipse fill="none" stroke="black" cx="499.83" cy="-55" rx="42.49" ry="18"/>
+<text text-anchor="middle" x="499.83" y="-51.3" font-family="Times,serif" font-size="14.00">Router</text>
+</g>
+<!-- S3&#45;&#45;Router -->
+<g id="edge8" class="edge">
+<title>S3&#45;&#45;Router</title>
+<path fill="none" stroke="black" d="M390.79,-55C409.71,-55 435.65,-55 457.37,-55"/>
+<text text-anchor="middle" x="424.08" y="-58.8" font-family="Times,serif" font-size="14.00">رابط ۱</text>
+</g>
+<!-- Internet -->
+<g id="node8" class="node">
+<title>Internet</title>
+<ellipse fill="none" stroke="black" cx="627.82" cy="-55" rx="48.99" ry="18"/>
+<text text-anchor="middle" x="627.82" y="-51.3" font-family="Times,serif" font-size="14.00">Internet</text>
+</g>
+<!-- Router&#45;&#45;Internet -->
+<g id="edge9" class="edge">
+<title>Router&#45;&#45;Internet</title>
+<path fill="none" stroke="black" d="M542.09,-55C553.86,-55 566.78,-55 578.91,-55"/>
+</g>
+</g>
+</svg>

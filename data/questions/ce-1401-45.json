@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-45",
+  "year": 1401,
+  "number": 45,
+  "subject": "ریاضیات گسسته",
+  "topic": "ترکیبیات و منطق",
+  "text": "کدام‌یک از هم‌ارزی‌های منطقی زیر (به‌ترتیب الف و ب) همیشه برقرار است؟ الف) $\\neg(\\exists x[P(x)\\land Q(x)])\\equiv\\forall x[P(x)\\to\\neg Q(x)]$؛ ب) $((p\\to q)\\land((q\\land r)\\to s)\\land r)\\to(p\\to s)\\equiv\\mathrm{True}$",
+  "options": [
+    "درست، درست",
+    "نادرست، درست",
+    "درست، نادرست",
+    "نادرست، نادرست"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

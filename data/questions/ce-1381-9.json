@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-9",
+  "year": 1381,
+  "number": 9,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The two dimensions of software acquisition problem are the ...... .",
+  "options": [
+    "internal resources and the external providers",
+    "task management and the new field of data support",
+    "custom development and the package based development",
+    "use of acquisition approach and the resource for completing"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-3"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-26",
+  "year": 1394,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided passage, which of the following statements is correct:",
+  "options": [
+    "Scalable and efficient big data computing services is one of the main challenges of BigData domain.",
+    "Well-defined domain-specific big data knowledge engineering and analytic intelligence are currently in place.",
+    "Super computers with blazing speed are already in place for big data infrastructures to support with high-quality big data DB technologies and tools.",
+    "Various big data banks and resources with quality data collection, validation, evaluation and certification methods and standards are only required for hospitals /and e-health applications."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-10",
+  "number": 10,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The strength of the United Nations is dependent upon the ………… of its member countries.",
+  "options": [
+    "encounter",
+    "assumption",
+    "cooperation",
+    "urgency"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

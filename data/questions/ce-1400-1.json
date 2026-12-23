@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-1",
+  "number": 1,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "During the ………… between arriving at the airport and boarding the plane, we’ll probably do a bit of window shopping.",
+  "options": [
+    "interval",
+    "intervention",
+    "imbalance",
+    "inconsistency"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

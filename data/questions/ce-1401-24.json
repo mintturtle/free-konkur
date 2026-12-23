@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-24",
+  "year": 1401,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Statistical approach, as stated in the passage, ----------.",
+  "options": [
+    "reconstructs the original sector by locating the bits",
+    "is a reliable and trustful way to back up data",
+    "is a tool optimizing the results of bad sector recovery",
+    "represents a claim that its authenticity has not been proven"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-2"
+}

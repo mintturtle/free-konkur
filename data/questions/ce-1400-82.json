@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-82",
+  "year": 1400,
+  "number": 82,
+  "subject": "مدار منطقی",
+  "topic": "ساده‌سازی منطقی",
+  "text": "تعداد Essential Prime Implicant (EPI)ها در تابع زیر برابر کدام گزینه است؟ $f(a,b,c,d)=\\sum m(0,1,4,5,10,15)+d(7,14)$",
+  "options": [
+    "۲",
+    "۳",
+    "۴",
+    "۵"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-82",
+  "year": 1401,
+  "number": 82,
+  "subject": "مدار منطقی",
+  "topic": "مدارهای ترکیبی و ترتیبی",
+  "text": "کد وریلاگ زیر توصیف‌کنندهٔ یک توالی شمارش با چه تعداد سیکل ساعت تکرار است؟ علامت ^ نشان‌دهندهٔ XOR است. $ \\begin{array}{l}\\texttt{module func(R,L,clk,Q);}\\\\\\texttt{input [0:2] R;}\\\\\\texttt{input L,clk;}\\\\\\texttt{output reg [0:2] Q;}\\\\\\texttt{always @(posedge clk)}\\\\\\texttt{if (L) Q <= R;}\\\\\\texttt{else Q <= \\{Q[2], Q[0] \\textasciicircum{} Q[2], Q[1]\\};}\\\\\\texttt{endmodule}\\end{array}$",
+  "options": [
+    "۸",
+    "۷",
+    "۶",
+    "۵"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-22",
+  "year": 1394,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The term “intervene” underlined in the provided passage means:",
+  "options": [
+    "to interpose and become a party to a legal action between others",
+    "to preface and serve as an introduction to",
+    "to prevent and impede from happening",
+    "to precede and exist before"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-2"
+}

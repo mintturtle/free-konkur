@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-27",
+  "year": 1405,
+  "number": 27,
+  "subject": "ریاضی عمومی",
+  "topic": "پیوستگی",
+  "text": "فرض کنید $f(x)=[x]+(x-[x])^2$. مجموعه نقاط ناپیوستگی تابع f کدام است؟",
+  "options": [
+    "$\\varnothing$",
+    "$\\mathbb Z$",
+    "$\\mathbb R-\\mathbb Q$",
+    "$\\mathbb R-\\mathbb Z$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

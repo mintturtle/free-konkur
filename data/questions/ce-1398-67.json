@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-67",
+  "year": 1398,
+  "number": 67,
+  "subject": "مدار منطقی",
+  "topic": "مدار ترتیبی",
+  "text": "در توصیف زیر، کدام مورد درست است؟ (هر دو کد یک مدار را توصیف می‌کنند.)\n```verilog\nmodule DQ(Q,D,M,N);\n  output Q;\n  input D,M,N;\n  reg Q;\n  always @(posedge M or negedge N)\n    if (N == 0) Q = 1'b0;\n    else Q = D;\nendmodule\n```\n```vhdl\narchitecture ARCH of DQ is\nbegin\n  process(M,N)\n  begin\n    if N = '0' then\n      Q <= '0';\n    elsif rising_edge(M) then\n      Q <= D;\n    end if;\n  end process;\nend ARCH;\n```",
+  "options": [
+    "توصیف یک فلیپ‌فلاپ است. M کلاک و N بازنشانی ناهمگام است.",
+    "توصیف یک فلیپ‌فلاپ است. M کلاک و N بازنشانی همگام است.",
+    "توصیف یک لچ است. M فعال‌ساز و N بازنشانی ناهمگام است.",
+    "توصیف یک لچ است. M فعال‌ساز و N بازنشانی همگام است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-118",
+  "year": 1400,
+  "number": 118,
+  "subject": "پایگاه داده",
+  "topic": "SQL",
+  "text": "شمای پایگاه داده زیر را در نظر بگیرید:\nمی‌خواهیم sid دانشجویانی را پیدا کنیم که هم در درس Database و هم در درس Math ثبت‌نام کرده‌اند. کدام پرس‌وجوی SQL برای این منظور مناسب است؟",
+  "options": [
+    "فقط I",
+    "فقط II",
+    "فقط I و II",
+    "I و II و III"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "code": "Student(sid, sname, age)\nCourse(cid, cname, credits)\nTakes(sid, cid, grade)\n\nI. SELECT T1.sid\nFROM Course C1, Takes T1\nWHERE C1.cid = T1.cid AND C1.cname = 'Database'\nINTERSECT\nSELECT T2.sid\nFROM Course C2, Takes T2\nWHERE C2.cid = T2.cid AND C2.cname = 'Math'\n\nII. SELECT T1.sid\nFROM Course C1, Takes T1\nWHERE C1.cid = T1.cid AND C1.cname = 'Database'\nAND T1.sid IN (SELECT T2.sid\nFROM Course C2, Takes T2\nWHERE C2.cid = T2.cid AND C2.cname = 'Math')\n\nIII. SELECT T1.sid\nFROM Course C1, Takes T1\nWHERE C1.cid = T1.cid AND C1.cname = 'Database'\nAND EXISTS (SELECT *\nFROM Course C2, Takes T2\nWHERE C2.cid = T2.cid AND C2.cname = 'Math' AND C2.sid = C1.sid)"
+}

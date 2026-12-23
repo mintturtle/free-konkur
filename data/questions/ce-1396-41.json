@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-41",
+  "year": 1396,
+  "number": 41,
+  "subject": "محاسبات عددی",
+  "topic": "خطا و تقریب عددی",
+  "text": "در یک کامپیوتر با روند عدد یک برابر با $u$، برای محاسبه $A=\\sqrt{x+\\frac2x}-\\sqrt{x-\\frac2x}$ و $x>0$، فرمول جایگزین مناسب کدام است؟",
+  "options": [
+    "$\\frac2{x\\sqrt x}$ است اگر $x>u^2$",
+    "$\\frac1{x\\sqrt x}$ است اگر $x>(\\frac2u)^2$",
+    "$\\frac2{x\\sqrt x}$ است اگر $x>\\sqrt{\\frac2u}$",
+    "$\\frac1{2\\sqrt x}$ است اگر $x>(\\frac u2)^2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

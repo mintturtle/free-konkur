@@ -1,0 +1,22 @@
+{
+  "id": "ce-1388-12",
+  "year": 1388,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "no amount of",
+    "amount of no",
+    "there is amount of no",
+    "there is not amount of"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1388-en-0"
+}

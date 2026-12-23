@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-8",
+  "year": 1382,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Who conducted the study that is reported in this article?",
+  "options": [
+    "Pew Internet.",
+    "American life project.",
+    "American Life Project and Pew Internet.",
+    "Reuters News agency and Pew Internet."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-2"
+}

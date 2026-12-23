@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-24",
+  "year": 1396,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, the Internet Worm __________.",
+  "options": [
+    "uses host programs to spread",
+    "is a reliable model of worm propagation",
+    "uses the weaknesses of operating systems to spread",
+    "has been used to predict the behavior of other worms"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-2"
+}

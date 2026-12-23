@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-19",
+  "year": 1403,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following statements is true?",
+  "options": [
+    "Testing alone accounts for 25% of the cost of new systems development.",
+    "Individual differences almost play no role in the effectiveness of debugging.",
+    "Based on the debugging studies, array or iteration bugs were less difficult to identify than assignment bugs.",
+    "Debugging studies such as those by Gould & Drongowski were published in the second half of the 19th century."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-2"
+}

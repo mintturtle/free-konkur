@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-100",
+  "year": 1405,
+  "number": 100,
+  "subject": "سیستم عامل",
+  "topic": "همگام‌سازی",
+  "text": "در صورتی که یک ریسمان تابع زیر را اجرا نماید، مقدار نهایی متغیر shared کدام گزینه زیر خواهد بود؟",
+  "options": [
+    "۵",
+    "۱۲",
+    "۲",
+    "صفر"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "code": "volatile int lock = 0;\nvolatile int shared = 0;\n\nvoid run() {\n    int expected = 0;\n    if (compare_and_swap(&shared, expected, 10))\n        shared += 2;\n    else\n        shared *= 5;\n}"
+}

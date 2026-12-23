@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-21",
+  "year": 1390,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The main point of paragraph 1 is to:",
+  "options": [
+    "outline the main causes of computerization",
+    "give the author’s viewpoint on computerization",
+    "outline the main consequences of computerization",
+    "give background information on computerization"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-2"
+}

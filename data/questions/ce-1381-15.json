@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-15",
+  "year": 1381,
+  "number": 15,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Under which of the following circumstances the current Internet standards were satisfactory?",
+  "options": [
+    "When no betty model of a standards process was available.",
+    "When the financial implications of Internet standard decisions were relatively small.",
+    "When the nature of the standard process continue to change.",
+    "When Internet standards essentially decided by a kind of gross-roots mechanism."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-4"
+}

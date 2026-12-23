@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-2",
+  "number": 2,
+  "year": 1381,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Intel’s innovation has helped to ………….",
+  "options": [
+    "use less expensive equipments",
+    "design faster communication equipments",
+    "achieve an accomplishment for familiar technologies",
+    "pack faster and smaller transistors into its microprocessors"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-1"
+}

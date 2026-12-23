@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-14",
+  "year": 1404,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "All of the following words are mentioned in the passage EXCEPT ………….",
+  "options": [
+    "unlawful",
+    "moral",
+    "cutting-edge",
+    "honest"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-1"
+}

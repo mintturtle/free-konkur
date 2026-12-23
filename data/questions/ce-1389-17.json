@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-17",
+  "year": 1389,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The first relay computers were ………….",
+  "options": [
+    "developed during world wars",
+    "made by the staff at Bell Telephone Laboratories",
+    "used to interconnect telephones in military bases",
+    "made to serve military purposes"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-1"
+}

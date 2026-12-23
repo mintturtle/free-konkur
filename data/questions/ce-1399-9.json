@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-9",
+  "number": 9,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The Kalapalo Indians, who live on the savannas of central Brazil, have little ………… to change their leisurely lifestyle. They work just several hours a week to provide food, their only need.",
+  "options": [
+    "disinterest",
+    "impetus",
+    "impact",
+    "rigidity"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

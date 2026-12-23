@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-27",
+  "year": 1394,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Provide a synonym for underlined word “sift through” in the passage:",
+  "options": [
+    "Data mining",
+    "Big data computing",
+    "Break through the data",
+    "Examine a lot of things carefully"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-4"
+}

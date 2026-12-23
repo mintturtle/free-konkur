@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-18",
+  "year": 1391,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The increase in the employment of software engineers can be attributed in part to",
+  "options": [
+    "decreasing demand in the private sector.",
+    "the continuing growth of computer networking.",
+    "over-reliance on ageing data-processing systems.",
+    "the ever-increasing efficacy of software engineering practices."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-19",
+  "year": 1404,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 2, which of the following statements is true?",
+  "options": [
+    "George Scheutz coined the term “Difference Engine” in 1853.",
+    "George Scheutz’s machine was used for astronomical calculations.",
+    "Babbage invented the first modern computer at the beginning of the 18th century.",
+    "Babbage won the gold medal at the Exhibition of Paris for his “Difference Engine.”"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-2"
+}

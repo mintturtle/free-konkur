@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-18",
+  "year": 1403,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage is probably taken from which of the following parts of an article?",
+  "options": [
+    "Discussion",
+    "Introduction",
+    "Abstract",
+    "Methodology"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-19",
+  "year": 1393,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which one of the following statements is FALSE:",
+  "options": [
+    "Size of cells are proportional to network capacity.",
+    "Network capacity can be increased by increasing number of relays.",
+    "Higher number of users support can be met by deployment of HetSNets.",
+    "Seamless mobility and connectivity assures spatial resource management."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-1"
+}

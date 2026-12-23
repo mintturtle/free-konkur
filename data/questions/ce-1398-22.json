@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-22",
+  "year": 1398,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following has NOT been mentioned as a reason for massive data storage?",
+  "options": [
+    "Security requirements",
+    "Financial rules",
+    "Big-data applications",
+    "Artificial intelligence"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-2"
+}

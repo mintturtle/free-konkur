@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-67",
+  "year": 1399,
+  "number": 67,
+  "subject": "مدار منطقی",
+  "topic": "مدارهای دیجیتال",
+  "text": "طبق قضیه DeMorgan مکمل تابع $F(X,Y,Z)=X(YZ'+Y'Z)$ کدام است؟",
+  "options": [
+    "$X'+(Y'+Z)(Y+Z')$",
+    "$X'(Y'+Z)(Y+Z')$",
+    "$X'+(Y'Z+YZ')$",
+    "$X'YZ'+X'Y'Z$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

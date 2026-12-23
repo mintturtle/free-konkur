@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-136",
+  "year": 1399,
+  "number": 136,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تجزیه",
+  "text": "جدول پارس LL(1) برای $G=(S,T,V,P)$ با $T=\\{a,b,c,d,e\\}$ و $V=\\{A,B,C,D,E\\}$ در زیر آمده است. اگر $b\\in Follow(C)$، $A\\not\\Rightarrow^*\\lambda$، $D\\Rightarrow^*\\lambda$ و $First(A)\\subseteq First(B)$، نگاشت $(V_1,V_2,V_3,V_4,V_5)$ کدام است؟ $$\\begin{array}{ccccccc}&a&b&c&d&e&\\text{EOF}\\\\V_1&AE&&&&AE&\\\\V_2&&bB&&\\lambda&&\\lambda\\\\V_3&DC&&&&eC&\\\\V_4&aBd&&&&&\\\\V_5&&\\lambda&cA&\\lambda&&\\lambda\\end{array}$$ مجموعه تولیدها: $V_1\\to AE$، $V_2\\to bB\\mid\\lambda$، $V_3\\to DC\\mid eC$، $V_4\\to aBd$، $V_5\\to cA\\mid\\lambda$.",
+  "options": [
+    "$(D,E,A,B,C)$",
+    "$(D,C,A,B,E)$",
+    "$(B,E,A,D,C)$",
+    "$(B,C,A,D,E)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

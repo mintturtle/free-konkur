@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-16",
+  "year": 1403,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “pervasive” in paragraph 1 is closest in meaning to ………… .",
+  "options": [
+    "prevalent",
+    "difficult",
+    "perilous",
+    "technical"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-2"
+}

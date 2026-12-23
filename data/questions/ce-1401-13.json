@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-13",
+  "year": 1401,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "seriously by others",
+    "being seriously by others",
+    "serious by others",
+    "by some others serious"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-0"
+}

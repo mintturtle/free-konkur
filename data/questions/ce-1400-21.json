@@ -1,0 +1,22 @@
+{
+  "id": "ce-1400-21",
+  "year": 1400,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the best title for the passage?",
+  "options": [
+    "Corpus Linguistics",
+    "Computer Modeling",
+    "Chomskyan Linguistics",
+    "Advantages of Computerization"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1400-en-2"
+}

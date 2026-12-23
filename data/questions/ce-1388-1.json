@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-1",
+  "number": 1,
+  "year": 1388,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "It is not possible for human beings to ………… precisely the time of death.",
+  "options": [
+    "elicit",
+    "enumerate",
+    "invoke",
+    "pinpoint"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

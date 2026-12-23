@@ -1,0 +1,8 @@
+In object-oriented computer programming, SOLID is a mnemonic acronym for five design principles intended to make software designs more understandable, flexible and maintainable. The principles are a subset of many principles promoted by Robert C. Martin. Though they apply to any object-oriented design, the SOLID principles can also form a core philosophy for methodologies such as agile development or adaptive software development. The theory of SOLID principles was introduced by Martin in his paper of 2000, although the SOLID acronym itself was introduced later by Michael Feathers.
+
+SOLID stands for:
+1. Single responsibility principle: A class should only have a single responsibility.
+2. Open/closed principle: Software entities should be extensible without modifying existing code.
+3. Liskov substitution principle: Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
+4. Interface segregation principle: Many client-specific, cohesive interfaces are better than one general-purpose interface.
+5. Dependency inversion principle: Classes should depend upon abstractions, not concretions.

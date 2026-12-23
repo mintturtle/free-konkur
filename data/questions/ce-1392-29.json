@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-29",
+  "year": 1392,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is more likely to be considered as code refactoring?",
+  "options": [
+    "Simplifying a complex routine in the code.",
+    "Modifying the code to support a new user interface.",
+    "Adding a new functionality to the system.",
+    "Adding a new type of system user to the list of users."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-3"
+}

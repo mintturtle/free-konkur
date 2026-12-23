@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-22",
+  "year": 1399,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the bugs mentioned in the passage threatened human well-being?",
+  "options": [
+    "A hardware bug in brakes",
+    "A firmware bug in scooters",
+    "A software bug in engine control system",
+    "A software bug in thruster control system"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-2"
+}

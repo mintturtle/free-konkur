@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-7",
+  "number": 7,
+  "year": 1396,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Whitney is ………… about her shoes, arranging them on a shelf in a specific order, each pair evenly spaced.",
+  "options": [
+    "spectacular",
+    "fastidious",
+    "conscientious",
+    "conventional"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

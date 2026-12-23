@@ -1,0 +1,21 @@
+{
+  "id": "ce-1387-4",
+  "number": 4,
+  "year": 1387,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Certain forms of mental illness can be ………… by food allergies.",
+  "options": [
+    "founded",
+    "triggered",
+    "assigned",
+    "disregarded"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-10",
+  "year": 1381,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements about the aspects of the software acquisition problem is correct? All aspects of ...... .",
+  "options": [
+    "the software acquisition problem need attentions",
+    "the software acquisition problem have deeply been studied",
+    "resource decision have not previously received enough attentions",
+    "custom/package decision have not previously generated frequent study"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-3"
+}

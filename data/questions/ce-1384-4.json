@@ -1,0 +1,22 @@
+{
+  "id": "ce-1384-4",
+  "year": 1384,
+  "number": 4,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Genoa Color Technologies Ltd. has ………….",
+  "options": [
+    "created a special microchip.",
+    "developed the necessary software.",
+    "developed a color conversion algorithm.",
+    "developed a combination of five primaries."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1384-en-1"
+}

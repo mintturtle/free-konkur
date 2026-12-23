@@ -1,0 +1,48 @@
+name: Application checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: freekonkur
+          POSTGRES_PASSWORD: local-dev
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd "pg_isready -U freekonkur"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm seed
+      - run: TEST_PILOT=1 pnpm test
+      - run: pnpm build
+  promote:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: production-promotion
+    steps:
+      - uses: actions/checkout@v4
+      - name: Promote the verified revision
+        run: |
+          git fetch origin refs/heads/main
+          if [ "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA" ]; then
+            git push origin "$GITHUB_SHA:refs/heads/production"
+          fi

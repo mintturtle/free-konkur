@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-19",
+  "year": 1399,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why does the author mention velocity, pressure, and temperature in paragraph 2?",
+  "options": [
+    "To point out some of the variables essential to developing atmospheric models",
+    "To show how they cannot be considered without position and time",
+    "To introduce the basic factors that affect human activities",
+    "To discuss how they influence one another"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-1"
+}

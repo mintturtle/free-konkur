@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-24",
+  "year": 1395,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Multi-tasking:",
+  "options": [
+    "Would increase one’s IQ along with memory",
+    "Strengthen one’s ability to remember things",
+    "Weakens one’s ability to remember things",
+    "Would increase one’s ability to recall memories along with your IQ"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-2"
+}

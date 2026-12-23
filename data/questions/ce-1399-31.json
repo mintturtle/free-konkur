@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-31",
+  "year": 1399,
+  "number": 31,
+  "subject": "ریاضی عمومی",
+  "topic": "حسابان",
+  "text": "حاصل حد $\\lim_{n\\to\\infty}\\cos\\frac{x}{2}\\cos\\frac{x}{2^2}\\cos\\frac{x}{2^3}\\cdots\\cos\\frac{x}{2^n}$ کدام است؟",
+  "options": [
+    "صفر",
+    "$\\cos x$",
+    "$\\frac{\\sin x}{x}$",
+    "$\\frac{\\tan x}{x}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

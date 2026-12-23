@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-16",
+  "year": 1405,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined word “improper” in paragraph 1 is closest in meaning to ………… .",
+  "options": [
+    "potential",
+    "peripheral",
+    "consequent",
+    "inappropriate"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-20"
+}

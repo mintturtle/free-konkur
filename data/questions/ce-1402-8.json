@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-8",
+  "year": 1402,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (8)?",
+  "options": [
+    "being",
+    "of those are",
+    "is that of",
+    "ever to be is"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-0"
+}

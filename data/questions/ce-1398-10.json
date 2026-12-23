@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-10",
+  "number": 10,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The African elephant has become the object of one of the biggest, broadest international efforts yet ………… to turn a threatened species off the road to extinction.",
+  "options": [
+    "intruded",
+    "explored",
+    "mounted",
+    "compensated"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

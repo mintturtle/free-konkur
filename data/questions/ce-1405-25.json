@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-25",
+  "year": 1405,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In which position marked by [1], [2], [3] or [4], can the following sentence best be inserted in the passage?\nThis allows for simultaneous access to instructions and data, potentially improving performance.",
+  "options": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-25"
+}

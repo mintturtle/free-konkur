@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-32",
+  "year": 1398,
+  "number": 32,
+  "subject": "ریاضی عمومی",
+  "topic": "ریاضی عمومی",
+  "text": "مقدار $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\lfloor x\\rfloor+\\lfloor x^2\\rfloor+\\cdots+\\lfloor x^n\\rfloor}{x^n}$ به ازای $x>1$ کدام است؟",
+  "options": [
+    "صفر",
+    "$+\\infty$",
+    "$\\frac{x}{x-1}$",
+    "$\\frac{x-1}{x}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

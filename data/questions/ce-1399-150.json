@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-150",
+  "year": 1399,
+  "number": 150,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و SQL",
+  "text": "با توجه به جداول Book(ISBN, Title, Author, Publisher)، Member(MID, Name, MDate) و Borrow(MID, ISBN, BDate, Duration)، چند مورد از دستورات SQL زیر برای پرس‌وجوی نام اعضایی که همه کتاب‌های انتشارات Springer را امانت گرفته‌اند درست است؟",
+  "options": [
+    "صفر",
+    "یک",
+    "دو",
+    "سه"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "code": "-- الف\nselect Name\nfrom (select Member.MID, Member.Name, count(Book.ISBN) as BorrowCount\n      from Member, Borrow, Book\n      where Member.MID = Borrow.MID and Book.ISBN = Borrow.ISBN\n        and Publisher = 'Springer'\n      group by Member.MID, Member.Name) as M\nwhere BorrowCount = (select count(*) from Book where Publisher = 'Springer');\n\n-- ب\nselect Name from Member\nwhere not exists ((select ISBN from Book where Publisher = 'Springer')\n                  except (select ISBN from Borrow where Borrow.MID = Member.MID));\n\n-- ج\nselect Name from Member\nwhere not exists (select 1 from Book where Publisher = 'Springer' and not exists\n                  (select ISBN from Borrow where Borrow.MID = Member.MID\n                   and Borrow.ISBN = Book.ISBN));"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-34",
+  "year": 1399,
+  "number": 34,
+  "subject": "ریاضی عمومی",
+  "topic": "حسابان",
+  "text": "اگر $S=\\{(x,y)\\in\\mathbb R^2:\\frac{x^2}{36}+\\frac{y^2}{16}\\le1\\}$ باشد، حاصل $\\iint_S(\\frac{x^2}{9}+\\frac{y^2}{4})\\,dS$ کدام است؟",
+  "options": [
+    "$96\\pi$",
+    "$72\\pi$",
+    "$48\\pi$",
+    "$24\\pi$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-133",
+  "year": 1397,
+  "number": 133,
+  "subject": "هوش مصنوعی",
+  "topic": "هوش مصنوعی",
+  "text": "با استفاده از روش Resolution، دربارهٔ نوع عبارت $(P\\Rightarrow(Q\\Rightarrow R))\\Rightarrow((P\\Rightarrow Q)\\Rightarrow(P\\Rightarrow R))$ کدام مورد درست است؟",
+  "options": [
+    "غیرقابل ارضا است.",
+    "ارضاپذیر است.",
+    "نامعتبر است.",
+    "معتبر است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

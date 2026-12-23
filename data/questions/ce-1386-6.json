@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-6",
+  "year": 1386,
+  "number": 6,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the mood of the author in writing the above passage about photography in the past and photography nowadays?",
+  "options": [
+    "Vibrant.",
+    "Realistic.",
+    "Nostalgic.",
+    "Thoughtful."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-2"
+}

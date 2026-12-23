@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-23",
+  "year": 1402,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It is implied in the passage that methods like optimal character recognition ----------.",
+  "options": [
+    "are no longer used in modern machines",
+    "used to be taken for granted in the past",
+    "used to be considered as a yardstick for defining artificial intelligence",
+    "are utilizing artificial intelligence on an unprecedented scale"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-3"
+}

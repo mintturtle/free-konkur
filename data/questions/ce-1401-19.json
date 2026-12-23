@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-19",
+  "year": 1401,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which sentence is True?",
+  "options": [
+    "The index is made up of the information stored.",
+    "Bing search engine customizes results using a filter bubble.",
+    "The user's activity history is used to index the search engine.",
+    "Search engine index contains a short summary of documents' title."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-1"
+}

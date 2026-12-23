@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-4",
+  "number": 4,
+  "year": 1383,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, one exceedingly clever student has ………….",
+  "options": [
+    "overcome a handicap",
+    "invented a video game",
+    "learned an Indian language",
+    "played music on a computer"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

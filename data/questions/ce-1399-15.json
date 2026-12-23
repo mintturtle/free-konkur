@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-15",
+  "year": 1399,
+  "number": 15,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (15)?",
+  "options": [
+    "zoo elephants are treated",
+    "in zoos are treated elephants",
+    "elephants are treated by in zoo",
+    "that elephants being treated in zoos"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-0"
+}

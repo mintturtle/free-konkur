@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-18",
+  "year": 1405,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following techniques is used in the passage?",
+  "options": [
+    "Cause and effect",
+    "Irony",
+    "Direct quotation",
+    "Statistics"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-20"
+}

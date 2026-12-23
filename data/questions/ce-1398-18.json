@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-18",
+  "year": 1398,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Programmers were not happy with multicore CPU because ………… .",
+  "options": [
+    "they could not go to the party",
+    "their programs were accelerated by multicore CPU",
+    "instructions had to be executed sequentially",
+    "they needed to change their programming methods"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-1"
+}

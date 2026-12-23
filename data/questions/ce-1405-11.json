@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-11",
+  "year": 1405,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined word “substantial” in paragraph 1 is closest in meaning to ………… .",
+  "options": [
+    "minimal",
+    "new",
+    "original",
+    "significant"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-15"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-49",
+  "year": 1396,
+  "number": 49,
+  "subject": "ریاضیات گسسته",
+  "topic": "ترکیبیات و منطق",
+  "text": "کدام یک از تساوی‌های زیر درست نیست؟",
+  "options": [
+    "$A-(B\\cap C)=(A-B)\\cup(A-C)$",
+    "$(B\\cup C)-A=(B-A)\\cup(C-A)$",
+    "$B\\cap(A\\cup C)=(A\\cup C)-((A\\cap\\overline B)\\cup(C\\cap B))$",
+    "$B=(A\\cap B)\\cup(\\overline A\\cap B\\cap C)\\cup(A\\cap B\\cap\\overline C)\\cup(\\overline A\\cap B)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

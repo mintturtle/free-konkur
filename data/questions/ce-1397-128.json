@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-128",
+  "year": 1397,
+  "number": 128,
+  "subject": "هوش مصنوعی",
+  "topic": "هوش مصنوعی",
+  "text": "یک مسئلهٔ ارضای محدودیت با چهار متغیر $A,B,C,D$ و دامنهٔ یکسان $\\{1,2,3,4\\}$ دارای محدودیت‌های $A<B<C<D$ و $C=A+3$ است. با حذف برخی مقادیر از دامنه‌ها ممکن است مسئله را به strongly k-consistent تبدیل کرد. کدام مورد در خصوص مسئله درست است؟",
+  "options": [
+    "می‌توان آن را strongly 2-consistent کرد ولی strongly 3-consistent نمی‌شود.",
+    "می‌توان آن را strongly 3-consistent کرد ولی strongly 4-consistent نمی‌شود.",
+    "نمی‌توان آن را strongly 2-consistent کرد.",
+    "می‌توان آن را strongly 4-consistent کرد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

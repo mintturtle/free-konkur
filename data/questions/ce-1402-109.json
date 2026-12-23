@@ -1,0 +1,24 @@
+{
+  "id": "ce-1402-109",
+  "year": 1402,
+  "number": 109,
+  "subject": "پایگاه داده",
+  "topic": "مدل EER",
+  "text": "کدام مورد یک طراحی منطقی درست برای نمودار EER زیر است؟ در نمودار زیرخط پیوسته نشان‌دهنده کلید کاندید و زیرخط چین نشان‌دهنده کلید جزئی موجودیت ضعیف است. در طراحی جداول، زیرخط پیوسته نشان‌دهنده کلید اصلی و زیرخط چین نشان‌دهنده کلید خارجی است.",
+  "options": [
+    "$A(\\underline{AID},A1),\\ B(\\underline{AID,BID},B1,XID_{FK},RA),\\ X(\\underline{XID},X1),\\ Y(\\underline{XID},Y1)$",
+    "$A(\\underline{AID},A1),\\ B(\\underline{AID,BID},B1),\\ X(\\underline{XID},X1),\\ Y(\\underline{XID},AID_{FK},BID_{FK},Y1,Y2,RA)$",
+    "$A(\\underline{AID},A1),\\ B(\\underline{BID},B1,XID_{FK},RA),\\ X(\\underline{XID},X1),\\ Y(\\underline{XID},Y1)$",
+    "$A(\\underline{AID},A1),\\ B(\\underline{AID,BID},B1),\\ X(XID,X1),\\ Y(\\underline{XID},Y1),\\ R2(\\underline{AID,BID,XID},RA)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1402-109.svg",
+    "alt": "نمودار EER با موجودیت ضعیف B، رابطه شناسایی R1، رابطه N به ۱ میان B و Y و زیرنوع Y از X."
+  }
+}

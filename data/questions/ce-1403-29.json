@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-29",
+  "year": 1403,
+  "number": 29,
+  "subject": "ریاضی عمومی",
+  "topic": "سری‌ها",
+  "text": "بازه همگرایی $\\sum_{n=1}^{\\infty}\\frac{1\\times3\\times\\cdots\\times(2n-1)}{2\\times4\\times\\cdots\\times(2n)}(x-1)^{2n}$ کدام است؟",
+  "options": [
+    "$(0,2)$",
+    "$(0,2]$",
+    "$[0,2)$",
+    "$[0,2]$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

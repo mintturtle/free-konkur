@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-22",
+  "year": 1401,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "To verify data integrity, a hard drive ----------.",
+  "options": [
+    "prevents the data corruption through the use of some mechanisms",
+    "makes data more actionable by adding a layer of richness and complexity to it",
+    "proves that you get valid data by reading a sector with the Read Long command",
+    "will always validate it with error checking and correction algorithm"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-17",
+  "year": 1391,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is said about computer programmers?",
+  "options": [
+    "They will be moved overseas.",
+    "Users will replace them to some extent.",
+    "They will lose their jobs more often than before.",
+    "They will be promoted to the rank of Software Engineers."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-1"
+}

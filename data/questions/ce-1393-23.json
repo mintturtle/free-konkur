@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-23",
+  "year": 1393,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underline term “Disruption” in the provided text yields:",
+  "options": [
+    "Distressed",
+    "Disordered",
+    "Depression",
+    "Deceased"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-2"
+}

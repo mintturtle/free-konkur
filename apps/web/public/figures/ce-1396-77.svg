@@ -1,0 +1,54 @@
+<svg width="655pt" height="71pt"
+ viewBox="0.00 0.00 654.60 70.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 59.8)">
+<title>Network</title>
+<polygon fill="white" stroke="transparent" points="-10.8,10.8 -10.8,-59.8 643.8,-59.8 643.8,10.8 -10.8,10.8"/>
+<!-- server -->
+<g id="node1" class="node">
+<title>server</title>
+<polygon fill="none" stroke="black" points="62,-37 0,-37 0,-1 62,-1 62,-37"/>
+<text text-anchor="middle" x="31" y="-15.3" font-family="Times,serif" font-size="14.00">server</text>
+</g>
+<!-- S1 -->
+<g id="node2" class="node">
+<title>S1</title>
+<polygon fill="none" stroke="black" points="270,-38 161,-38 161,0 270,0 270,-38"/>
+<text text-anchor="middle" x="215.5" y="-22.8" font-family="Times,serif" font-size="14.00">S₁</text>
+<text text-anchor="middle" x="215.5" y="-7.8" font-family="Times,serif" font-size="14.00">T₁ = 0.01 ms</text>
+</g>
+<!-- server&#45;&#45;S1 -->
+<g id="edge1" class="edge">
+<title>server&#45;&#45;S1</title>
+<path fill="none" stroke="black" d="M62.14,-19C88.86,-19 128.54,-19 160.7,-19"/>
+<text text-anchor="middle" x="111.5" y="-37.8" font-family="Times,serif" font-size="14.00">20 Mbps</text>
+<text text-anchor="middle" x="111.5" y="-22.8" font-family="Times,serif" font-size="14.00">0 ms</text>
+</g>
+<!-- S2 -->
+<g id="node3" class="node">
+<title>S2</title>
+<polygon fill="none" stroke="black" points="478,-38 369,-38 369,0 478,0 478,-38"/>
+<text text-anchor="middle" x="423.5" y="-22.8" font-family="Times,serif" font-size="14.00">S₂</text>
+<text text-anchor="middle" x="423.5" y="-7.8" font-family="Times,serif" font-size="14.00">T₂ = 0.02 ms</text>
+</g>
+<!-- S1&#45;&#45;S2 -->
+<g id="edge2" class="edge">
+<title>S1&#45;&#45;S2</title>
+<path fill="none" stroke="black" d="M270.09,-19C300.49,-19 338.41,-19 368.82,-19"/>
+<text text-anchor="middle" x="319.5" y="-37.8" font-family="Times,serif" font-size="14.00">10 Mbps</text>
+<text text-anchor="middle" x="319.5" y="-22.8" font-family="Times,serif" font-size="14.00">0.05 ms</text>
+</g>
+<!-- client -->
+<g id="node4" class="node">
+<title>client</title>
+<polygon fill="none" stroke="black" points="633,-37 577,-37 577,-1 633,-1 633,-37"/>
+<text text-anchor="middle" x="605" y="-15.3" font-family="Times,serif" font-size="14.00">client</text>
+</g>
+<!-- S2&#45;&#45;client -->
+<g id="edge3" class="edge">
+<title>S2&#45;&#45;client</title>
+<path fill="none" stroke="black" d="M478.36,-19C510.78,-19 550.69,-19 576.71,-19"/>
+<text text-anchor="middle" x="527.5" y="-37.8" font-family="Times,serif" font-size="14.00">20 Mbps</text>
+<text text-anchor="middle" x="527.5" y="-22.8" font-family="Times,serif" font-size="14.00">0 ms</text>
+</g>
+</g>
+</svg>

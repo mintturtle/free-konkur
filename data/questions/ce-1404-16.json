@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-16",
+  "year": 1404,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined word “required” in paragraph 1 is closest in meaning to ………….",
+  "options": [
+    "acted up",
+    "assisted",
+    "empowered",
+    "relied on"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-2"
+}

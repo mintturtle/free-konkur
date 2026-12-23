@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-8",
+  "year": 1386,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "If you were to think of adjectives differentiating the pictures taken in the past from the digital pictures taken today, which of the following would they be?",
+  "options": [
+    "A few good pictures as compared to the too many good pictures of today.",
+    "A framed mind as compared to today’s free minded style.",
+    "Faded pictures as compared to the vibrant ones of today.",
+    "More real as compared to the thoughtless pictures taken today."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-2"
+}

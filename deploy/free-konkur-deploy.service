@@ -1,0 +1,10 @@
+[Unit]
+Description=Deploy the verified FreeKonkur revision
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/free-konkur/pull-production.sh
+TimeoutStartSec=20min

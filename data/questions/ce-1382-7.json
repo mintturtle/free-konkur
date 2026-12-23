@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-7",
+  "year": 1382,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What was the number of Americans who pay bills and transfer funds on the Web two years before the composition of this article?",
+  "options": [
+    "The estimated number could not be determined at all.",
+    "More than thirty seven millions.",
+    "Less than half of thirty seven millions.",
+    "About twenty millions."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-2"
+}

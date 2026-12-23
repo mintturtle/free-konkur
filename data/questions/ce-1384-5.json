@@ -1,0 +1,22 @@
+{
+  "id": "ce-1384-5",
+  "year": 1384,
+  "number": 5,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, Genoa Color Technologies Ltd. has managed to ………… of the images.",
+  "options": [
+    "close the gap between the TV image and the film image.",
+    "increase the gap between the TV image and the film image.",
+    "increase the brightness and the unwanted dimming side effect.",
+    "diminish the brightness and the unwanted dimming side effect."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1384-en-1"
+}

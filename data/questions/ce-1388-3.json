@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-3",
+  "number": 3,
+  "year": 1388,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Your success is a ………… to all your hard work.",
+  "options": [
+    "testimony",
+    "partnership",
+    "requisite",
+    "compliment"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

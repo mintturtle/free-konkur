@@ -1,0 +1,22 @@
+{
+  "id": "ce-1400-17",
+  "year": 1400,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is NOT mentioned in paragraph 1 as a positive point about AI?",
+  "options": [
+    "Improving agriculture",
+    "Expediting climate change",
+    "Enhancing disease prevention",
+    "Making production systems more efficient"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1400-en-1"
+}

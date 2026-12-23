@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-20",
+  "year": 1397,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Different programming languages are required because -----------.",
+  "options": [
+    "user communities construct their own specific programming languages",
+    "programming languages do not evolve",
+    "universal natural languages cannot be reused",
+    "diverse usage contexts require diverse programming languages"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-2"
+}

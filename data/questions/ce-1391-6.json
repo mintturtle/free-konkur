@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-6",
+  "number": 6,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "………… such as hair color and eye color are inherited genetically from one’s parents.",
+  "options": [
+    "Traits",
+    "Dimensions",
+    "Omens",
+    "Enigmas"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

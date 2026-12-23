@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-126",
+  "year": 1399,
+  "number": 126,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو و منطق",
+  "text": "اعمال الگوریتم رزولوشن روی کدام مورد منجر به پیدایش عبارت تهی می‌شود؟",
+  "options": [
+    "$(A\\Rightarrow B)\\land(B\\Rightarrow C)\\land(C\\Rightarrow A)$",
+    "$A\\land\\neg B\\land\\neg C\\land(A\\Rightarrow B\\lor C)$",
+    "$(A\\lor B)\\land(\\neg B\\lor C)\\land(\\neg C)$",
+    "$(A\\lor B)\\land(\\neg A\\lor\\neg B)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

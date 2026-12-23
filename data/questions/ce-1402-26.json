@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-26",
+  "year": 1402,
+  "number": 26,
+  "subject": "ریاضی عمومی",
+  "topic": "اعداد مختلط",
+  "text": "به‌ازای چه تعداد عدد طبیعی $n\\le3500$، تساوی $\\sin(n\\theta)+i\\cos(n\\theta)=(\\sin\\theta+i\\cos\\theta)^n$ برقرار است؟",
+  "options": [
+    "۸۷۴",
+    "۸۷۵",
+    "۱۷۴۹",
+    "۱۷۵۰"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

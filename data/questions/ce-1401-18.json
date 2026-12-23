@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-18",
+  "year": 1401,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “evolve” in the last line of paragraph 1 means ----------.",
+  "options": [
+    "convert",
+    "appear",
+    "develop",
+    "substitute"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-1"
+}

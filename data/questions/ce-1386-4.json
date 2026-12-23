@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-4",
+  "number": 4,
+  "year": 1386,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the above passage, in which of the following services was Amazon.com the initiator?",
+  "options": [
+    "Renting out pieces of its network.",
+    "Providing a video download service.",
+    "Providing cheap access to online storage services.",
+    "Providing software to make recommendations to shoppers."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-1"
+}

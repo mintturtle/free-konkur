@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-2",
+  "number": 2,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The hurricane would not have had such a/an ………… effect on the coastal village had the storm surge not arrived during an abnormally high tide.",
+  "options": [
+    "devastating",
+    "ultimate",
+    "calculating",
+    "obligatory"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

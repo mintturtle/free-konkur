@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-18",
+  "year": 1381,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements describes Microsoft practices best? Microsoft ...... .",
+  "options": [
+    "sells its software awkwardly",
+    "awkwardly advertises its stalwart software",
+    "strongly and bravely advertises its clumsy software",
+    "awkwardly advertises its great software"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-5"
+}

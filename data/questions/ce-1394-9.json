@@ -1,0 +1,21 @@
+{
+  "id": "ce-1394-9",
+  "number": 9,
+  "year": 1394,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Coaches often tell their players that a little nervousness is good because it keeps them on their ………….",
+  "options": [
+    "limbs",
+    "toes",
+    "fingers",
+    "feet"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

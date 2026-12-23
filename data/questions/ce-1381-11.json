@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-11",
+  "year": 1381,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why firms must identify and understand the factors that most affect their software acquisition decisions? Because ......",
+  "options": [
+    "the software investments can result in strategic advantages",
+    "the software investments can result in substantial productivity gains",
+    "not all of the software investments are successful in productivity gains and strategic advantages",
+    "all of the software investments can result in both substantial productivity gains as well as strategic advantages"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-3"
+}

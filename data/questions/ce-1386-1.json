@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-1",
+  "number": 1,
+  "year": 1386,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the text revealed above, which of the following expressions describes what Amazon does?",
+  "options": [
+    "It is in a tight spot.",
+    "It is over the moon.",
+    "It is Jack of all trades.",
+    "It works under a cloud."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-1"
+}

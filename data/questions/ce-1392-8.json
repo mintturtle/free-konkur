@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-8",
+  "number": 8,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Many medical researchers now believe that there is such a thing as being too clean. The “hygiene hypothesis” suggests that excessively sanitary conditions can ………… a person’s resistance to disease.",
+  "options": [
+    "initiate",
+    "diminish",
+    "abandon",
+    "undertake"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

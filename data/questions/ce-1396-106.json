@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-106",
+  "year": 1396,
+  "number": 106,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تحلیل نحوی",
+  "text": "برای کدام گرامر می‌توان تحلیل‌گر نحوی $LL(1)$ طراحی کرد؟ $\\varepsilon$ رشته تهی است.",
+  "options": [
+    "$S\\to AB,\\ A\\to aAb\\mid a,\\ B\\to bBa\\mid b$",
+    "$S\\to AB,\\ A\\to aAb\\mid b,\\ B\\to bBa\\mid a$",
+    "$S\\to AB,\\ A\\to aAb\\mid\\varepsilon,\\ B\\to aBb\\mid\\varepsilon$",
+    "$S\\to AB,\\ A\\to aAb\\mid\\varepsilon,\\ B\\to aBb\\mid b$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

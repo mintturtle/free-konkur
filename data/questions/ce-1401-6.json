@@ -1,0 +1,21 @@
+{
+  "id": "ce-1401-6",
+  "number": 6,
+  "year": 1401,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "When he came in to tea, silent, …………, and with tear-stained face, everybody pretended not to notice anything.",
+  "options": [
+    "morose",
+    "mercurial",
+    "showy",
+    "facetious"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

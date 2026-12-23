@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-14",
+  "year": 1405,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "All of the following words are mentioned in the passage EXCEPT ………… .",
+  "options": [
+    "circuit",
+    "dispersed",
+    "exponentially",
+    "reinforcement"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-15"
+}

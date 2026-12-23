@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-6",
+  "year": 1383,
+  "number": 6,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The author of this article implies that ………….",
+  "options": [
+    "traditional methods of teaching are obsolete today.",
+    "computers are difficult to operate",
+    "students today have to be smarter than their parents",
+    "Computers make learning today easier than it was in the past"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

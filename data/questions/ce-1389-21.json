@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-21",
+  "year": 1389,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why did the author write the passage?",
+  "options": [
+    "To criticize the use of delay-line computers",
+    "To propose ways of improving the functions of delay-line computers",
+    "To illustrate how a delay-line computer works",
+    "To present a history of delay-line computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-2"
+}

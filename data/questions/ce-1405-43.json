@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-43",
+  "year": 1405,
+  "number": 43,
+  "subject": "ریاضیات گسسته",
+  "topic": "منطق گزاره‌ها",
+  "text": "اگر p و q دو گزاره دلخواه باشند، کدام‌یک از گزاره‌های زیر همواره درست است؟",
+  "options": [
+    "$p\\Rightarrow(\\neg p\\land q)$",
+    "$p\\Rightarrow q$",
+    "$p\\Rightarrow(p\\lor q)$",
+    "$p\\Rightarrow(\\neg p)\\land(\\neg q)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

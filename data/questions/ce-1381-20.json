@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-20",
+  "year": 1381,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Tens of millions of people who love dinosaurs ...... .",
+  "options": [
+    "not often analyze spectrum data",
+    "always would watch the spectrum data",
+    "would also become surprisingly technical",
+    "would also love to see Unix path punctuation in advertising (in the form of Web address)"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-5"
+}

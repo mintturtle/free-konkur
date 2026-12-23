@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-9",
+  "number": 9,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The ramification of committing a murder is to serve a prison sentence even if you ………… your actions.",
+  "options": [
+    "implement",
+    "renew",
+    "regret",
+    "exceed"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

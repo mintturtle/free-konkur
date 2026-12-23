@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-35",
+  "year": 1396,
+  "number": 35,
+  "subject": "ریاضی مهندسی",
+  "topic": "سری فوریه",
+  "text": "سری فوریه سینوسی $f(x)=x-1$ در بازه $(0,1)$ کدام است؟",
+  "options": [
+    "$1-\\frac2\\pi\\sum_{n=1}^{\\infty}\\cos(\\frac{n\\pi x}{n})$",
+    "$-\\frac2\\pi\\sum_{n=1}^{\\infty}\\sin(\\frac{n\\pi x}{n})$",
+    "$-\\frac2\\pi\\sum_{n=1}^{\\infty}\\frac{\\cos(n\\pi x)}n$",
+    "$1-\\frac2\\pi\\sum_{n=1}^{\\infty}\\frac{\\sin(n\\pi x)}n$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ],
+    "scoring": "positive-only"
+  }
+}

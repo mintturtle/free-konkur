@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-3",
+  "number": 3,
+  "year": 1381,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "When Dan Hutcheson says: “It’s like comparing a new breed of apples with a new breed of oranges”, what does he really mean by this? Both ………….",
+  "options": [
+    "have manufactured equipments that are useful for their purposes",
+    "have manufactured equipments that serve different means",
+    "have manufactured equipments whose origin is the same",
+    "are from the same breed, fruits"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-1"
+}

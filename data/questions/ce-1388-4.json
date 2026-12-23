@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-4",
+  "number": 4,
+  "year": 1388,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Statistical ………… can make it difficult to compare data from one year to the next.",
+  "options": [
+    "versions",
+    "anomalies",
+    "simulations",
+    "proportions"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

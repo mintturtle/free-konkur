@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-24",
+  "year": 1394,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What are the drawbacks of running separated traditional networks and domains?",
+  "options": [
+    "Difficult surveillance and environmental monitoring",
+    "Complexity, security and availability",
+    "Seamless integration of sensor networks",
+    "Deployment of specific applications"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-3"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-25",
+  "year": 1399,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The satellite mentioned in the passage was destroyed because ______.",
+  "options": [
+    "its descent velocity could not be reduced quickly enough",
+    "its orbit had to be changed sooner than planned",
+    "its spinning velocity went out of control",
+    "its thrusters could not be ignited"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-2"
+}

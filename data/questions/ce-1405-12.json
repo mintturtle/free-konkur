@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-12",
+  "year": 1405,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined word “its” in paragraph 1 refers to ………… .",
+  "options": [
+    "AI",
+    "ChatGPT",
+    "introduction",
+    "way"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-15"
+}

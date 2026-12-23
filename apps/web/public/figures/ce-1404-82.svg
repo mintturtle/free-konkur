@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="246" viewBox="0 0 610 246" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>تمام‌افزا با ورودی‌های a و b و ۱. X برابر XOR جمع و نقلی است. ورودی‌های ۰ تا ۳ مالتی‌پلکسر نقیض نقلی، نقلی، X و نقیض X هستند. انتخاب‌ها به‌ترتیب c و d هستند.</title>
+<rect x="70" y="36" width="95" height="142" fill="white"/>
+<text x="114" y="56" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">F.A.</text>
+<text x="40" y="75" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">a</text>
+<text x="40" y="109" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">b</text>
+<text x="40" y="143" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<text x="93" y="143" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Cin</text>
+<text x="141" y="77" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Sum</text>
+<text x="141" y="117" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Cout</text>
+<text x="93" y="75" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">a</text>
+<text x="93" y="109" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">b</text>
+<path d="M51 70H70M51 104H70M51 138H70M165 72H214M165 112H214M207 60Q230 92 207 124Q260 124 279 92Q260 60 207 60ZM198 60Q221 92 198 124M279 92H390M301 92V52H320M358 52H390M165 112H183V132H390M183 132V172H320M358 172H390" />
+<path d="M320 36v32l30 -16Z" />
+<circle cx="354" cy="52" r="4" fill="white"/>
+<path d="M320 156v32l30 -16Z" />
+<circle cx="354" cy="172" r="4" fill="white"/>
+<circle cx="301" cy="92" r="3" fill="#153e3b"/>
+<circle cx="183" cy="112" r="3" fill="#153e3b"/>
+<circle cx="183" cy="132" r="3" fill="#153e3b"/>
+<rect x="390" y="28" width="104" height="168" fill="white"/>
+<text x="442.0" y="118.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">4×1 MUX</text>
+<text x="402" y="58" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">3</text>
+<text x="402" y="98" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">2</text>
+<text x="402" y="138" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<text x="402" y="178" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">0</text>
+<path d="M494 112H520M433 196V216M466 196V216" />
+<text x="433" y="189" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">S₁</text>
+<text x="466" y="189" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">S₀</text>
+<text x="433" y="234" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">c</text>
+<text x="466" y="234" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">d</text>
+<text x="562" y="117" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">f(a,b,c,d)</text>
+</svg>

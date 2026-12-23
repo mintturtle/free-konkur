@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-139",
+  "year": 1398,
+  "number": 139,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیگنال‌ها و سیستم‌ها",
+  "text": "اگر تبدیل فوریه سیگنال حقیقی و زوج $x(t)$ را $X(j\\omega)$ بنامیم، تبدیل فوریه سیگنال $y(t)=3x(-3t+1)$ کدام است؟",
+  "options": [
+    "$e^{-j\\omega/3}X(j\\omega/3)$",
+    "$e^{j\\omega/3}X(j\\omega/3)$",
+    "$e^{j3\\omega}X(j3\\omega)$",
+    "$e^{-j3\\omega}X(j3\\omega)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

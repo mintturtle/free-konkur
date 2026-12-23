@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-48",
+  "year": 1398,
+  "number": 48,
+  "subject": "ریاضیات گسسته",
+  "topic": "ریاضیات گسسته",
+  "text": "اگر $M$ و $F$ دو گزاره‌نما باشند، بزرگ‌ترین مجموعه عبارات هم‌ارز از بین عبارت‌های زیر چه اندازه‌ای دارد؟\n$\\forall x[M(x)\\to\neg F(x)]$\n$\neg\\exists x[F(x)\\land M(x)]$\n$\\forall x[F(x)\\to\neg M(x)]$\n$\\forall x[M(x)\\to F(x)]$\n$\neg\\forall x[\neg F(x)\\lor\neg M(x)]$\n$\\forall x[\neg M(x)\\land\neg F(x)]$\n$\neg\\exists x[M(x)\\land\neg F(x)]$",
+  "options": [
+    "۱",
+    "۲",
+    "۳",
+    "۴"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

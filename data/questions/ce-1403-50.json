@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-50",
+  "year": 1403,
+  "number": 50,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "گرامر",
+  "text": "کدام مورد، زبان تولیدشده توسط گرامر زیر را توصیف می‌کند؟ $S\\to aSc\\mid aS\\mid A$ و $A\\to bAcc\\mid bA\\mid bAc\\mid\\varepsilon$",
+  "options": [
+    "$\\{a^mb^nc^p\\mid 2m+n\\ge p\\}$",
+    "$\\{a^mb^nc^p\\mid m+2n\\ge p\\}$",
+    "$\\{a^mb^nc^p\\mid m+n>p\\}$",
+    "$\\{a^mb^nc^p\\mid 2m+2n\\ge p\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

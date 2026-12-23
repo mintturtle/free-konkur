@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-19",
+  "year": 1390,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why is it difficult to predict the possible effects of electromagnetic fields on an airplane’s computers?",
+  "options": [
+    "Because experts lack adequate equipment to do such research.",
+    "Because it is extremely dangerous to conduct such research on an airplane.",
+    "Because research scientists have not been able to produce the same effects in labs.",
+    "Because it remains a mystery what wavelengths are liable to be interfered with."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-1"
+}

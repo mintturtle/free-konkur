@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-21",
+  "year": 1398,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the first paragraph, ………… .",
+  "options": [
+    "magnetic tape is the dominant data storage device nowadays",
+    "capacity of modern hard drives is increasing at least 15 to 20 percent each year",
+    "tape recording technology has been recently utilized",
+    "magnetic tape technology has advanced over the decades"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-2"
+}

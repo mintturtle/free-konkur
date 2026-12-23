@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="330" viewBox="0 0 300 330" font-family="Arial,sans-serif" font-size="16" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round">
+<title>شبکه ترانزیستوری CMOS با سه ورودی A و B و C</title>
+<text x="150" y="19" text-anchor="middle" fill="#122525" stroke="none">VDD</text>
+<path d="M150 25 V40 M150 150 V184 M150 294 V309"/>
+<path d="M138 309h24m-20 5h16m-12 5h8"/>
+<text x="174" y="172" text-anchor="middle" fill="#122525" stroke="none">out</text>
+<circle cx="150" cy="166" r="2.6" fill="#153e3b"/>
+<path d="M150 40 H95v5m0 100v5H205v-30m0-50v-30H150"/>
+<g transform="translate(95 70) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<text x="47" y="75" text-anchor="middle" fill="#122525" stroke="none">B</text>
+<g transform="translate(95 120) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<text x="47" y="125" text-anchor="middle" fill="#122525" stroke="none">C</text>
+<g transform="translate(205 95) rotate(180)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<text x="253" y="100" text-anchor="middle" fill="#122525" stroke="none">A</text>
+<circle cx="150" cy="40" r="2.6" fill="#153e3b"/>
+<circle cx="150" cy="150" r="2.6" fill="#153e3b"/>
+<path d="M150 184 H95 v5 m0 50v5H205v-5m0-50v-5H150"/>
+<g transform="translate(95 214) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="47" y="219" text-anchor="middle" fill="#122525" stroke="none">B</text>
+<g transform="translate(205 214) rotate(180)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="253" y="219" text-anchor="middle" fill="#122525" stroke="none">C</text>
+<circle cx="150" cy="184" r="2.6" fill="#153e3b"/>
+<circle cx="150" cy="244" r="2.6" fill="#153e3b"/>
+<g transform="translate(150 269) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="102" y="274" text-anchor="middle" fill="#122525" stroke="none">A</text>
+</svg>

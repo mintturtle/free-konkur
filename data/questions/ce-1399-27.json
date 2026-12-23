@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-27",
+  "year": 1399,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “aggregated” in paragraph 1 is closest in meaning to ______.",
+  "options": [
+    "clustered",
+    "examined",
+    "exported",
+    "transferred"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-3"
+}

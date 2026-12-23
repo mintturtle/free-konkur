@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-10",
+  "year": 1382,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to this article, which one of the following is not correct?",
+  "options": [
+    "online banking grows fast on the west.",
+    "Pew Internet is a nonprofit organization.",
+    "32% of those surveyed said they did their banking on the Web.",
+    "More people are using teller windows to take care of their banking needs."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-2"
+}

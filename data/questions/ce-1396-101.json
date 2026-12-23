@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-101",
+  "year": 1396,
+  "number": 101,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تحلیل نحوی",
+  "text": "کدام گزینه در مورد گرامر $G$ درست است؟ $S\\to aAa\\mid Bb$، $A\\to aB\\mid\\varepsilon$، $B\\to bB\\mid\\varepsilon$.",
+  "options": [
+    "$LL(1)$ است.",
+    "به ازای تمام $K\\ge1$، $LL(K)$ است.",
+    "$LL(K)$ است به طوری که $K>2$.",
+    "$LL(2)$ است ولی $LL(1)$ نیست."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3,
+      4
+    ]
+  }
+}

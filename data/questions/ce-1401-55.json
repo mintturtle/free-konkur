@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-55",
+  "year": 1401,
+  "number": 55,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "گرامر $\\begin{gathered}S\\to aSd\\mid A\\mid B\\\\A\\to aAc\\mid C\\\\B\\to bBd\\mid C\\\\C\\to bCc\\mid\\varepsilon\\end{gathered}$ کدام‌یک از زبان‌های زیر را توصیف می‌کند؟",
+  "options": [
+    "$L=\\{a^mb^nc^pd^q:m+n=p+q\\}$",
+    "$L=\\{a^mb^nc^pd^q:m+p=n+q\\}$",
+    "$L=\\{a^mb^nc^pd^q:m+n+p=q\\}$",
+    "$L=\\{a^mb^nc^pd^q:m=q,\\ n=p\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

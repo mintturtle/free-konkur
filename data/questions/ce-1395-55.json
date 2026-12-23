@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-55",
+  "year": 1395,
+  "number": 55,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "گرامر",
+  "text": "گرامر زیر چه زبانی را تولید می‌کند؟ $\\lambda$ نمایانگر رشته به طول صفر است و در تمام گزینه‌ها $m,n,k,k_1,k_2\\ge0$. $$\\begin{aligned} S&\\to aSa\\mid B\\mid\\lambda\\\\ Ba&\\to bbBaa\\\\ aB&\\to aaBbbb\\\\ B&\\to\\lambda\\end{aligned}$$",
+  "options": [
+    "$\\{a^nb^{2n}a^{2n}\\}\\cup\\{a^{2n}b^{3n}a^n\\}$",
+    "$\\{a^nb^{2k}a^{n+k}\\}\\cup\\{a^{n+k}b^{3k}a^n\\}$",
+    "$\\{a^nb^{2k}a^{n+2k}\\}\\cup\\{a^{n+2k}b^{3k}a^n\\}$",
+    "$\\{a^{n+k_1}b^ma^{n+k_2}\\mid 2k_1\\le m\\le3k_2\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

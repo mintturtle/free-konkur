@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-29",
+  "year": 1391,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is stated in the passage?",
+  "options": [
+    "Application programs may require the use of remote resources.",
+    "Application programs may require the use of hardware resources.",
+    "Application programs may be coordinated by multiple system software.",
+    "Application programs may be coordinated by multiple system interfaces."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-3"
+}

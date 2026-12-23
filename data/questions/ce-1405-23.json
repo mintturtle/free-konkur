@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-23",
+  "year": 1405,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What does the passage mainly discuss?",
+  "options": [
+    "Two different computer architectures",
+    "The function of memory in computers",
+    "Von Neumann’s role in the development of computers",
+    "The influence of mathematics on computer technology"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-25"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-51",
+  "year": 1399,
+  "number": 51,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "زبان‌های $L_1=\\varnothing$ و $L_2=\\{a\\}$ را در نظر بگیرید. پاسخ $L_1L_2^*\\cup L_1^*$ برابر با کدام مورد است؟",
+  "options": [
+    "$\\varnothing$",
+    "$a^*$",
+    "$\\{\\varepsilon\\}$",
+    "$\\{\\varepsilon,a\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

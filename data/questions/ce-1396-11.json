@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-11",
+  "year": 1396,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "then read",
+    "reading",
+    "to read",
+    "read"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-0"
+}

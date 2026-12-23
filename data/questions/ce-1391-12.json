@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-12",
+  "year": 1391,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "was constructed",
+    "was to construct",
+    "that was constructed",
+    "constructed was"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-0"
+}

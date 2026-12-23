@@ -1,0 +1,24 @@
+{
+  "id": "ce-1399-143",
+  "year": 1399,
+  "number": 143,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و SQL",
+  "text": "مدل رابطه‌ای متناظر با نمودار ER زیر کدام است؟ موجودیت‌های A، B و C هر کدام دو ویژگی دارند که اولی کلید است. رابطه R1 با ویژگی r1 از A به B چند به یک، R2 با ویژگی r2 از A به C یک به چند، و R3 با ویژگی r3 از B به C چند به یک است.",
+  "options": [
+    "$A(\\underline{a1},a2,b1,r1)\\ B(\\underline{b1},b2,c1,r3)\\ C(\\underline{c1},c2,a1,r2)$",
+    "$A(\\underline{a1},a2,b1,\\underline{r1})\\ B(\\underline{b1},b2,c1,\\underline{r3})\\ C(\\underline{c1},c2,a1,\\underline{r2})$",
+    "$A(\\underline{a1},a2)\\ B(\\underline{b1},b2,a1,r1)\\ C(\\underline{c1},c2,b1,r3)\\ R1(\\underline{a1},\\underline{b1},r1)\\ R3(\\underline{b1},\\underline{c1},r3)$",
+    "$A(\\underline{a1},a2)\\ B(\\underline{b1},b2)\\ C(\\underline{c1},c2)\\ R1(\\underline{a1},\\underline{b1},r1)\\ R2(\\underline{a1},\\underline{c1},r2)\\ R3(\\underline{b1},\\underline{c1},r3)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1399-143.svg",
+    "alt": "نمودار سه موجودیت A، B و C و روابط R1، R2 و R3 با کاردینالیتی."
+  }
+}

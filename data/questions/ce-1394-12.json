@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-12",
+  "year": 1394,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "undergo",
+    "undergone",
+    "by undergoing",
+    "undergoing"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-0"
+}

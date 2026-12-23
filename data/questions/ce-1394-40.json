@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-40",
+  "year": 1394,
+  "number": 40,
+  "subject": "محاسبات عددی",
+  "topic": "روش نیوتن",
+  "text": "تابع $f(x)$ در $x=\\alpha$ دارای ریشه مضاعف و $f''$ در همسایگی $\\alpha$ تعریف شده است. اگر دنباله $\\{x_n\\}$ برای حل معادله $f(x)=0$ به روش نیوتن به دست آمده باشد، کدام صحیح است؟ ($a$ و $b$ بین $\\alpha$ و $x_n$ واقع هستند.)",
+  "options": [
+    "$\\frac{x_{n+1}-\\alpha}{(x_n-\\alpha)^2}=\\frac{f''(a)}{2f''(b)}$",
+    "$\\frac{x_{n+1}-\\alpha}{(x_n-\\alpha)^2}=\\frac{f''(a)}{2f'(b)}$",
+    "$\\frac{x_{n+1}-\\alpha}{x_n-\\alpha}=\\frac{f''(a)}{2f''(b)}$",
+    "$\\frac{x_{n+1}-\\alpha}{x_n-\\alpha}=\\frac{f''(a)}{2f'(b)}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

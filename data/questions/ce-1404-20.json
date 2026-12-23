@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-20",
+  "year": 1404,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage provides sufficient information to answer which of the following questions?\nI. In which country was the first computer as we think of it produced?\nII. In what sense were older tools similar to computers?\nIII. How long is the distance to the planet Mars?",
+  "options": [
+    "Only I",
+    "Only II",
+    "I and III",
+    "I and II"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-2"
+}

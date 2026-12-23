@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-5",
+  "number": 5,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The programmer ………… an analogy between the human brain and the computer.",
+  "options": [
+    "drew",
+    "bore",
+    "took",
+    "put"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

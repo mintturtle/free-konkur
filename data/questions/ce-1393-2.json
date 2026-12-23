@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-2",
+  "number": 2,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "This mildly picaresque novel ………… a boy's flight from prep school to an eventful weekend in a big city.",
+  "options": [
+    "recounts",
+    "accumulates",
+    "asserts",
+    "restricts"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

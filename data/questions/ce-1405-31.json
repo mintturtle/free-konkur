@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-31",
+  "year": 1405,
+  "number": 31,
+  "subject": "ریاضی عمومی",
+  "topic": "انتگرال دوگانه",
+  "text": "مقدار عبارت زیر کدام است؟\n$\\int_{1/\\sqrt2}^1\\int_{\\sqrt{1-x^2}}^x xy\\,dy\\,dx+\\int_1^{\\sqrt2}\\int_0^x xy\\,dy\\,dx+\\int_{\\sqrt2}^2\\int_0^{\\sqrt{4-x^2}}xy\\,dy\\,dx$",
+  "options": [
+    "$15/16$",
+    "$15/8$",
+    "$15/4$",
+    "$15/2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

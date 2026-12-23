@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-13",
+  "year": 1405,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 1, which of the following is true about the game known as “Go”?",
+  "options": [
+    "It was first created by AlphaGo.",
+    "It was developed by Google.",
+    "AI is good at playing it.",
+    "It is simpler than chess."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-15"
+}

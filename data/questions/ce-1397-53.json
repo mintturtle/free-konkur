@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-53",
+  "year": 1397,
+  "number": 53,
+  "subject": "طراحی الگوریتم",
+  "topic": "طراحی الگوریتم",
+  "text": "جواب رابطهٔ بازگشتی $T(n)=T(\\sqrt n)+O(\\log\\log n)$ کدام است؟",
+  "options": [
+    "$O(\\log n)$",
+    "$O(\\log^2n)$",
+    "$O(\\log\\log n)$",
+    "$O(\\log^2\\log n)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

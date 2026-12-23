@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-19",
+  "year": 1397,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that natural languages and programming languages are similar in that -----------.",
+  "options": [
+    "their semantic definitions are precise",
+    "they form inter-related families",
+    "their usage contexts are immutable",
+    "they are converging towards a universal language"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-2"
+}

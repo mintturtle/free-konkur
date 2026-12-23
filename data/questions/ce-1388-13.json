@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-13",
+  "year": 1388,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "to be",
+    "out of",
+    "of",
+    "in order to be"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  },
+  "language": "en",
+  "passageId": "ce-1388-en-0"
+}

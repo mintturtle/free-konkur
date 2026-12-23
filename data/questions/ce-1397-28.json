@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-28",
+  "year": 1397,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Black hat hackers -----------.",
+  "options": [
+    "retrieve cyber crimes",
+    "perpetrate computer frauds",
+    "show skills in achieving one's ends by deceit",
+    "are the epitome of all that the public do in a computer network"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-4"
+}

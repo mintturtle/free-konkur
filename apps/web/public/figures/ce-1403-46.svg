@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 160">
+  <title>ماشین متناهی با سه حالت</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#222"/></marker></defs>
+  <g fill="#fff" stroke="#222" stroke-width="2">
+    <circle cx="65" cy="50" r="20"/><circle cx="65" cy="50" r="16"/>
+    <circle cx="235" cy="50" r="20"/>
+    <circle cx="150" cy="132" r="20"/><circle cx="150" cy="132" r="16"/>
+  </g>
+  <g fill="none" stroke="#222" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M5 50H44"/><path d="M82 40Q150 5 217 40"/><path d="M217 59Q150 90 83 59"/>
+    <path d="M84 55Q129 69 145 112"/><path d="M132 123Q89 112 72 69"/>
+    <path d="M163 116Q176 77 219 62"/><path d="M252 40C298 3 315 69 255 57"/>
+  </g>
+  <g text-anchor="middle" fill="#222" font-family="serif" font-size="17">
+    <text x="65" y="56">q₀</text><text x="235" y="56">q₁</text><text x="150" y="138">q₂</text>
+    <text x="150" y="18">a</text><text x="150" y="61">a</text><text x="128" y="83">b</text>
+    <text x="94" y="120">b</text><text x="174" y="89">a</text><text x="289" y="22">b</text>
+  </g>
+</svg>

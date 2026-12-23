@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-118",
+  "year": 1396,
+  "number": 118,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو و بازی",
+  "text": "اگر KB یک پایگاه دانش به صورت منطق گزاره‌ای باشد، کدام جمله نادرست است؟",
+  "options": [
+    "اگر $\\alpha\\models\\beta$، آنگاه $\\neg\\beta\\models\\neg\\alpha$.",
+    "اگر $KB\\models\\alpha$، ممکن است $KB\\land B\\not\\models\\alpha$.",
+    "ممکن است جمله $\\alpha$ وجود داشته باشد که $KB\\not\\models\\alpha$ و $KB\\not\\models\\neg\\alpha$.",
+    "اگر در همه وضعیت‌هایی که KB صحیح است $\\alpha$ هم صحیح باشد، آنگاه $KB\\models\\alpha$."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

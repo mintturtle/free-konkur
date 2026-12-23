@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-27",
+  "year": 1390,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What was the original web mainly used for?",
+  "options": [
+    "Browsing content",
+    "Creating pages in HTML",
+    "Creating and sending e-mail messages",
+    "Interacting with other people"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-3"
+}

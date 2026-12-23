@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-24",
+  "year": 1403,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following statements is true?",
+  "options": [
+    "People from universities rather than companies made up the majority of the organizing committee of the first JCC.",
+    "Developing electronic data-processing systems was among the early activities of Engineering Research Associates.",
+    "More than half of the 1943 electrical engineering graduates of the University of Minnesota joined ERA after the war.",
+    "As the recognition of computer design and engineering as a separate area increased, computer development moved from the industry to the academia."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-3"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-110",
+  "year": 1402,
+  "number": 110,
+  "subject": "پایگاه داده",
+  "topic": "جبر رابطه‌ای",
+  "text": "جداول زیر برای یک باشگاه قایق‌سواری طراحی شده است که در آن قایق‌های فراهم‌شده توسط تعدادی از شرکت‌ها به اعضای باشگاه اجاره داده می‌شوند.\nMember (MID, MName, MDate, MType)\nBoat (BID, Capacity, BType, Company)\nRent (MID, BID, Date, Duration)\nکدام مورد جبر رابطه‌ای معادل شماره اعضایی است که همه قایق‌های از نوع Jet شرکت Yamaha را برای حداقل ۲ ساعت متوالی اجاره کرده‌اند؟",
+  "options": [
+    "$\\Pi_{MID}(\\sigma_{Duration\\ge2\\land Company='Yamaha'\\land BType='Jet'}(Rent\\bowtie Boat))$",
+    "$\\Pi_{MID,BID}(\\sigma_{Duration\\ge2}(Rent))\\div\\Pi_{BID}(\\sigma_{Company='Yamaha'\\land BType='Jet'}(Boat))$",
+    "$\\Pi_{MID}(\\sigma_{Duration\\ge2}(Rent))-\\Pi_{MID}(\\sigma_{Company\ne'Yamaha'\\lor BType\ne'Jet'}(Rent\\bowtie Boat))$",
+    "$\\Pi_{MID}(\\sigma_{Duration\\ge2}(Member\\bowtie Rent))\\cap\\Pi_{MID}(\\sigma_{Company='Yamaha'\\land BType='Jet'}(Rent\\bowtie Boat))$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

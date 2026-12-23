@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-139",
+  "year": 1399,
+  "number": 139,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تولید کد",
+  "text": "کدام تبدیل بهینه‌سازی سرعت اجرای کد تولیدشده را افزایش می‌دهد اما روی حافظه مصرفی آن بی‌تأثیر است؟",
+  "options": [
+    "Copy propagation",
+    "Constant folding",
+    "Dead Code Elimination",
+    "Code motion"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

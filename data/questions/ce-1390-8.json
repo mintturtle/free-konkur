@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-8",
+  "number": 8,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "There is evidence that a(n) ………… to cancer runs in some families.",
+  "options": [
+    "dilemma",
+    "incident",
+    "predisposition",
+    "prospect"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

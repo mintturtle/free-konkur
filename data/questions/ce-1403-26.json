@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-26",
+  "year": 1403,
+  "number": 26,
+  "subject": "ریاضی عمومی",
+  "topic": "اعداد مختلط",
+  "text": "اگر به ازای اعداد حقیقی $x$ و $y$ تساوی $xe^{iy}=(1+i)^{4/3}$ برقرار باشد، آنگاه مقادیر $x$ و $y$ کدام‌اند؟ ($k\\in\\mathbb Z$)",
+  "options": [
+    "$x=2\\sqrt2,\\quad y=\\frac{2k\\pi}{3}$",
+    "$x=2\\sqrt2,\\quad y=\\frac{\\pi}{3}+2k\\pi$",
+    "$x=\\sqrt[3]{4},\\quad y=\\frac{(2k+1)\\pi}{3}$",
+    "$x=\\sqrt[3]{4},\\quad y=\\frac{\\pi}{3}+2k\\pi$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

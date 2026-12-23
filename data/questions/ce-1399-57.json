@@ -1,0 +1,19 @@
+{
+  "id": "ce-1399-57",
+  "year": 1399,
+  "number": 57,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "گرامر زیر را در نظر بگیرید. زبانی که گرامر فوق تولید می‌کند کدام است؟ $$\\begin{aligned} A&\\to DAD\\mid B\\\\ B&\\to 0C1\\mid 1C0\\\\ C&\\to DCD\\mid D\\mid\\varepsilon\\\\ D&\\to0\\mid1\\end{aligned}$$",
+  "options": [
+    "$L(G)=\\{\\omega\\in\\{0,1\\}^*: \\omega=\\omega^R\\}$",
+    "$L(G)=\\{\\omega\\in\\{0,1\\}^*: \\omega\\ne\\omega^R\\}$",
+    "$L(G)=\\{\\omega\\in\\{0,1\\}^*: \\omega=\\varphi\\varphi^R\\}$",
+    "$L(G)=\\{\\omega\\in\\{0,1\\}^*: \\omega\\ne\\varphi\\varphi^R\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  }
+}

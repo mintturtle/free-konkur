@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-26",
+  "year": 1390,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which phrase best describes what people do at social networking sites?",
+  "options": [
+    "They code pages in HTML.",
+    "They interact with other people.",
+    "They gain access to classified information.",
+    "They browse articles and other content."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-3"
+}

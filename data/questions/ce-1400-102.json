@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-102",
+  "year": 1400,
+  "number": 102,
+  "subject": "سیستم عامل",
+  "topic": "سمافور",
+  "text": "کدام مورد سیستم عامل را مجبور می‌کند دستورات $S_1,S_2,S_3,S_4$ را که به ترتیب در پردازه‌های همروند $P_1,P_2,P_3,P_4$ قرار دارند، به همان ترتیب اجرا کند؟ مقدار اولیه سمافورها $a=b=c=0$ است.",
+  "options": [
+    "$\\begin{array}{cccc}P_1&P_2&P_3&P_4\\\\S_1&Wait(a)&Wait(b)&Wait(c)\\\\Signal(a)&S_2&S_3&S_4\\\\&Signal(b)&Signal(c)&\\end{array}$",
+    "$\\begin{array}{cccc}P_1&P_2&P_3&P_4\\\\S_1&Wait(b)&Wait(a)&Wait(a)\\\\Signal(a)&S_2&S_3&Wait(b)\\\\Signal(b)&Signal(a)&Signal(b)&S_4\\end{array}$",
+    "$\\begin{array}{cccc}P_1&P_2&P_3&P_4\\\\S_1&Wait(a)&Wait(a)&Wait(a)\\\\Signal(a)&S_2&Wait(a)&Wait(a)\\\\&Signal(a)&S_3&Wait(a)\\\\&Signal(a)&Signal(a)&S_4\\\\&&Signal(a)&Signal(a)\\\\&&Signal(a)&Signal(a)\\\\&&&Signal(a)\\\\&&&Signal(a)\\end{array}$",
+    "$\\begin{array}{cccc}P_1&P_2&P_3&P_4\\\\S_1&Wait(a)&Wait(a)&Wait(a)\\\\Wait(a)&S_2&Signal(b)&Signal(b)\\\\Signal(b)&Signal(b)&S_3&Signal(c)\\\\Signal(c)&Signal(c)&Signal(c)&S_4\\end{array}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-29",
+  "year": 1393,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which one of the followings is not necessary to achieve a secure transaction via Internet?",
+  "options": [
+    "Data encryption",
+    "User authentication",
+    "Third party detection",
+    "Message integrity scheme"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-3"
+}

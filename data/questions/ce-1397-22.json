@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-22",
+  "year": 1397,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "This passage is mainly about -----------.",
+  "options": [
+    "Comparing programming languages to artificial languages",
+    "Introducing the characteristics of programming languages",
+    "Introducing the characteristics of artificial languages",
+    "Comparing artificial languages to natural languages"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-2"
+}

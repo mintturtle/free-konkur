@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-5",
+  "number": 5,
+  "year": 1383,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Computer manufactures donate equipment to schools ………….",
+  "options": [
+    "in 2000",
+    "to get tax deductions",
+    "to increase their sales",
+    "to teach students how to operate computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

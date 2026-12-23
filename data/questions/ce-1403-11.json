@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-11",
+  "year": 1403,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “debate” in paragraph 1 is closest in meaning to ………… .",
+  "options": [
+    "finding",
+    "discussion",
+    "experiment",
+    "classification"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-1"
+}

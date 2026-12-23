@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-111",
+  "year": 1396,
+  "number": 111,
+  "subject": "پایگاه داده",
+  "topic": "جبر و حساب رابطه‌ای",
+  "text": "فرض کنید دید V1 روی جداول S و SP با دستور CREATE VIEW V1 AS SELECT SID AS ID, SUM(QTY) AS SQTY FROM SP JOIN S WHERE Level>10 GROUP BY SID تعریف شده است. دستور SELECT ID, SQTY FROM V1 WHERE SQTY>1000 با نگاشت E/C به چه دستوری در سطح ادراکی تبدیل می‌شود؟",
+  "options": [
+    "SELECT ID, SQTY FROM SP JOIN S WHERE Level>10 GROUP BY SID HAVING SQTY>1000",
+    "SELECT ID, SQTY FROM SP JOIN S WHERE Level>10 AND SQTY>1000 GROUP BY ID",
+    "SELECT SID AS ID, SUM(QTY) AS SQTY FROM SP JOIN S WHERE Level>10 GROUP BY SID HAVING SUM(QTY)>1000",
+    "SELECT SID AS ID, SUM(QTY) AS SQTY FROM SP JOIN S WHERE Level>10 AND SUM(QTY)>1000 GROUP BY SID"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

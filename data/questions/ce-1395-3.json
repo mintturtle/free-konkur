@@ -1,0 +1,21 @@
+{
+  "id": "ce-1395-3",
+  "number": 3,
+  "year": 1395,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Since Jack did not want a speeding ticket, he tried to ………… the police officer by giving her a compliment.",
+  "options": [
+    "convict",
+    "appease",
+    "reinforce",
+    "escape"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

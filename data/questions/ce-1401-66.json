@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-66",
+  "year": 1401,
+  "number": 66,
+  "subject": "ساختمان داده",
+  "topic": "ساختمان داده و رشد توابع",
+  "text": "در کدام مورد، توابع به ترتیب صعودی (و نه اکیداً صعودی) بر مبنای رشد تابع از سمت چپ به راست مرتب شده‌اند؟",
+  "options": [
+    "$\\log n,\\log^2 n,\\log n^2,n\\log^2 n,\\log n!,\\log n^n$",
+    "$\\log n,\\log n^2,\\log^2 n,n\\log^2 n,\\log n^n,\\log n!$",
+    "$\\log n,\\log^2 n,\\log n^2,\\log n!,\\log n^n,n\\log^2 n$",
+    "$\\log n,\\log n^2,\\log^2 n,\\log n^n,\\log n!,n\\log^2 n$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-15",
+  "year": 1404,
+  "number": 15,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following statements is true?",
+  "options": [
+    "Computer ethics was in part developed as a response to the threat posed by hackers and other intruders who do not follow ethical standards.",
+    "Extensive use of the technology has decreased the risk of potentially unethical activities such as violation of individual privacy.",
+    "Hackers utilize computer ethics as an opportunity to employ computing technology and its related disciplines to their own advantage.",
+    "Computer ethics concerns the practices that govern the production of computer units in  a way that does not damage the best interest either of corporations or of consumers."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-1"
+}

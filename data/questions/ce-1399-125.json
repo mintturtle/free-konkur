@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-125",
+  "year": 1399,
+  "number": 125,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو و منطق",
+  "text": "در مورد دو گزاره منطقی زیر کدام گزینه صحیح است؟ الف) $(A\\land\\neg A)\\Rightarrow B$؛ ب) $(A\\lor\\neg A)\\Rightarrow(A\\land\\neg A)$.",
+  "options": [
+    "الف Valid و ب Unsatisfiable است.",
+    "الف Valid و ب Satisfiable است.",
+    "الف Satisfiable و ب Valid است.",
+    "هر دو Satisfiable هستند."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

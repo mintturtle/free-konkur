@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-20",
+  "year": 1395,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is correct:",
+  "options": [
+    "Maintaining online friend is not a time consuming task",
+    "Having a lot of online friends relieves your stress level",
+    "Having a lot of online friends prevents you from making real friends",
+    "You would gain true public acceptability by having a lot of online friends"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-1"
+}

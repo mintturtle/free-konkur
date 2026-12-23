@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-132",
+  "year": 1399,
+  "number": 132,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تجزیه",
+  "text": "نمونه‌ای از ساختار structure در C به شرح زیر است. تعداد توکن‌های متمایز تشخیص داده‌شده توسط تحلیل‌گر لغوی کدام است؟",
+  "options": [
+    "۸",
+    "۱۰",
+    "۱۳",
+    "۱۵"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  },
+  "code": "struct node {\n  int x;\n  char c;\n  struct node *next;\n}"
+}

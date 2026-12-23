@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-6",
+  "year": 1385,
+  "number": 6,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "By Vaio Pocket, Sony introduces a new ………….",
+  "options": [
+    "genre",
+    "function",
+    "interface",
+    "digital player"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-2"
+}

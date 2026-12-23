@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-2",
+  "number": 2,
+  "year": 1383,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In order to operate a computer, a student does not have to be ………….",
+  "options": [
+    "musical",
+    "versatile",
+    "in grade school",
+    "especially bright"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

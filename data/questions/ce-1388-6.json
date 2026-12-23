@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-6",
+  "number": 6,
+  "year": 1388,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "After doing this project, we will ………… a new project later this year.",
+  "options": [
+    "bear on",
+    "break up",
+    "stand out",
+    "embark on"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

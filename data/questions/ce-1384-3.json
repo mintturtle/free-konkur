@@ -1,0 +1,22 @@
+{
+  "id": "ce-1384-3",
+  "year": 1384,
+  "number": 3,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is meant by the primaries as stated in the passage?",
+  "options": [
+    "The basic colors.",
+    "Yellow and cyan colors.",
+    "The trick to generate more colors.",
+    "The standard red, green, and blue colors."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1384-en-1"
+}

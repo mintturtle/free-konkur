@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-23",
+  "year": 1391,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, cloud computing providers",
+  "options": [
+    "supply mobile apps to Internet users.",
+    "provide computing services via the Internet.",
+    "are marketing firms specializing in Internet technologies.",
+    "are all situated in the same physical location."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-2"
+}

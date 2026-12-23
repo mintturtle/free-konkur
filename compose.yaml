@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: freekonkur
+      POSTGRES_PASSWORD: local-dev
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U freekonkur"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+  api:
+    build: .
+    command: pnpm --filter api start
+    environment:
+      API_HOST: 0.0.0.0
+      DATABASE_URL: postgres://freekonkur:local-dev@db:5432/freekonkur
+    depends_on:
+      db:
+        condition: service_healthy
+  web:
+    build: .
+    command: pnpm --filter web start
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      - api
+volumes:
+  pgdata:

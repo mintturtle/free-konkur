@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-16",
+  "year": 1399,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "All of the following are mentioned in paragraph 1 about the mathematical models in CAE except ______.",
+  "options": [
+    "Researchers are still working on their design",
+    "They are based on the Newtonian laws of mechanics",
+    "A range of specific models are possible",
+    "A single technique of numerical analysis is employed to solve these models"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-1"
+}

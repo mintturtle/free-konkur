@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-20",
+  "year": 1394,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined term “rage” in this context means:",
+  "options": [
+    "become outrageous",
+    "to extravagant",
+    "grossly offensive to decency, authority, etc",
+    "to spread rapidly and uncontrollably"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-2"
+}

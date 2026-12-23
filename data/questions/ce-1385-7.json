@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-7",
+  "year": 1385,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements would be the best comment on the qualities of the two devices?",
+  "options": [
+    "Sony Digital Player has more options and even though more expensive can be more economical.",
+    "Sony Digital Player controls more functions and navigates through menus as compared to iPod.",
+    "Sony Digital Player with more options can be less effective and more complicated to use when compared to iPod.",
+    "All of the above."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-2"
+}

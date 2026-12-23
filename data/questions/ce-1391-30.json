@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-30",
+  "year": 1391,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, operating systems typically manage",
+  "options": [
+    "information interchange with I/O devices.",
+    "information interchange among external systems.",
+    "information interchange with network administrators.",
+    "information interchange among program components."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-3"
+}

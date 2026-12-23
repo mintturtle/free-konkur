@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="320" viewBox="0 0 465 320" font-family="Arial,sans-serif" font-size="16" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round">
+<title>لچ با ورودی D، معکوس‌کننده Q5 و Q6 و بازخورد از خروجی معکوس</title>
+<path d="M20 149H70 M120 149H275 V99H299 M275 149V199H299 M180 149V102 M180 52V32 M180 149V170 M180 270V292 M335 74V54 M335 124V174 M335 224V244 M335 149H432 M392 149V6H144V77 M392 149V312H122V245H144"/>
+<text x="12" y="154" text-anchor="middle" fill="#122525" stroke="none">D</text>
+<g transform="translate(95 149) rotate(90)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="95" y="106" text-anchor="middle" fill="#122525" stroke="none">CLK</text>
+<text x="95" y="182" text-anchor="middle" fill="#122525" stroke="none">Q1</text>
+<g transform="translate(180 77) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<g transform="translate(180 195) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="118" y="200" text-anchor="middle" fill="#122525" stroke="none">CLK</text>
+<path d="M99 181H137 M139 195H144"/>
+<g transform="translate(180 245) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="180" y="26" text-anchor="middle" fill="#122525" stroke="none">VDD</text>
+<path d="M168 292h24m-20 5h16m-12 5h8"/>
+<g transform="translate(335 99) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<g transform="translate(335 199) rotate(0)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="335" y="46" text-anchor="middle" fill="#122525" stroke="none">VDD</text>
+<path d="M323 244h24m-20 5h16m-12 5h8"/>
+<text x="203" y="81" text-anchor="middle" fill="#122525" stroke="none">Q2</text>
+<text x="203" y="201" text-anchor="middle" fill="#122525" stroke="none">Q3</text>
+<text x="203" y="250" text-anchor="middle" fill="#122525" stroke="none">Q4</text>
+<text x="356" y="105" text-anchor="middle" fill="#122525" stroke="none">Q5</text>
+<text x="356" y="205" text-anchor="middle" fill="#122525" stroke="none">Q6</text>
+<text x="247" y="139" text-anchor="middle" fill="#122525" stroke="none">V1</text>
+<text x="442" y="155" text-anchor="middle" fill="#122525" stroke="none">Q̅</text>
+<circle cx="180" cy="149" r="2.6" fill="#153e3b"/>
+<circle cx="275" cy="149" r="2.6" fill="#153e3b"/>
+<circle cx="335" cy="149" r="2.6" fill="#153e3b"/>
+<circle cx="392" cy="149" r="2.6" fill="#153e3b"/>
+</svg>

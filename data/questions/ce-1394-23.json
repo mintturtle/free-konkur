@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-23",
+  "year": 1394,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided passage, what is the key challenge for the smart city realisation?",
+  "options": [
+    "Connecting people",
+    "Data analysis",
+    "Integration of networks",
+    "Seamless architecture model"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-3"
+}

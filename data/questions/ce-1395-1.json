@@ -1,0 +1,21 @@
+{
+  "id": "ce-1395-1",
+  "number": 1,
+  "year": 1395,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "That ………… car has none of the features, like power windows and steering, that make modern cars so great.",
+  "options": [
+    "antiquated",
+    "superficial",
+    "aesthetic",
+    "hazardous"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

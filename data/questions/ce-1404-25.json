@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-25",
+  "year": 1404,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In which position marked by [1], [2], [3] or [4], can the following sentence best be inserted in the passage?\nBalancing the required isolation and interaction is difficult, but after decades of research a few systems are emerging as top candidates for large-scale quantum information processing.",
+  "options": [
+    "[4]",
+    "[3]",
+    "[2]",
+    "[1]"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-3"
+}

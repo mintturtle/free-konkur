@@ -1,0 +1,22 @@
+{
+  "id": "ce-1400-29",
+  "year": 1400,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What can be correctly inferred from the passage about low-code platforms?",
+  "options": [
+    "Coding skills help us obtain their full benefits.",
+    "Only development teams can efficiently use them.",
+    "They may vary according to their functionality, architecture and flexibility.",
+    "They support a company’s operations without the need for any workforce."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1400-en-3"
+}

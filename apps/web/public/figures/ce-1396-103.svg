@@ -1,0 +1,72 @@
+<svg width="292pt" height="202pt"
+ viewBox="0.00 0.00 291.60 201.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 190.8)">
+<title>type</title>
+<polygon fill="white" stroke="transparent" points="-10.8,10.8 -10.8,-190.8 280.8,-190.8 280.8,10.8 -10.8,10.8"/>
+<!-- root -->
+<g id="node1" class="node">
+<title>root</title>
+<text text-anchor="middle" x="135" y="-158.3" font-family="Times,serif" font-size="14.00">→</text>
+</g>
+<!-- left -->
+<g id="node2" class="node">
+<title>left</title>
+<text text-anchor="middle" x="99" y="-86.3" font-family="Times,serif" font-size="14.00">→</text>
+</g>
+<!-- root&#45;&gt;left -->
+<g id="edge1" class="edge">
+<title>root&#45;&gt;left</title>
+<path fill="none" stroke="black" d="M126.1,-143.7C120.52,-132.85 113.36,-118.92 107.8,-108.1"/>
+</g>
+<!-- right -->
+<g id="node3" class="node">
+<title>right</title>
+<text text-anchor="middle" x="171" y="-86.3" font-family="Times,serif" font-size="14.00">×</text>
+</g>
+<!-- root&#45;&gt;right -->
+<g id="edge2" class="edge">
+<title>root&#45;&gt;right</title>
+<path fill="none" stroke="black" d="M143.9,-143.7C149.48,-132.85 156.64,-118.92 162.2,-108.1"/>
+</g>
+<!-- a -->
+<g id="node4" class="node">
+<title>a</title>
+<text text-anchor="middle" x="27" y="-14.3" font-family="Times,serif" font-size="14.00">int</text>
+</g>
+<!-- left&#45;&gt;a -->
+<g id="edge3" class="edge">
+<title>left&#45;&gt;a</title>
+<path fill="none" stroke="black" d="M81.2,-71.7C70.04,-60.85 55.71,-46.92 44.59,-36.1"/>
+</g>
+<!-- b -->
+<g id="node5" class="node">
+<title>b</title>
+<text text-anchor="middle" x="99" y="-14.3" font-family="Times,serif" font-size="14.00">int</text>
+</g>
+<!-- left&#45;&gt;b -->
+<g id="edge4" class="edge">
+<title>left&#45;&gt;b</title>
+<path fill="none" stroke="black" d="M99,-71.7C99,-60.85 99,-46.92 99,-36.1"/>
+</g>
+<!-- c -->
+<g id="node6" class="node">
+<title>c</title>
+<text text-anchor="middle" x="171" y="-14.3" font-family="Times,serif" font-size="14.00">int</text>
+</g>
+<!-- right&#45;&gt;c -->
+<g id="edge5" class="edge">
+<title>right&#45;&gt;c</title>
+<path fill="none" stroke="black" d="M171,-71.7C171,-60.85 171,-46.92 171,-36.1"/>
+</g>
+<!-- d -->
+<g id="node7" class="node">
+<title>d</title>
+<text text-anchor="middle" x="243" y="-14.3" font-family="Times,serif" font-size="14.00">int</text>
+</g>
+<!-- right&#45;&gt;d -->
+<g id="edge6" class="edge">
+<title>right&#45;&gt;d</title>
+<path fill="none" stroke="black" d="M188.8,-71.7C199.96,-60.85 214.29,-46.92 225.41,-36.1"/>
+</g>
+</g>
+</svg>

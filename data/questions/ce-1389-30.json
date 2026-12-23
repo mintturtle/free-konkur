@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-30",
+  "year": 1389,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following best describes the organization of the passage?",
+  "options": [
+    "A description of language data processing is followed by a list of examples.",
+    "Persuasive opinions on the use of computer in language data processing are given.",
+    "Several applications of language data processing are described and example are given.",
+    "Various applications of language data processing are compared and contrasted."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-3"
+}

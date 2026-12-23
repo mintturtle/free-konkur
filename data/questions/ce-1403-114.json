@@ -1,0 +1,19 @@
+{
+  "id": "ce-1403-114",
+  "year": 1403,
+  "number": 114,
+  "subject": "پایگاه داده",
+  "topic": "قیود پایگاه داده",
+  "text": "فرض کنید دو جدول داریم.\n— جدول Employees با ستون‌های Name، EmployeeID، DepartmentID، Age و Salary.\n— جدول Departments با ستون‌های DepartmentID، DepartmentName و Budget.\n— ستون DepartmentID در جدول Employees، کلید خارجی مرتبط با ستون DepartmentID در جدول Departments است.\n\nفرض کنید می‌خواهید اطمینان حاصل کنید که مجموع حقوق کارمندان در هر بخش از بودجه آن بخش تجاوز نمی‌کند. کدام پرس‌وجو به‌درستی یک Assertion را برای این قاعده تعریف می‌کند؟",
+  "options": [
+    "```sql\nALTER TABLE Employees ADD CONSTRAINT SalaryBudgetCheck\nCHECK (SUM(Salary) <= (SELECT Budget FROM Departments\nWHERE DepartmentID = Employees.DepartmentID));\n```",
+    "```sql\nCREATE ASSERTION SalaryBudgetCheck\nCHECK (NOT EXISTS (SELECT E.DepartmentID FROM Employees E\nWHERE SUM(E.Salary) > (SELECT D.Budget FROM Departments D\nWHERE D.DepartmentID = E.DepartmentID)));\n```",
+    "```sql\nCREATE ASSERTION SalaryBudgetCheck AS CHECK\n(SELECT SUM(E.Salary) FROM Employees E GROUP BY E.DepartmentID\n<= SELECT D.Budget FROM Departments D WHERE D.DepartmentID = E.DepartmentID);\n```",
+    "```sql\nCREATE TRIGGER SalaryBudgetCheck BEFORE INSERT OR UPDATE ON\nEmployees FOR EACH ROW EXECUTE RPOCEDURE CheckSalaryBudget();\n```"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-30",
+  "year": 1395,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What happens to your digital clone after you die?",
+  "options": [
+    "Digital clone is transported to heaven after you die",
+    "Digital clone lives as long as your physical clone lives",
+    "Digital clone continues to live in virtual world forever",
+    "Digital clone is highly dependent to your brain, so it would die if you die"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-3"
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="303" height="165" viewBox="0 0 303 165" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>گیت NAND سه‌ورودی با خازن بار بین خروجی و زمین.</title>
+<path d="M25 42H86M25 61H86M25 80H86M86 29H128A32 32 0 0 1 128 93H86ZM170 61H230V96M208 96H252M208 103H252M230 103V128H216L230 148L244 128H230" />
+<circle cx="165" cy="61" r="5" fill="white"/>
+<text x="273" y="106" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Cʟ</text>
+</svg>

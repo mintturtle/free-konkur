@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-22",
+  "year": 1396,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, in the beginning of the virus era __________.",
+  "options": [
+    "viruses stopped the execution of host programs",
+    "most viruses would spread from file to file",
+    "self-replicating codes were developed",
+    "macro viruses were the most common propagation vector"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-2"
+}

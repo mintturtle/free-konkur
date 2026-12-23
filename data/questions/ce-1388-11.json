@@ -1,0 +1,22 @@
+{
+  "id": "ce-1388-11",
+  "year": 1388,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "Too strange",
+    "Too strangely",
+    "Strangely enough",
+    "Strange enough"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1388-en-0"
+}

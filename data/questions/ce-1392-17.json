@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-17",
+  "year": 1392,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is said about green computing?",
+  "options": [
+    "It has been adopted by major IT corporations.",
+    "It tends to increase the costs associated with computing.",
+    "It highlights the importance of energy efficiency.",
+    "It will adversely affect the advancement of computing."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-1"
+}

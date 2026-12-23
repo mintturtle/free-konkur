@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-34",
+  "year": 1395,
+  "number": 34,
+  "subject": "ریاضی مهندسی",
+  "topic": "مانده",
+  "text": "مانده تابع $f(z)=(1-\\cos z)\\sin\\frac1z$ در نقطه تکین $z=0$ کدام است؟",
+  "options": [
+    "صفر",
+    "$-\\sum_{n=2}^\\infty\\frac1n$",
+    "$-\\sum_{n=2}^\\infty\\frac1{n!}$",
+    "$-\\sum_{n=2}^\\infty\\frac1{n!(n+1)!}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

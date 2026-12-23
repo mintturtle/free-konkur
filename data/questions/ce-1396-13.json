@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-13",
+  "year": 1396,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "slowing taking",
+    "to slowly take",
+    "and slowly takes",
+    "that slowly takes"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-0"
+}

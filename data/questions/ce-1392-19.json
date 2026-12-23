@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-19",
+  "year": 1392,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that",
+  "options": [
+    "all hardware devices are dangerous to the environment.",
+    "out-of-use computers may pollute the environment.",
+    "due to its nonphysical nature, software cannot affect the environment.",
+    "CO₂ is the most hazardous material associated with computing."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-1"
+}

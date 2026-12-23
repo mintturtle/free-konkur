@@ -1,0 +1,21 @@
+{
+  "id": "ce-1394-1",
+  "number": 1,
+  "year": 1394,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Being an honest person, she was unwilling to ………… Peter in the swindle he had planned.",
+  "options": [
+    "confirm",
+    "abet",
+    "jeopardize",
+    "impede"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

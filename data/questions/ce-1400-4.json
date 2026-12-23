@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-4",
+  "number": 4,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The movement of clouds may seem to be …………, but scientists know that there is a pattern to how they move.",
+  "options": [
+    "compatible",
+    "specific",
+    "transient",
+    "random"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

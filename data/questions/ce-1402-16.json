@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-16",
+  "year": 1402,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Following the passage, which one is NOT true?",
+  "options": [
+    "CAPTCHAs are used to protect a given system against bots.",
+    "CAPTCHAs are used to improve website security.",
+    "CAPTCHAs require thousands of hours to be resolved.",
+    "CAPTCHAs are used to improve the service quality of a given system."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-2"
+}

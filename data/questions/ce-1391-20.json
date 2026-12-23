@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-20",
+  "year": 1391,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that",
+  "options": [
+    "no software engineers will lose their jobs in the future.",
+    "software engineers will not be affected by outsourcing.",
+    "all programming tasks will be outsourced in the long run.",
+    "outsourcing will adversely affect the demand for computer programmers."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-1"
+}

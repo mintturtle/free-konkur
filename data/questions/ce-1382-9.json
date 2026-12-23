@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-9",
+  "year": 1382,
+  "number": 9,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Daily check of balance are done by:",
+  "options": [
+    "Instant-messaging software users.",
+    "online users and teller windows users alike.",
+    "online travelers who reserve their travel booking online.",
+    "online users as nearly as likely as they use instant-messaging software."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-2"
+}

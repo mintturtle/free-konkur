@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-43",
+  "year": 1403,
+  "number": 43,
+  "subject": "ریاضیات گسسته",
+  "topic": "ترکیبیات",
+  "text": "دستگاه معادلات $x+y+z=10=a+b+c+d$ در مجموعه اعداد طبیعی، چند دسته جواب دارد؟",
+  "options": [
+    "$\\binom92\\times\\binom93$",
+    "$\\binom92+\\binom93$",
+    "$\\binom{11}2\\times\\binom{11}3$",
+    "$\\binom{11}2+\\binom{11}3$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

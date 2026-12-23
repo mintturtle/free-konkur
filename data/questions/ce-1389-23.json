@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-23",
+  "year": 1389,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The second paragraph is mainly about ………….",
+  "options": [
+    "the first stored-program computers",
+    "computers which were designed in the U.S.",
+    "machines which were patterned after Edvac",
+    "large computer manufacturers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-2"
+}

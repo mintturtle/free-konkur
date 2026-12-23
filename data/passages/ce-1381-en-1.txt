@@ -1,0 +1,5 @@
+In dueling press releases, Intel and IBM both laid claim this summer to having built the world’s fastest silicon-based transistor. The two companies’ accomplishments involved distinct technologies, each of which breaks new ground, experts explained but for very different reasons.
+
+Intel’s innovation will enable it to pack faster and smaller transistors into its microprocessors. IBM’s feat will allow companies designing faster communications equipment to keep silicon-based chips instead of switching to more expensive, less familiar technologies. Intel’s new research device is faster, but IBM’s is much closer to commercialization.
+
+“It’s like comparing a new breed of apples with a new breed of oranges,” said Dan Hutcheson, President of VLSI Research firm located in San Jose, Calif. “One is redder, one is oranger. They’re both sweeter.”

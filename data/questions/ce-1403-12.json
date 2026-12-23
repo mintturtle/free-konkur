@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-12",
+  "year": 1403,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 1, which of the following is true about the first virus created?",
+  "options": [
+    "The jury is still out regarding the appearance of the first virus.",
+    "There is a unanimous agreement that Dr. Cohen created it.",
+    "It was created as part of an academic research to reveal the vulnerability of academic computer systems.",
+    "It was created by Dr. Cohen in the mid-20th century to defend computers from self-replicating programs."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-1"
+}

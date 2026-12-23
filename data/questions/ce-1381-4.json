@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-4",
+  "year": 1381,
+  "number": 4,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the “last mile” of communication networks?",
+  "options": [
+    "Satellites.",
+    "Local Loops.",
+    "Wireless networks.",
+    "Fixed cellular networks."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-2"
+}

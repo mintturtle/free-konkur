@@ -1,0 +1,21 @@
+{
+  "id": "ce-1402-57",
+  "year": 1402,
+  "number": 57,
+  "subject": "طراحی الگوریتم",
+  "topic": "تحلیل پیچیدگی",
+  "text": "مرتبه زمانی الگوریتم زیر کدام است؟",
+  "options": [
+    "$O(n)$",
+    "$O(n\\log n)$",
+    "$O(n^2)$",
+    "$\\Theta(n)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "code": "for (i = 1; i <= n; i++)\n    for (j = 1; j <= floor(n/i); j++)\n        S.O;"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-13",
+  "year": 1404,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 1, the appearance of the computer technology and the internet in the 20th century ………….",
+  "options": [
+    "fully closed the gap that once existed between technology and human intellect",
+    "in a way resulted in some new questions about their ethical dimensions",
+    "increased the gap between ethical and unethical usage of data",
+    "prevented any opportunity of unethical usage of private data"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-1"
+}

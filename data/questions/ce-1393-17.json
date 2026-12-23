@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-17",
+  "year": 1393,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided text, exponential growth of data traffic is due to:",
+  "options": [
+    "Heterogenous networks deployment need.",
+    "Role of devices in macrocell, picocells and femtocells.",
+    "Security signalling overhead for data protection and privacy.",
+    "Wireless communication coverage on heterogeneous networks."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-1"
+}

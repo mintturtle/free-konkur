@@ -1,0 +1,19 @@
+The need for computing large amounts of military data in World War II led to the
+development of a large relay computer at Bell Telephone Laboratories. This computer, like
+smaller ones developed there by George R. Stibitz in the early 1940’s, was made entirely from
+standard telephone and teletype components, such as relays, paper tape punches, and paper tape
+readers.
+
+In this computer, built in 1946, sequences of instructions were read from looped paper tapes.
+Most instructions took one to two seconds to perform. Twenty numbers of seven digits could be
+stored. This was the first system to have storage of numbers as a separate function, to provide
+loops and branches in programs, and to stress self-checking and unattended operation.
+
+Meanwhile, Aiken was building the Mark II computer; this large relay machine was
+completed in 1947. The IBM Corp. built a relay computer called the Selective Sequence
+Electronic Calculator in 1948. The machine mainly contained relays, but it also used some
+electronic circuits for arithmetic operations.
+
+The top speed of a relay computer was 10 additions per second. By the late 1940’s, it was
+clear that the relay as a computer component had been made obsolete by the electronic circuit,
+which provided much higher operating speeds.

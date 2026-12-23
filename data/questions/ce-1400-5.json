@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-5",
+  "number": 5,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Since my math class was very difficult for me, I consider the B that I got for the course to be a great ………….",
+  "options": [
+    "illusion",
+    "triumph",
+    "obligation",
+    "disapproval"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1400-22",
+  "year": 1400,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to Leech, corpus linguistics ………….",
+  "options": [
+    "is not a new methodology",
+    "can completely change language teaching",
+    "is mostly focused on competence rather than performance",
+    "is making us revisit our deep-seated ideas about language"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1400-en-2"
+}

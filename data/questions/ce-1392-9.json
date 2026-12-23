@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-9",
+  "number": 9,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "One popular misconception is that these subsidies produce lower food prices, and so are a ………… to consumers. This analysis ignores the fact that consumers are also paying for these subsidies through taxes.",
+  "options": [
+    "transfer",
+    "device",
+    "boon",
+    "status"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

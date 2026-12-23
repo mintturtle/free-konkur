@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-9",
+  "year": 1404,
+  "number": 9,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (9)?",
+  "options": [
+    "that are now part",
+    "which now being part",
+    "now are parts",
+    "had now been parts"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-0"
+}

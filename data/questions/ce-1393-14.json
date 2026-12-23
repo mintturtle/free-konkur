@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-14",
+  "year": 1393,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "some of which",
+    "some of them",
+    "some of those",
+    "of them some"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-0"
+}

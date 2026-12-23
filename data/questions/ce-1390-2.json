@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-2",
+  "number": 2,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The story ………… the lives of people in the last century.",
+  "options": [
+    "depicts",
+    "settles",
+    "persists",
+    "contends"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

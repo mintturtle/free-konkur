@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-119",
+  "year": 1401,
+  "number": 119,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و نرمال‌سازی",
+  "text": "جدول‌های $Student(Stn,Name)$، $Course(Code,CName)$ و $Taken(Mark,SStn,CCode)$ داده‌ شده‌اند. کدام مورد توصیف کوئری زیر است؟ $\\begin{array}{l}\\texttt{SELECT Name FROM Student S WHERE NOT EXISTS (}\\\\\\quad\\texttt{SELECT * FROM Taken T JOIN Student ON Stn = SStn}\\\\\\quad\\texttt{WHERE Name = 'Mina Asadi' AND NOT EXISTS (}\\\\\\qquad\\texttt{SELECT * FROM Taken B WHERE B.SStn = S.SSn}\\\\\\qquad\\texttt{AND T.CCode = B.CCode))}\\end{array}$",
+  "options": [
+    "دانشجویانی که همهٔ درس‌هایی را که مینا اسدی اخذ کرده، اخذ کرده‌اند.",
+    "دانشجویانی که هیچ‌یک از درس‌های اخذشده توسط مینا اسدی را اخذ نکرده‌اند.",
+    "دانشجویانی که همهٔ درس‌هایی را که مینا اسدی اخذ نکرده، اخذ کرده‌اند.",
+    "دانشجویانی که فقط درس‌هایی را اخذ کرده‌اند که مینا اسدی اخذ نکرده است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

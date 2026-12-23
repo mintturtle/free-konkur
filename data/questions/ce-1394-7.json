@@ -1,0 +1,21 @@
+{
+  "id": "ce-1394-7",
+  "number": 7,
+  "year": 1394,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The people who had lost their homes in the fire tried to ………… whatever was salvageable from the ruins of that fire.",
+  "options": [
+    "confront",
+    "extinguish",
+    "exclude",
+    "glean"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

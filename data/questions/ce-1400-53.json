@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-53",
+  "year": 1400,
+  "number": 53,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "گرامر",
+  "text": "گرامر زیر چه زبانی را تولید می‌کند؟ ($\\varepsilon$ بیانگر رشته تهی است.) $\\begin{aligned}S&\\to S_1B\\\\S_1&\\to aS_1b\\\\bB&\\to bbbB\\\\aS_1b&\\to aa\\\\B&\\to\\varepsilon\\end{aligned}$",
+  "options": [
+    "$L(G)=\\{a^{n+1}b^{n+k}\\mid n\\ge1,\\ k=-1,1,3,5,\\ldots\\}$",
+    "$L(G)=\\{a^nb^{n+2k}\\mid n\\ge2,\\ k=0,1,2,\\ldots\\}$",
+    "$L(G)=\\{a^{n+1}b^{n+k}\\mid n\\ge1,\\ k\\ge0\\}$",
+    "$L(G)=\\{a^nb^m\\mid n\\ge2,\\ m\\ge0\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

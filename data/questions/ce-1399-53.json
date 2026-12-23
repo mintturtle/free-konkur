@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-53",
+  "year": 1399,
+  "number": 53,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "زبان $L=\\{ab,aa,baa\\}$ را در نظر بگیرید. کدام‌یک از رشته‌های زیر در $L^*$ وجود دارند؟ الف) abaabaaabaa؛ ب) aaaabaaaa؛ ج) baaaaabaaab؛ د) baaaaabaa",
+  "options": [
+    "الف و ب و ج",
+    "الف و ب و د",
+    "الف و ج و د",
+    "ب و ج و د"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

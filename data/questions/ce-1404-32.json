@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-32",
+  "year": 1404,
+  "number": 32,
+  "subject": "ریاضی عمومی",
+  "topic": "انتگرال سطحی",
+  "text": "میدان برداری $\\vec F(x,y,z)=2\\vec i-\\vec j+4\\vec k$ را درنظر بگیرید. اگر $S$ سطح نیمه بالایی چنبره $0\\le u\\le\\pi$، $0\\le v\\le2\\pi$ و $((1+2\\cos u)\\cos v,(1+2\\cos u)\\sin v,\\sin u)$ باشد، آنگاه مقدار $\\iint_S\\vec F\\cdot d\\vec S$، کدام است؟",
+  "options": [
+    "$0$",
+    "$16\\pi$",
+    "$32\\pi$",
+    "$64\\pi$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

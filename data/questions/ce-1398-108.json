@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-108",
+  "year": 1398,
+  "number": 108,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "با توجه به پایگاه داده زیر، کدام کد SQL لیست تمام کتاب‌هایی را نمایش می‌دهد که تمام نسخه‌های آن‌ها امانت گرفته شده است؟ وقتی کتاب هنوز در امانت است EndDate برابر null است.\n```text\nuser(UID, name, Contact)\nBOOK(BID, Title, Publisher, TotalNumber)\nBORROWING(UID, BID, StartDate, EndDate)\n```\n```sql\n-- a\nwith tbl as (\n  select BORROWING.BID, count(BORROWING.BID) as cnt\n  from BORROWING, BOOK\n  where BOOK.BID=BORROWING.BID and EndDate is null\n  group by BORROWING.BID)\nselect tbl.BID from tbl, BOOK\nwhere tbl.BID=BOOK.BID and BOOK.TotalNumber=cnt\n-- b\nselect BID from BOOK b1\nwhere (select count(UID) from BORROWING\n       where BORROWING.BID=b1.BID and BORROWING.EndDate is null)=b1.TotalNumber\n-- c\nselect BID, TotalNumber from BORROWING, BOOK\nwhere BOOK.BID=BORROWING.BID and EndDate is null\ngroup by BORROWING.BID\nhaving count(BID)=TotalNumber\n```",
+  "options": [
+    "a و b",
+    "a و c",
+    "b و c",
+    "a و b و c"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

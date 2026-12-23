@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-5",
+  "number": 5,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "During the winter storm, the road conditions were so ………… that schools were cancelled for a week.",
+  "options": [
+    "reckless",
+    "deplorable",
+    "superficial",
+    "erratic"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

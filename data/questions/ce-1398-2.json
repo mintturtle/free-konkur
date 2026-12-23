@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-2",
+  "number": 2,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Named by Portuguese explorer Ferdinand Magellan, who believed it to be free of ………… storms, the Pacific Ocean is not, in fact, so pacific.",
+  "options": [
+    "violent",
+    "distant",
+    "temporary",
+    "pointless"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

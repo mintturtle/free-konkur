@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-37",
+  "year": 1394,
+  "number": 37,
+  "subject": "آمار و احتمال مهندسی",
+  "topic": "برآورد گشتاوری",
+  "text": "فرض کنید $x_1,\\ldots,x_n$ یافته‌های یک نمونه تصادفی از جامعه‌ای با تابع چگالی احتمال $f(x;\\theta)=\\begin{cases}(\\theta+1)x^\\theta&0<x<1\\\\0&\\text{otherwise}\\end{cases}$ باشد. برآورد $\\theta$ به روش گشتاوری کدام است؟",
+  "options": [
+    "$\\frac{\\bar x-1}{1-2\\bar x}$",
+    "$\\frac{2\\bar x+1}{1-\\bar x}$",
+    "$\\frac{2\\bar x-1}{1-\\bar x}$",
+    "$\\frac{2\\bar x-1}{1+\\bar x}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ce-1398-96",
+  "year": 1398,
+  "number": 96,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیگنال‌ها و سیستم‌ها",
+  "text": "اگر $X(j\\omega)$ تبدیل فوریه سیگنال $x(t)$ باشد، کدام گزینه درست است؟ نمودار سیگنال از $t=-1$ تا $t=0$ مقدار ۱ دارد، از $(0,1)$ خطی به $(1,0)$ می‌رسد و در خارج از این بازه صفر است.",
+  "options": [
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}X^2(j\\omega)d\\omega=1$",
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}\\lvert X(j\\omega)\\rvert^2d\\omega=1$",
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}X^2(j\\omega)d\\omega=2$",
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}\\lvert X(j\\omega)\\rvert^2d\\omega=2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1398-96.svg",
+    "alt": "سیگنال از منفی یک تا صفر ثابت و سپس تا یک با شیب منفی است."
+  }
+}

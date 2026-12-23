@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: freekonkur
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a production database password}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "freekonkur"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    image: ${FREEKONKUR_IMAGE:?Set the deployed image}
+    restart: unless-stopped
+    command: pnpm --filter api start
+    environment:
+      API_HOST: 0.0.0.0
+      DATABASE_URL: postgres://freekonkur:${POSTGRES_PASSWORD}@db:5432/freekonkur
+  web:
+    image: ${FREEKONKUR_IMAGE:?Set the deployed image}
+    restart: unless-stopped
+    command: pnpm --filter web start
+    ports:
+      - "127.0.0.1:13000:3000"
+  # Apply the schema and import the checked-in question bank before starting the app.
+  seed:
+    profiles: [maintenance]
+    image: ${FREEKONKUR_IMAGE:?Set the deployed image}
+    command: pnpm seed
+    environment:
+      DATABASE_URL: postgres://freekonkur:${POSTGRES_PASSWORD}@db:5432/freekonkur
+volumes:
+  pgdata:

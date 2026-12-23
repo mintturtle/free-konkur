@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-36",
+  "year": 1398,
+  "number": 36,
+  "subject": "ریاضی عمومی",
+  "topic": "ریاضی عمومی",
+  "text": "اگر $\\cos^2x+\\cos^2y+\\sin^2z=\\frac32+\\frac\\pi4-z$ باشد، مقدار $\\frac{\\partial z}{\\partial x}\\frac{\\partial z}{\\partial y}$ در نقطه $(\\frac\\pi4,\\frac\\pi4,\\frac\\pi4)$ کدام است؟",
+  "options": [
+    "$\\frac14$",
+    "$-\\frac14$",
+    "$-\\frac12$",
+    "$\\frac12$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ce-1398-94",
+  "year": 1398,
+  "number": 94,
+  "subject": "الکترونیک دیجیتال",
+  "topic": "مدارهای CMOS",
+  "text": "در مدار زیر، برای کشف اشکال چسبیدگی به یک در گره $E$ (E SA1) کدام بردار ورودی باید به مدار داده شود؟\n$E=\\operatorname{NAND}(a,b)$، $G=\\operatorname{NAND}(E,c)$، $H=\\operatorname{NAND}(c,d)$ و خروجی $\\operatorname{NAND}(G,H)$ است.",
+  "options": [
+    "$abcd=0110$",
+    "$abcd=0111$",
+    "$abcd=1110$",
+    "$abcd=1111$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1398-94.svg",
+    "alt": "چهار گیت NAND با گره E در خروجی گیت ورودی‌های a و b."
+  }
+}

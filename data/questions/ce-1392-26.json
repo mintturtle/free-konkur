@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-26",
+  "year": 1392,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Code refactoring typically",
+  "options": [
+    "preserves the structure of the code.",
+    "cleans the code of viruses and other malware.",
+    "enriches the behavior of the code.",
+    "improves the intelligibility of the code."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-3"
+}

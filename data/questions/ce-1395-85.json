@@ -1,0 +1,24 @@
+{
+  "id": "ce-1395-85",
+  "year": 1395,
+  "number": 85,
+  "subject": "الکترونیک دیجیتال",
+  "topic": "چیدمان CMOS",
+  "text": "چینش (Layout) زیر چه تابعی را پیاده‌سازی می‌کند؟",
+  "options": [
+    "XOR",
+    "XNOR",
+    "NOR",
+    "NAND"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1395-85.svg",
+    "alt": "چینش ترانزیستورهای CMOS، شبکه‌های فلزی و اتصالات پلی و اکتیو"
+  }
+}

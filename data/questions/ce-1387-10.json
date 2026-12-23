@@ -1,0 +1,21 @@
+{
+  "id": "ce-1387-10",
+  "number": 10,
+  "year": 1387,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "With so little money available, repairs must remain a low ………….",
+  "options": [
+    "priority",
+    "application",
+    "incentive",
+    "adjustment"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

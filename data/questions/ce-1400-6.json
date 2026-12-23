@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-6",
+  "number": 6,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The hardware store sells ………… stones made of plastic that you can open and hide a house key in. Then you can hide the key by leaving the “stone” somewhere near your door.",
+  "options": [
+    "confidential",
+    "artificial",
+    "superficial",
+    "metaphorical"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

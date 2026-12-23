@@ -1,0 +1,21 @@
+{
+  "id": "ce-1381-25",
+  "year": 1381,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "A proposal on a product design defines the project and how to reach the objectives. The closest in meaning to “objectives” is ...... .",
+  "options": [
+    "origins",
+    "goals",
+    "definitions",
+    "descriptions"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

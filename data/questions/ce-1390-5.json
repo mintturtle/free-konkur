@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-5",
+  "number": 5,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The association works to promote the ………… of retired people as active and useful members of the community.",
+  "options": [
+    "status",
+    "posture",
+    "disclosure",
+    "standpoint"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-1",
+  "number": 1,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "In the central highlands of New Guinea the sudden ………… from the society of the stone ax to the society of sailing ships (and now of airplanes) has not been easy to make.",
+  "options": [
+    "manifestation",
+    "deterioration",
+    "transition",
+    "sophistication"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

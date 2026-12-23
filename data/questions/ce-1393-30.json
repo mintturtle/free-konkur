@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-30",
+  "year": 1393,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which system is commonly used for data encryption?",
+  "options": [
+    "Data security system",
+    "Data hiding system",
+    "Private-key system",
+    "Public-key system"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-3"
+}

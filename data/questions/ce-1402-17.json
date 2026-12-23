@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-17",
+  "year": 1402,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "All of the following, according to the passage, are true EXCEPT a computer can easily ----------.",
+  "options": [
+    "generate a challenge to encourage human users of websites",
+    "verify human users via a CAPTCHA",
+    "generate a CAPTCHA",
+    "grade a CAPTCHA"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-14",
+  "year": 1397,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "and the innocent exonerated",
+    "and exonerates the innocent",
+    "in order for innocent to exonerate",
+    "which it exonerates the innocent"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-0"
+}

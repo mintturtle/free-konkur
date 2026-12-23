@@ -1,0 +1,21 @@
+{
+  "id": "ce-1387-6",
+  "number": 6,
+  "year": 1387,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "In some areas, floodwaters caused ………… damage and a great loss of life.",
+  "options": [
+    "empirical",
+    "persistent",
+    "successive",
+    "widespread"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

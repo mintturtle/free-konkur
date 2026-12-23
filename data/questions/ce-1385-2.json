@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-2",
+  "number": 2,
+  "year": 1385,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, how successful has the endeavor been so far?",
+  "options": [
+    "Successful to bring the three main approaches together.",
+    "DVRs such as the TiVo have made access to programs easier.",
+    "The challenge is underway; however, access to the video content is necessary.",
+    "The big websites have offered programs for video-search, text search, and speech search."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-1"
+}

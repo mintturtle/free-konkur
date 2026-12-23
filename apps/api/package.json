@@ -1,0 +1,25 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "seed": "tsx src/seed.ts",
+    "test": "vitest run",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "5",
+    "@fastify/rate-limit": "10",
+    "drizzle-orm": "0.44",
+    "postgres": "3",
+    "ajv": "8",
+    "tsx": "4"
+  },
+  "devDependencies": {
+    "typescript": "5",
+    "@types/node": "24",
+    "vitest": "4"
+  }
+}

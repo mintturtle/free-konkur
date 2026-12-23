@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="92" viewBox="0 0 422 92" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>پنج معکوس‌کننده سری با بازخورد خروجی آخر به ورودی اول.</title>
+<path d="M32 46v32l30 -16Z" />
+<circle cx="66" cy="62" r="4" fill="white"/>
+<path d="M70 62h37" />
+<path d="M107 46v32l30 -16Z" />
+<circle cx="141" cy="62" r="4" fill="white"/>
+<path d="M145 62h37" />
+<path d="M182 46v32l30 -16Z" />
+<circle cx="216" cy="62" r="4" fill="white"/>
+<path d="M220 62h37" />
+<path d="M257 46v32l30 -16Z" />
+<circle cx="291" cy="62" r="4" fill="white"/>
+<path d="M295 62h37" />
+<path d="M332 46v32l30 -16Z" />
+<circle cx="366" cy="62" r="4" fill="white"/>
+<path d="M370 62h37" />
+<path d="M407 62V16H12V62H32" />
+</svg>

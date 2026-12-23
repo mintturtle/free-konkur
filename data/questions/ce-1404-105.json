@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-105",
+  "year": 1404,
+  "number": 105,
+  "subject": "شبکه‌های کامپیوتری",
+  "topic": "ذخیره‌سازی موقت",
+  "text": "در کدام مورد، همه پروتکل‌ها از قابلیت ذخیره‌سازی موقت (cache) اطلاعات وضعیت استفاده می‌کنند؟",
+  "options": [
+    "ARP، OSPF و QUIC",
+    "HTTP، BGP و TCP",
+    "WWW/HTTP، DNS و UDP",
+    "WWW/HTTP، DNS و BGP"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

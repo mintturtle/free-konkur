@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-83",
+  "year": 1405,
+  "number": 83,
+  "subject": "معماری کامپیوتر",
+  "topic": "سطوح انتزاع",
+  "text": "کدام گزینه ارتباط بین System Architecture، Microarchitecture و ISA را به‌درستی در سامانه‌های کامپیوتری براساس سطوح انتزاع نشان می‌دهد؟ (ترتیب از بالا به پایین)",
+  "options": [
+    "Software → ISA → Microarchitecture → System Architecture → Hardware",
+    "Software → ISA → Microarchitecture → Hardware → System Architecture",
+    "ISA → Software → Microarchitecture → System Architecture → Hardware",
+    "Software → ISA → System Architecture → Microarchitecture → Hardware"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

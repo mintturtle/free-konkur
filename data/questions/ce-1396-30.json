@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-30",
+  "year": 1396,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The paragraph following this passage would most likely be about __________.",
+  "options": [
+    "cost models",
+    "flight training",
+    "computer animation",
+    "applications of CAD in medicine"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-3"
+}

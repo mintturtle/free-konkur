@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-104",
+  "year": 1405,
+  "number": 104,
+  "subject": "شبکه‌های کامپیوتری",
+  "topic": "DNS",
+  "text": "فرض کنید در سامانه DNS رکوردهای زیر موجود باشند:\nاگر یک resolver بخواهد نشانی IP مربوط به www.cs.example.edu را به دست آورد، کدام گزینه درست است؟",
+  "options": [
+    "رکورد A مربوط به ns1.cs-dns.net برای یافتن name server لازم است، اما نشانی IP نهایی www.cs.example.edu از دنبال کردن رکورد CNAME و سپس رکورد A به دست می‌آید.",
+    "رکورد CNAME مستقیماً نشانی IP نهایی میزبان را مشخص می‌کند.",
+    "رکورد NS مستقیماً نشانی IP نهایی میزبان را مشخص می‌کند.",
+    "چون رکورد NS وجود دارد، دیگر نیازی به رکورد A نیست."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "code": "(cs.example.edu,ns1.cs-dns.net,Type NS,600)\n(ns1.cs-dns.net,198.51.100.53,Type A,600)\n(www.cs.example.edu,webhost.cloud.net,Type CNAME,600)\n(webhost.cloud.net,203.0.113.8,Type A,600)"
+}

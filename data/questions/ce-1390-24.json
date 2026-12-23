@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-24",
+  "year": 1390,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The main point of paragraph 3 is to describe:",
+  "options": [
+    "the potential of networks",
+    "the potential of computer storage",
+    "the quantitative progress in the use of computers",
+    "the potential of computer simulation"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-2"
+}

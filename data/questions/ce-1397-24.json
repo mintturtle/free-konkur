@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-24",
+  "year": 1397,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following can be inferred from the passage?",
+  "options": [
+    "Effective application of DevOps requires changeability of standards.",
+    "DevOps can improve the quality of the artifacts produced.",
+    "Practitioners unanimously agree that DevOps is strategically effective.",
+    "DevOps is mainly concerned with project management activities."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-3"
+}

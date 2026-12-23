@@ -1,0 +1,24 @@
+{
+  "id": "ce-1397-136",
+  "year": 1397,
+  "number": 136,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیگنال‌ها و سیستم‌ها",
+  "text": "سیگنال $x(t)=A\\cos(\\omega_0t+\\varphi)$ از سیستم LTI با پاسخ فرکانسی $H(j\\omega)=j|\\omega|$ عبور می‌کند. خروجی کدام است؟",
+  "options": [
+    "$-A\\omega_0\\cos(\\omega_0 t+\\varphi)$",
+    "$jA\\omega_0\\cos(\\omega_0 t+\\varphi)$",
+    "$-A\\omega_0\\sin(\\omega_0 t-\\varphi)$",
+    "$jA\\omega_0\\sin(\\omega_0 t+\\varphi)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1397-136.svg",
+    "alt": "بلوک سیستم LTI بین ورودی کسینوسی و خروجی y(t)."
+  }
+}

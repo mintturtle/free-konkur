@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-26",
+  "year": 1396,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What does the passage mainly discuss?",
+  "options": [
+    "Computer graphics applications",
+    "Routine uses of computers",
+    "Computers as the architects of the future",
+    "The rapidly growing field of computer science"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-3"
+}

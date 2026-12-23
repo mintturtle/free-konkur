@@ -1,0 +1,21 @@
+{
+  "id": "ce-1404-3",
+  "number": 3,
+  "year": 1404,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "In most people, the charitable and ………… motives operate in some reasonable kind of balance.",
+  "options": [
+    "obvious",
+    "high",
+    "selfish",
+    "prime"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

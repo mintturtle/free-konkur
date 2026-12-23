@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-107",
+  "year": 1395,
+  "number": 107,
+  "subject": "کامپایلر",
+  "topic": "تقدم عملگر",
+  "text": "در گرامر داده شده، کدام یک از زوج پایانه‌های زیر (از چپ به راست) بیش از یک رابطه تقدم عملگر (Operator Precedence) دارند؟ $$\\begin{aligned}S&\\to\\text{(}\\,A\\\\S&\\to a\\\\A&\\to Sa\\,\\text{)}\\end{aligned}$$",
+  "options": [
+    "`(,a`",
+    "`(,(`",
+    "`),a`",
+    "`a,a`"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

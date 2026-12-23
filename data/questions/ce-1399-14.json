@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-14",
+  "year": 1399,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "it",
+    "which",
+    "that",
+    "that it"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-0"
+}

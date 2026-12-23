@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-1",
+  "number": 1,
+  "year": 1382,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which one of the following reasons is not the driving force behind the necessity for the computer graphics curriculum’s change?",
+  "options": [
+    "Changes in abilities of incoming students.",
+    "Changes in preparation and interest of incoming student.",
+    "Dramatic changes in the principles of the computer graphics.",
+    "Improvement in computer graphics related hardware and software technologies."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-1"
+}

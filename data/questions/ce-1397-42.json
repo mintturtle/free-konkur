@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-42",
+  "year": 1397,
+  "number": 42,
+  "subject": "معادلات دیفرانسیل",
+  "topic": "معادلات دیفرانسیل",
+  "text": "تبدیل لاپلاس معکوس تابع $\\frac{s}{s^2+4s+5}$ کدام است؟",
+  "options": [
+    "$e^{2t}(\\cos t-2\\sin t)$",
+    "$e^{2t}(\\cos t+2\\sin t)$",
+    "$e^{-2t}(\\cos t-2\\sin t)$",
+    "$e^{-4t}(\\cos t+2\\sin t)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

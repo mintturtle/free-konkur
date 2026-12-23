@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-8",
+  "year": 1383,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The price of a computer is now ………….",
+  "options": [
+    "rising",
+    "too high for most schools",
+    "affordable for most schools",
+    "preventing schools from buying computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

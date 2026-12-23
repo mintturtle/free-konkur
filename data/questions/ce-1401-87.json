@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-87",
+  "year": 1401,
+  "number": 87,
+  "subject": "مدار منطقی",
+  "topic": "مدار ترتیبی و مخاطره",
+  "text": "در پیاده‌سازی تابع $f(a,b,c,d)=\\sum m(1,5,6,7,8,9,11)+d(10,12,14)$ با حداقل تعداد گیت، برای کدام تغییر ورودی پتانسیل بروز Hazard وجود دارد؟",
+  "options": [
+    "$0101\\leftrightarrow0001$",
+    "$0111\\leftrightarrow0110$",
+    "$1110\\leftrightarrow1010$",
+    "$0001\\leftrightarrow1001$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

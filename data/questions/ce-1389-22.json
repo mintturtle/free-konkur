@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-22",
+  "year": 1389,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, Mauchly and Eckert’s Univac ………….",
+  "options": [
+    "was produced and sold in large quantities",
+    "competed against other commercially available delay-line computers",
+    "was licenced by the U.S. Bureau of the Census",
+    "was designed based on the design of Edvac"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-2"
+}

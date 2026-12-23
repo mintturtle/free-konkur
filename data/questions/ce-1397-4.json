@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-4",
+  "number": 4,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "When many of the spoken languages of the Native American Indians were ………… as a result of colonialism by English, French, Spanish or Portuguese, they became extinct.",
+  "options": [
+    "distributed",
+    "replicated",
+    "illustrated",
+    "replaced"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-17",
+  "year": 1396,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The paragraph that precedes this passage most likely deals with __________.",
+  "options": [
+    "nostalgia in the 1990s",
+    "recording methods before 1983",
+    "the other uses of laser beams",
+    "major stars in the recording industry"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-1"
+}

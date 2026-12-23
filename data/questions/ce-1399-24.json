@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-24",
+  "year": 1399,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following words is closer in meaning to “avert”?",
+  "options": [
+    "Clear",
+    "Avoid",
+    "Resolve",
+    "Forfeit"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-2"
+}

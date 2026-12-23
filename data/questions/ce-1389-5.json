@@ -1,0 +1,21 @@
+{
+  "id": "ce-1389-5",
+  "number": 5,
+  "year": 1389,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "………… refers to the fact of two or more things becoming one.",
+  "options": [
+    "Disposition",
+    "Consensus",
+    "Confluence",
+    "Compromise"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

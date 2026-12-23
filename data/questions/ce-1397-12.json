@@ -1,0 +1,23 @@
+{
+  "id": "ce-1397-12",
+  "year": 1397,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "in spite of",
+    "in relation to",
+    "no matter",
+    "regardless of"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3,
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-0"
+}

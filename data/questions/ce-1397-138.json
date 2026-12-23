@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-138",
+  "year": 1397,
+  "number": 138,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیگنال‌ها و سیستم‌ها",
+  "text": "ورودی یک سیستم حقیقی و LTI سیگنال $\\sin(2\\pi t+\\pi/4)+\\cos(4\\pi t-\\pi/4)$ و خروجی آن $2\\sin(2\\pi t)+2\\cos(4\\pi t)$ است. کدام رابطه دربارهٔ پاسخ فرکانسی $H(j2\\pi f)$ درست است؟",
+  "options": [
+    "$|H(j4\\pi)|e^{j\\angle H(j2\\pi)}=\\sqrt2j$",
+    "$|H(j2\\pi)|e^{j\\angle H(j4\\pi)}=\\sqrt2j$",
+    "$|H(j2\\pi)|e^{j\\angle H(j4\\pi)}=\\sqrt2(1-j)$",
+    "$|H(j4\\pi)|e^{j\\angle H(j2\\pi)}=\\sqrt2(1-j)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

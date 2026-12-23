@@ -1,0 +1,21 @@
+{
+  "id": "ce-1395-7",
+  "number": 7,
+  "year": 1395,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Publicly available Web services (e.g. Google, InfoSeek, Northernlight and AltaVista) ………… various techniques to speed up and refine their searches.",
+  "options": [
+    "specify",
+    "capture",
+    "determine",
+    "employ"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-3",
+  "number": 3,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The two companies worked in ………… and lowered their prices to make their rival company collapse.",
+  "options": [
+    "ambivalence",
+    "validity",
+    "chaos",
+    "collusion"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

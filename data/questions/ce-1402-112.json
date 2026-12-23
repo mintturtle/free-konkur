@@ -1,0 +1,19 @@
+{
+  "id": "ce-1402-112",
+  "year": 1402,
+  "number": 112,
+  "subject": "پایگاه داده",
+  "topic": "تجزیه بی‌کاست",
+  "text": "در رابطه $R(A,B,C,D,E)$ با وجود وابستگی تابعی $(C,D)\\to E$، کدام‌یک از تجزیه‌های زیر برای این رابطه، یک تجزیه بی‌کاست (Lossless, Nonless) است؟",
+  "options": [
+    "$R_1(A,B,C,D),\\ R_2(D,E)$",
+    "$R_1(A,B,D),\\ R_2(A,B,C,E)$",
+    "$R_1(A,B,C,D),\\ R_2(A,C,D,E)$",
+    "$R_1(A,B),\\ R_2(C,D,E)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  }
+}

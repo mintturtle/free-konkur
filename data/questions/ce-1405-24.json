@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-24",
+  "year": 1405,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following is true?",
+  "options": [
+    "The Harvard computer architecture is widely regarded as being more cost-effective than the alternative architectural designs used in computing systems.",
+    "In the Von Neumann architecture, instructions and data are stored in separate memory spaces, a design that enables flexible and adaptable program execution.",
+    "The Von Neumann architecture has lost its significance in computer system design due to the emergence of more modern and efficient alternatives and is no longer relevant.",
+    "In Harvard computer architecture, the CPU can simultaneously fetch instructions and access data, thereby eliminating the need for sequential waiting between these processes."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-25"
+}

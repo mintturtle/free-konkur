@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="210" viewBox="0 0 210 210" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>چهار ربع از بالا چپ در جهت ساعت B، E، D، C و مربع A در مرکز با هر چهار ناحیه هم‌مرز است.</title>
+<rect x="15" y="15" width="90" height="90" fill="white"/>
+<text x="38" y="42" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B</text>
+<rect x="15" y="105" width="90" height="90" fill="white"/>
+<text x="38" y="178" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">C</text>
+<rect x="105" y="15" width="90" height="90" fill="white"/>
+<rect x="106" y="16" width="88" height="88" fill="#ff9889" stroke="none"/>
+<text x="172" y="42" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">E</text>
+<rect x="105" y="105" width="90" height="90" fill="white"/>
+<rect x="106" y="106" width="88" height="88" fill="#ffdf63" stroke="none"/>
+<text x="172" y="178" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D</text>
+<rect x="60" y="60" width="90" height="90" fill="white"/>
+<text x="105.0" y="111.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+</svg>

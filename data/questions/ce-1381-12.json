@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-12",
+  "year": 1381,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In his software acquisition decision framework development, the authors promises to ...... .",
+  "options": [
+    "offer a general cost-benefit decision framework which would take into account the major tradeoffs a firm faces when making its decision",
+    "offer a general cost-benefit decision framework without addressing the major tradeoffs a firm would face when making its decision",
+    "develop insights into the characteristics of the software projects that would be most beneficial to its target",
+    "develop a framework that only offers firms a basis for their software acquisition’s cost structure"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-3"
+}

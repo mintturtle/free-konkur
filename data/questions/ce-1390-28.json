@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-28",
+  "year": 1390,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which is the best description of web 2.0 sites?",
+  "options": [
+    "They are content-driven sites.",
+    "They are like blogs, but better.",
+    "They are faster to browse than before.",
+    "They are platforms for interaction."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-3"
+}

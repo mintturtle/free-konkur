@@ -1,0 +1,24 @@
+{
+  "id": "ce-1396-103",
+  "year": 1396,
+  "number": 103,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تحلیل نحوی",
+  "text": "درخت تجزیه‌ای با ریشه $\\to$، فرزند چپ $\\to$ و فرزند راست $\\times$ دارد. دو فرزند هرکدام از گره‌های داخلی نوع $\\mathrm{int}$ دارند. درخت معرف کدام نوع عبارت است؟",
+  "options": [
+    "$(\\mathrm{int}\\to\\mathrm{int})\\to(\\mathrm{int}\\times\\mathrm{int})$",
+    "$((\\mathrm{int}\\times\\mathrm{int})\\to\\mathrm{int})\\to\\mathrm{int}$",
+    "$(\\mathrm{int}\\to\\mathrm{int})\\times(\\mathrm{int}\\to\\mathrm{int})$",
+    "$(\\mathrm{int}\\times\\mathrm{int})\\to(\\mathrm{int}\\to\\mathrm{int})$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1396-103.svg",
+    "alt": "درخت تجزیه با ریشه پیکان و فرزندان پیکان و ضرب که هر کدام دو برگ int دارند."
+  }
+}

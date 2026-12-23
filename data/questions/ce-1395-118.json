@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-118",
+  "year": 1395,
+  "number": 118,
+  "subject": "پایگاه داده",
+  "topic": "جبر و حساب رابطه‌ای",
+  "text": "معادل حساب رابطه‌ای یا جبر رابطه‌ای پرس‌وجوی «نام دانشجویانی که حداقل یک درس عملی (درسی که COTYPE آن برابر p باشد) در ترم ۲ سال ۹۴–۹۵ انتخاب کرده باشند» کدام است؟\n\n```text\nST(STID, STNAME, STLEVEL, STMAJOR)\nCO(COID, CONAME, COTYPE, CREDIT)\nSTCO(STID, COID, YR, TR, GRADE)\nRANGVAR STX OVER ST\nRANGVAR COX OVER CO\nRANGVAR STCOX OVER STCO\n\nA) STX.STNAME WHERE EXISTS STCOX (STCOX.YR='94-95' AND STCOX.TR='2' AND\n   STCOX.STID=STX.STID AND EXISTS COX (COX.COID=STCOX.COID AND COX.COTYPE='p'))\n```\n$$B)\\quad\\pi_{STNAME}(ST\\bowtie(\\sigma_{YR='94-95'\\land TR='2'}(STCO)\\bowtie\\sigma_{COTYPE='p'}(CO)))$$\n```text\nC) STX.STNAME WHERE NOT EXISTS STCOX (STCOX.YR='94-95' AND STCOX.TR='2' AND\n   STCOX.STID=STX.STID AND NOT EXISTS COX (COX.COID=STCOX.COID AND COX.COTYPE='p'))\n```\n$$D)\\quad\\pi_{STNAME}(\\sigma_{YR='94-95'\\land TR='2'\\land COTYPE='p'}(ST\\bowtie(STCO\\bowtie CO)))$$",
+  "options": [
+    "فقط C",
+    "فقط A و B",
+    "فقط C و D",
+    "A و B و D"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

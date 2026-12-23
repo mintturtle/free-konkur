@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-17",
+  "year": 1399,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 1, modeling moving mechanical systems cannot be performed without ______.",
+  "options": [
+    "complex differential equations",
+    "developing simulators for cars",
+    "a profound understanding of algebra",
+    "the numerical analysis of differential algebraic systems"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-1"
+}

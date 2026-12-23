@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-26",
+  "year": 1401,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In connectionless packet networks, a packet is lost due to ----------.",
+  "options": [
+    "data delivery in many systems",
+    "unreliable real-time services",
+    "network congestion",
+    "connection release"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-3"
+}

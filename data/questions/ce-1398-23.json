@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-23",
+  "year": 1398,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following is a disadvantage of magnetic tape?",
+  "options": [
+    "Low storage capacity",
+    "Slow access speed",
+    "High power consumption",
+    "Low security and stability"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-2"
+}

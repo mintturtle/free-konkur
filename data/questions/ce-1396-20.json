@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-20",
+  "year": 1396,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, it can be concluded that __________.",
+  "options": [
+    "compact discs require a lot of special care",
+    "analog records will eventually be difficult to obtain",
+    "people didn't enjoy good music until the advent of the compact disc",
+    "people will eventually stop buying compact discs because they last indefinitely"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-1"
+}

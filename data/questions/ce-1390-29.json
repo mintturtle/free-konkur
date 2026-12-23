@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-29",
+  "year": 1390,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What do web 2.0 sites rely on?",
+  "options": [
+    "Users creating content",
+    "Fast internet connections",
+    "Articles written by professional journalists",
+    "Secure communication paths"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-3"
+}

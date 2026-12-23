@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-26",
+  "year": 1393,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the best title for this passage?",
+  "options": [
+    "Public-key vs. Private-key",
+    "Safe Data Transfer",
+    "Data Encryption techniques",
+    "Data Security Challenges"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-3"
+}

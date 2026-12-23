@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-19",
+  "year": 1396,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The tone of the passage could best be described as __________.",
+  "options": [
+    "positive",
+    "negative",
+    "humorous",
+    "argumentative"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-1"
+}

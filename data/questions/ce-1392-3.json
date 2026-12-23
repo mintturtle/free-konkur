@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-3",
+  "number": 3,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Federica expressed doubt about the existence of true altruism, claiming that no one makes a ………… without expecting to receive something in return in one form or another.",
+  "options": [
+    "facility",
+    "hypothesis",
+    "premise",
+    "sacrifice"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,201 @@
+<svg width="675pt" height="431pt"
+ viewBox="0.00 0.00 675.00 431.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 427)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-427 671,-427 671,4 -4,4"/>
+<!-- X -->
+<g id="node1" class="node">
+<title>X</title>
+<polygon fill="none" stroke="black" points="107,-134 0,-134 0,-98 107,-98 107,-134"/>
+<text text-anchor="middle" x="53.5" y="-112.3" font-family="Times,serif" font-size="14.00">Decoder x₁x₀</text>
+</g>
+<!-- R0 -->
+<g id="node4" class="node">
+<title>R0</title>
+<polygon fill="none" stroke="black" points="267.5,-161 213.5,-161 213.5,-125 267.5,-125 267.5,-161"/>
+<text text-anchor="middle" x="240.5" y="-139.3" font-family="Times,serif" font-size="14.00">R0</text>
+</g>
+<!-- X&#45;&gt;R0 -->
+<g id="edge1" class="edge">
+<title>X&#45;&gt;R0</title>
+<path fill="none" stroke="black" d="M107.02,-123.66C137.8,-128.16 175.9,-133.72 203.33,-137.72"/>
+<polygon fill="black" stroke="black" points="202.88,-141.19 213.29,-139.17 203.9,-134.27 202.88,-141.19"/>
+<text text-anchor="middle" x="147" y="-135.8" font-family="Times,serif" font-size="14.00">load 0</text>
+</g>
+<!-- R1 -->
+<g id="node6" class="node">
+<title>R1</title>
+<polygon fill="none" stroke="black" points="576,-334 522,-334 522,-298 576,-298 576,-334"/>
+<text text-anchor="middle" x="549" y="-312.3" font-family="Times,serif" font-size="14.00">R1</text>
+</g>
+<!-- X&#45;&gt;R1 -->
+<g id="edge6" class="edge">
+<title>X&#45;&gt;R1</title>
+<path fill="none" stroke="black" d="M57.01,-134.27C66.9,-198.19 109.27,-408 239.5,-408 239.5,-408 239.5,-408 459,-408 495.38,-408 521.62,-370.38 535.82,-343.25"/>
+<polygon fill="black" stroke="black" points="539.02,-344.69 540.34,-334.18 532.75,-341.57 539.02,-344.69"/>
+<text text-anchor="middle" x="367" y="-411.8" font-family="Times,serif" font-size="14.00">load 1</text>
+</g>
+<!-- R2 -->
+<g id="node8" class="node">
+<title>R2</title>
+<polygon fill="none" stroke="black" points="576,-166 522,-166 522,-130 576,-130 576,-166"/>
+<text text-anchor="middle" x="549" y="-144.3" font-family="Times,serif" font-size="14.00">R2</text>
+</g>
+<!-- X&#45;&gt;R2 -->
+<g id="edge11" class="edge">
+<title>X&#45;&gt;R2</title>
+<path fill="none" stroke="black" d="M107.38,-107.67C144.3,-102.56 194.78,-97 239.5,-97 239.5,-97 239.5,-97 413,-97 448.75,-97 486.58,-112.84 513.07,-126.87"/>
+<polygon fill="black" stroke="black" points="511.5,-129.99 521.95,-131.72 514.86,-123.85 511.5,-129.99"/>
+<text text-anchor="middle" x="367" y="-100.8" font-family="Times,serif" font-size="14.00">load 2</text>
+</g>
+<!-- R3 -->
+<g id="node10" class="node">
+<title>R3</title>
+<polygon fill="none" stroke="black" points="576,-36 522,-36 522,0 576,0 576,-36"/>
+<text text-anchor="middle" x="549" y="-14.3" font-family="Times,serif" font-size="14.00">R3</text>
+</g>
+<!-- X&#45;&gt;R3 -->
+<g id="edge16" class="edge">
+<title>X&#45;&gt;R3</title>
+<path fill="none" stroke="black" d="M76.29,-97.97C109.38,-72.49 175.26,-29 239.5,-29 239.5,-29 239.5,-29 459,-29 476.37,-29 495.5,-26.91 511.56,-24.55"/>
+<polygon fill="black" stroke="black" points="512.28,-27.98 521.62,-22.99 511.2,-21.07 512.28,-27.98"/>
+<text text-anchor="middle" x="367" y="-32.8" font-family="Times,serif" font-size="14.00">load 3</text>
+</g>
+<!-- Y -->
+<g id="node2" class="node">
+<title>Y</title>
+<polygon fill="none" stroke="black" points="294,-265 187,-265 187,-229 294,-229 294,-265"/>
+<text text-anchor="middle" x="240.5" y="-243.3" font-family="Times,serif" font-size="14.00">Decoder y₁y₀</text>
+</g>
+<!-- B0 -->
+<g id="node5" class="node">
+<title>B0</title>
+<polygon fill="none" stroke="black" points="394,-242 340,-242 340,-206 394,-206 394,-242"/>
+<text text-anchor="middle" x="367" y="-220.3" font-family="Times,serif" font-size="14.00">B0</text>
+</g>
+<!-- Y&#45;&gt;B0 -->
+<g id="edge4" class="edge">
+<title>Y&#45;&gt;B0</title>
+<path fill="none" stroke="black" d="M294.3,-237.25C306.25,-235.04 318.68,-232.74 329.77,-230.69"/>
+<polygon fill="black" stroke="black" points="330.73,-234.08 339.93,-228.82 329.46,-227.19 330.73,-234.08"/>
+<text text-anchor="middle" x="317" y="-237.8" font-family="Times,serif" font-size="14.00">0</text>
+</g>
+<!-- B1 -->
+<g id="node7" class="node">
+<title>B1</title>
+<polygon fill="none" stroke="black" points="667,-334 613,-334 613,-298 667,-298 667,-334"/>
+<text text-anchor="middle" x="640" y="-312.3" font-family="Times,serif" font-size="14.00">B1</text>
+</g>
+<!-- Y&#45;&gt;B1 -->
+<g id="edge9" class="edge">
+<title>Y&#45;&gt;B1</title>
+<path fill="none" stroke="black" d="M250.5,-265.22C267.94,-297.65 309.65,-362 366,-362 366,-362 366,-362 550,-362 571.62,-362 593.24,-351.15 609.75,-339.99"/>
+<polygon fill="black" stroke="black" points="611.78,-342.84 617.89,-334.18 607.72,-337.14 611.78,-342.84"/>
+<text text-anchor="middle" x="458" y="-365.8" font-family="Times,serif" font-size="14.00">1</text>
+</g>
+<!-- B2 -->
+<g id="node9" class="node">
+<title>B2</title>
+<polygon fill="none" stroke="black" points="667,-212 613,-212 613,-176 667,-176 667,-212"/>
+<text text-anchor="middle" x="640" y="-190.3" font-family="Times,serif" font-size="14.00">B2</text>
+</g>
+<!-- Y&#45;&gt;B2 -->
+<g id="edge14" class="edge">
+<title>Y&#45;&gt;B2</title>
+<path fill="none" stroke="black" d="M294.11,-261.11C316.15,-265.87 342.15,-270 366,-270 366,-270 366,-270 550,-270 581.39,-270 607.31,-242.32 622.92,-220.37"/>
+<polygon fill="black" stroke="black" points="625.88,-222.25 628.59,-212.01 620.08,-218.33 625.88,-222.25"/>
+<text text-anchor="middle" x="458" y="-273.8" font-family="Times,serif" font-size="14.00">2</text>
+</g>
+<!-- B3 -->
+<g id="node11" class="node">
+<title>B3</title>
+<polygon fill="none" stroke="black" points="667,-82 613,-82 613,-46 667,-46 667,-82"/>
+<text text-anchor="middle" x="640" y="-60.3" font-family="Times,serif" font-size="14.00">B3</text>
+</g>
+<!-- Y&#45;&gt;B3 -->
+<g id="edge19" class="edge">
+<title>Y&#45;&gt;B3</title>
+<path fill="none" stroke="black" d="M266.36,-228.84C313.65,-195.22 420.86,-123.32 522,-86 548.06,-76.38 579.01,-70.8 602.53,-67.67"/>
+<polygon fill="black" stroke="black" points="603.28,-71.1 612.77,-66.39 602.41,-64.15 603.28,-71.1"/>
+<text text-anchor="middle" x="458" y="-130.8" font-family="Times,serif" font-size="14.00">3</text>
+</g>
+<!-- Bus -->
+<g id="node3" class="node">
+<title>Bus</title>
+<polygon fill="none" stroke="black" points="485,-212 431,-212 431,-176 485,-176 485,-212"/>
+<text text-anchor="middle" x="458" y="-190.3" font-family="Times,serif" font-size="14.00">Bus</text>
+</g>
+<!-- Bus&#45;&gt;R0 -->
+<g id="edge2" class="edge">
+<title>Bus&#45;&gt;R0</title>
+<path fill="none" stroke="black" d="M430.7,-187.78C392.37,-178.71 321.05,-161.83 277.76,-151.58"/>
+<polygon fill="black" stroke="black" points="278.46,-148.15 267.92,-149.25 276.85,-154.96 278.46,-148.15"/>
+</g>
+<!-- Bus&#45;&gt;R1 -->
+<g id="edge7" class="edge">
+<title>Bus&#45;&gt;R1</title>
+<path fill="none" stroke="black" d="M472.13,-212C487.12,-232.54 511.76,-266.33 528.88,-289.79"/>
+<polygon fill="black" stroke="black" points="526.09,-291.91 534.81,-297.92 531.75,-287.78 526.09,-291.91"/>
+</g>
+<!-- Bus&#45;&gt;R2 -->
+<g id="edge12" class="edge">
+<title>Bus&#45;&gt;R2</title>
+<path fill="none" stroke="black" d="M485.22,-180.45C493.91,-175.96 503.73,-170.88 512.97,-166.1"/>
+<polygon fill="black" stroke="black" points="514.69,-169.16 521.97,-161.46 511.48,-162.94 514.69,-169.16"/>
+</g>
+<!-- Bus&#45;&gt;R3 -->
+<g id="edge17" class="edge">
+<title>Bus&#45;&gt;R3</title>
+<path fill="none" stroke="black" d="M475.29,-175.68C478.73,-171.35 482.17,-166.65 485,-162 491.39,-151.52 519.92,-84.64 536.31,-45.82"/>
+<polygon fill="black" stroke="black" points="539.73,-46.72 540.39,-36.14 533.28,-44 539.73,-46.72"/>
+</g>
+<!-- R0&#45;&gt;B0 -->
+<g id="edge3" class="edge">
+<title>R0&#45;&gt;B0</title>
+<path fill="none" stroke="black" d="M267.6,-159.98C286.11,-172.02 311.14,-188.31 331.33,-201.44"/>
+<polygon fill="black" stroke="black" points="329.64,-204.52 339.94,-207.04 333.46,-198.65 329.64,-204.52"/>
+</g>
+<!-- B0&#45;&gt;Bus -->
+<g id="edge5" class="edge">
+<title>B0&#45;&gt;Bus</title>
+<path fill="none" stroke="black" d="M394.22,-215.16C402.73,-212.29 412.32,-209.06 421.4,-206"/>
+<polygon fill="black" stroke="black" points="422.61,-209.29 430.97,-202.78 420.37,-202.65 422.61,-209.29"/>
+</g>
+<!-- R1&#45;&gt;B1 -->
+<g id="edge8" class="edge">
+<title>R1&#45;&gt;B1</title>
+<path fill="none" stroke="black" d="M576.22,-316C584.55,-316 593.91,-316 602.82,-316"/>
+<polygon fill="black" stroke="black" points="602.97,-319.5 612.97,-316 602.97,-312.5 602.97,-319.5"/>
+</g>
+<!-- B1&#45;&gt;Bus -->
+<g id="edge10" class="edge">
+<title>B1&#45;&gt;Bus</title>
+<path fill="none" stroke="black" d="M612.79,-298.24C581.32,-276.91 528.42,-241.05 493.61,-217.46"/>
+<polygon fill="black" stroke="black" points="495.42,-214.45 485.17,-211.74 491.49,-220.25 495.42,-214.45"/>
+</g>
+<!-- R2&#45;&gt;B2 -->
+<g id="edge13" class="edge">
+<title>R2&#45;&gt;B2</title>
+<path fill="none" stroke="black" d="M576.22,-161.55C584.91,-166.04 594.73,-171.12 603.97,-175.9"/>
+<polygon fill="black" stroke="black" points="602.48,-179.06 612.97,-180.54 605.69,-172.84 602.48,-179.06"/>
+</g>
+<!-- B2&#45;&gt;Bus -->
+<g id="edge15" class="edge">
+<title>B2&#45;&gt;Bus</title>
+<path fill="none" stroke="black" d="M612.79,-194C581.85,-194 530.21,-194 495.4,-194"/>
+<polygon fill="black" stroke="black" points="495.17,-190.5 485.17,-194 495.17,-197.5 495.17,-190.5"/>
+</g>
+<!-- R3&#45;&gt;B3 -->
+<g id="edge18" class="edge">
+<title>R3&#45;&gt;B3</title>
+<path fill="none" stroke="black" d="M576.22,-31.55C584.91,-36.04 594.73,-41.12 603.97,-45.9"/>
+<polygon fill="black" stroke="black" points="602.48,-49.06 612.97,-50.54 605.69,-42.84 602.48,-49.06"/>
+</g>
+<!-- B3&#45;&gt;Bus -->
+<g id="edge20" class="edge">
+<title>B3&#45;&gt;Bus</title>
+<path fill="none" stroke="black" d="M612.65,-73.27C587.75,-82.82 550.11,-99.36 522,-121 517.07,-124.79 496.66,-148.76 480.38,-168.21"/>
+<polygon fill="black" stroke="black" points="477.66,-166.01 473.94,-175.93 483.03,-170.5 477.66,-166.01"/>
+</g>
+</g>
+</svg>

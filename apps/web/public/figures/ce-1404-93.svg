@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="384" viewBox="0 0 598 384" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>A از VDD به صفر می‌رسد. B صفر و نقیض B برابر VDD است. گره متصل به VDD از طریق NMOS و به زمین از طریق PMOS با گیت‌های A، گیت PMOS عبوردهنده B را کنترل می‌کند. نقیض B با NMOS به گیت A به خروجی می‌رسد.</title>
+<path d="M63 90h20v-18h40v18h20M83 66h40M103 36V66" />
+<text x="103" y="29" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<path d="M186 90h20v-18h40v18h20M206 66h40M226 36V58" />
+<circle cx="226" cy="62" r="4" fill="white"/>
+<text x="226" y="29" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<path d="M260 90h36m-30 0l-7 8m19 -8l-7 8m19 -8l-7 8" />
+<path d="M143 90H186M266 90H278M164 90V146" />
+<circle cx="164" cy="90" r="3" fill="#153e3b"/>
+<path d="M124 200h20v-18h40v18h20M144 176h40M164 146V168" />
+<circle cx="164" cy="172" r="4" fill="white"/>
+<text x="164" y="139" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16"></text>
+<path d="M204 200H241V309H204M241 246H288" />
+<path d="M124 309h20v18h40v-18h20M144 333h40M164 333v22" />
+<text x="164" y="374" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<text x="34" y="95" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">VDD</text>
+<text x="105" y="206" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B</text>
+<text x="105" y="315" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B̅</text>
+<text x="309" y="251" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">out</text>
+<text x="374" y="70" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">VDD</text>
+<text x="354" y="98" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<text x="570" y="159" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">0</text>
+<text x="455" y="227" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B = 0, B̅ = VDD</text>
+<path d="M372 90H425L486 155H551" />
+</svg>

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-24",
+  "year": 1391,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage implies that the Internet",
+  "options": [
+    "can complicate date processing if not used correctly.",
+    "was solely intended as a platform for cloud computing.",
+    "has facilitated the use of remote computing resources.",
+    "will become more popular if more efficient web browsers are used."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-2"
+}

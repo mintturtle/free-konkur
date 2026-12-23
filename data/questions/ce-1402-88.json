@@ -1,0 +1,21 @@
+{
+  "id": "ce-1402-88",
+  "number": 88,
+  "year": 1402,
+  "subject": "معماری کامپیوتر",
+  "topic": "انتقال ثبات",
+  "text": "با فرض اینکه X آدرس یک خانه در حافظه است، این برنامه RTL معادل اجرای کدام دستور است؟",
+  "options": [
+    "STA X",
+    "LDA X",
+    "COMP A,X",
+    "XCHG A, X"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "code": "t0: MAR <= X\nt1: DR <= M[MAR]\nt2: M[MAR] <= A\nt3: A <= DR"
+}

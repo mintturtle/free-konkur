@@ -1,0 +1,23 @@
+{
+  "id": "ce-1396-114",
+  "year": 1396,
+  "number": 114,
+  "subject": "هوش مصنوعی",
+  "topic": "رضایت محدودیت و منطق",
+  "text": "می‌خواهیم گراف زیر را با سه رنگ رنگ‌آمیزی کنیم، به طوری که هیچ دو رأس مجاور هم‌رنگ نباشند. یال‌ها عبارت‌اند از WA–NT، WA–SA، NT–SA، NT–Q، SA–Q، SA–NSW، SA–V، Q–NSW و NSW–V. رأس T مجزا است. اگر NT قرمز و V سبز باشد، این ناسازگاری با کدام روش قابل تشخیص است؟",
+  "options": [
+    "Forward checking",
+    "Arc-consistency",
+    "Path-consistency",
+    "موارد ۲ و ۳"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  },
+  "figure": {
+    "src": "/figures/ce-1396-114.svg",
+    "alt": "گراف مجاورت ناحیه‌های استرالیا."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-14",
+  "year": 1381,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why the roles of the participants in developing Internet standards have come under closer scrutiny?",
+  "options": [
+    "Because the financial implications becomes more significant as the Internet continues to grow.",
+    "Because now many countries have fundamental interests in the Internet evolution.",
+    "Because Internet was intended for the use of research community.",
+    "Because it must come from research community."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-4"
+}

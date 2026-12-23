@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-121",
+  "year": 1395,
+  "number": 121,
+  "subject": "پایگاه داده",
+  "topic": "SQL",
+  "text": "با توجه به پایگاه داده زیر، دستور SQL برای یافتن نام اعضایی که همه کتاب‌های منتشر شده توسط McGraw-Hill را به امانت برده‌اند کدام است؟\n\n```text\nMember (mem-no, name, age)\nBook (isbn, title, author, publisher)\nBorrowed (mem-no, isbn, date)\n```",
+  "options": [
+    "```sql\nSELECT A.name FROM Member A WHERE NOT EXISTS (SELECT isbn FROM Book, Borrowed B WHERE publisher = 'McGraw-Hill' AND B.mem-no <> A.mem-no)\n```",
+    "```sql\nSELECT A.name FROM Member A WHERE NOT EXISTS (SELECT isbn FROM Book, Borrowed B WHERE publisher = 'McGraw-Hill' AND B.mem-no = A.mem-no)\n```",
+    "```sql\nSELECT A.name FROM Member A WHERE NOT EXISTS ((SELECT isbn FROM Book WHERE publisher = 'McGraw-Hill') EXCEPT (SELECT isbn FROM Borrowed B WHERE B.mem-no = A.mem-no))\n```",
+    "```sql\nSELECT A.name FROM Member A WHERE NOT EXISTS ((SELECT isbn FROM Borrowed B WHERE B.mem-no = A.mem-no) EXCEPT (SELECT isbn FROM Book WHERE publisher = 'McGraw-Hill'))\n```"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  }
+}

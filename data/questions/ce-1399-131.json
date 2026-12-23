@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-131",
+  "year": 1399,
+  "number": 131,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تجزیه",
+  "text": "کدام گرامر آرایه‌های یک‌بعدی از نوع int را توصیف می‌کند و امکان تعریف آرایه با طول مشخص یا آرایه بدون طول با انتساب اجباری مقادیر اولیه را فراهم می‌کند؟ آرایه بدون طول باید آخرین متغیر باشد، مانند $\\texttt{int A[10], B[20], C[]=}\\{4,15,33,70\\}$. در همه گزینه‌ها $NL\\to num\\ NL'$ و $NL'\\to ,num\\ NL'\\mid\\lambda$.",
+  "options": [
+    "$AR\\to int\\ id[num]AR'\\mid int\\ id[]L$؛ $AR'\\to ,id[num]AR'\\mid ,id[]L\\mid\\lambda$؛ $L\\to=\\{NL\\}\\mid\\lambda$",
+    "$AR\\to int\\ id[num]AR'\\mid int\\ id[]=\\{NL\\}$؛ $AR'\\to ,id[]=\\{NL\\}\\mid\\lambda$",
+    "$AR\\to int\\ id[num]AR'\\mid int\\ id[]=\\{NL\\}$؛ $AR'\\to ,id[num]AR'\\mid ,id[]=\\{NL\\}\\mid\\lambda$",
+    "$AR\\to int\\ id[num]AR'$؛ $AR'\\to ,id[num]AR'\\mid ,id[]=\\{NL\\}\\mid\\lambda$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

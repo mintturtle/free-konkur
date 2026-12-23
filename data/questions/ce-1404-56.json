@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-56",
+  "year": 1404,
+  "number": 56,
+  "subject": "طراحی الگوریتم",
+  "topic": "رابطه بازگشتی",
+  "text": "فرض کنید $T(x)=2T(\\frac x2)+\\frac89 T(\\frac{3x}4)+\\theta(\\frac{x^2}{\\log x})$. در این‌صورت کدام مورد درست است؟",
+  "options": [
+    "$T(x)=\\theta(x^2\\log x)$",
+    "$T(x)=\\theta(\\frac{x^2}{\\log x})$",
+    "$T(x)=\\theta(x^2\\log(\\log x))$",
+    "$T(x)=\\theta(2\\log x-\\log(\\log x))$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

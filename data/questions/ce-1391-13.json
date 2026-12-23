@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-13",
+  "year": 1391,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "in which it",
+    "in what",
+    "where is",
+    "which it is"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-0"
+}

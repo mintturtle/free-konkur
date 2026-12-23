@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-14",
+  "year": 1394,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "Nowhere might this problem be",
+    "This problem nowhere might be",
+    "Nowhere might be this problem",
+    "Nowhere this problem might be"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-0"
+}

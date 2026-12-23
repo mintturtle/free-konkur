@@ -1,0 +1,24 @@
+{
+  "id": "ce-1396-61",
+  "year": 1396,
+  "number": 61,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "اگر عبارت منظم ماشین زیر $(abc)^*a^*$ باشد، کدام حالت‌های ماشین حالت پذیرش است؟ حالت شروع $q_0$ است. گذارها: $q_0\\xrightarrow a q_1$، $q_1\\xrightarrow b q_2$، $q_2\\xrightarrow c q_3$، $q_3\\xrightarrow a q_1$، $q_3\\xrightarrow a q_4$، $q_0\\xrightarrow a q_4$ و $q_4\\xrightarrow a q_4$.",
+  "options": [
+    "$q_4$",
+    "$q_0,q_4$",
+    "$q_3,q_4$",
+    "$q_0,q_3,q_4$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1396-61.svg",
+    "alt": "خودکار نامعین با حالت شروع q0 و گذارهای برچسب‌دار."
+  }
+}

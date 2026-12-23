@@ -1,0 +1,21 @@
+{
+  "id": "ce-1402-6",
+  "number": 6,
+  "year": 1402,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The woman is known as an ………… woman because she gives away millions of dollars every year to various charities.",
+  "options": [
+    "economical",
+    "aesthetic",
+    "unforeseen",
+    "altruistic"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

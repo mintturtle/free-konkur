@@ -1,0 +1,95 @@
+<svg width="394pt" height="155pt"
+ viewBox="0.00 0.00 394.00 155.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 151)">
+<title>G</title>
+<!-- e1 -->
+<g id="node1" class="node">
+<title>e1</title>
+<polygon fill="none" stroke="black" points="0,-55.5 0,-91.5 240,-91.5 240,-55.5 0,-55.5"/>
+<text text-anchor="middle" x="16" y="-69.8" font-family="sans-serif" font-size="14.00">E1</text>
+<polyline fill="none" stroke="black" points="32,-55.5 32,-91.5 "/>
+<text text-anchor="middle" x="45" y="-69.8" font-family="sans-serif" font-size="14.00">i₁</text>
+<polyline fill="none" stroke="black" points="58,-55.5 58,-91.5 "/>
+<text text-anchor="middle" x="71" y="-69.8" font-family="sans-serif" font-size="14.00">i₂</text>
+<polyline fill="none" stroke="black" points="84,-55.5 84,-91.5 "/>
+<text text-anchor="middle" x="97" y="-69.8" font-family="sans-serif" font-size="14.00">i₃</text>
+<polyline fill="none" stroke="black" points="110,-55.5 110,-91.5 "/>
+<text text-anchor="middle" x="123" y="-69.8" font-family="sans-serif" font-size="14.00">i₄</text>
+<polyline fill="none" stroke="black" points="136,-55.5 136,-91.5 "/>
+<text text-anchor="middle" x="149" y="-69.8" font-family="sans-serif" font-size="14.00">i₅</text>
+<polyline fill="none" stroke="black" points="162,-55.5 162,-91.5 "/>
+<text text-anchor="middle" x="175" y="-69.8" font-family="sans-serif" font-size="14.00">i₆</text>
+<polyline fill="none" stroke="black" points="188,-55.5 188,-91.5 "/>
+<text text-anchor="middle" x="201" y="-69.8" font-family="sans-serif" font-size="14.00">i₇</text>
+<polyline fill="none" stroke="black" points="214,-55.5 214,-91.5 "/>
+<text text-anchor="middle" x="227" y="-69.8" font-family="sans-serif" font-size="14.00">i₈</text>
+</g>
+<!-- e2 -->
+<g id="node2" class="node">
+<title>e2</title>
+<polygon fill="none" stroke="black" points="276,-110.5 276,-146.5 386,-146.5 386,-110.5 276,-110.5"/>
+<text text-anchor="middle" x="292" y="-124.8" font-family="sans-serif" font-size="14.00">E2</text>
+<polyline fill="none" stroke="black" points="308,-110.5 308,-146.5 "/>
+<text text-anchor="middle" x="321" y="-124.8" font-family="sans-serif" font-size="14.00">i₁</text>
+<polyline fill="none" stroke="black" points="334,-110.5 334,-146.5 "/>
+<text text-anchor="middle" x="347" y="-124.8" font-family="sans-serif" font-size="14.00">i₄</text>
+<polyline fill="none" stroke="black" points="360,-110.5 360,-146.5 "/>
+<text text-anchor="middle" x="373" y="-124.8" font-family="sans-serif" font-size="14.00">i₅</text>
+</g>
+<!-- e1&#45;&gt;e2 -->
+<g id="edge1" class="edge">
+<title>e1:p1&#45;&gt;e2:p1</title>
+<path fill="none" stroke="black" d="M45,-92.5C45,-107.86 321,-94.14 321,-109.5"/>
+</g>
+<!-- e1&#45;&gt;e2 -->
+<g id="edge4" class="edge">
+<title>e1:p4&#45;&gt;e2:p4</title>
+<path fill="none" stroke="black" d="M123,-92.5C123,-104.98 347,-97.02 347,-109.5"/>
+</g>
+<!-- e1&#45;&gt;e2 -->
+<g id="edge5" class="edge">
+<title>e1:p5&#45;&gt;e2:p5</title>
+<path fill="none" stroke="black" d="M149,-92.5C149,-98.74 373,-103.26 373,-109.5"/>
+</g>
+<!-- e3 -->
+<g id="node3" class="node">
+<title>e3</title>
+<polygon fill="none" stroke="black" points="289,-55.5 289,-91.5 373,-91.5 373,-55.5 289,-55.5"/>
+<text text-anchor="middle" x="305" y="-69.8" font-family="sans-serif" font-size="14.00">E3</text>
+<polyline fill="none" stroke="black" points="321,-55.5 321,-91.5 "/>
+<text text-anchor="middle" x="334" y="-69.8" font-family="sans-serif" font-size="14.00">i₂</text>
+<polyline fill="none" stroke="black" points="347,-55.5 347,-91.5 "/>
+<text text-anchor="middle" x="360" y="-69.8" font-family="sans-serif" font-size="14.00">i₇</text>
+</g>
+<!-- e1&#45;&gt;e3 -->
+<g id="edge2" class="edge">
+<title>e1:p2&#45;&gt;e3:p2</title>
+<path fill="none" stroke="black" d="M71,-54.5C71,-47.19 334,-47.19 334,-54.5"/>
+</g>
+<!-- e1&#45;&gt;e3 -->
+<g id="edge6" class="edge">
+<title>e1:p7&#45;&gt;e3:p7</title>
+<path fill="none" stroke="black" d="M201,-54.5C201,-45.67 360,-45.67 360,-54.5"/>
+</g>
+<!-- e4 -->
+<g id="node4" class="node">
+<title>e4</title>
+<polygon fill="none" stroke="black" points="289,-0.5 289,-36.5 373,-36.5 373,-0.5 289,-0.5"/>
+<text text-anchor="middle" x="305" y="-14.8" font-family="sans-serif" font-size="14.00">E4</text>
+<polyline fill="none" stroke="black" points="321,-0.5 321,-36.5 "/>
+<text text-anchor="middle" x="334" y="-14.8" font-family="sans-serif" font-size="14.00">i₃</text>
+<polyline fill="none" stroke="black" points="347,-0.5 347,-36.5 "/>
+<text text-anchor="middle" x="360" y="-14.8" font-family="sans-serif" font-size="14.00">i₈</text>
+</g>
+<!-- e1&#45;&gt;e4 -->
+<g id="edge3" class="edge">
+<title>e1:p3&#45;&gt;e4:p3</title>
+<path fill="none" stroke="black" d="M97,-54.5C97,-41.3 334,-50.7 334,-37.5"/>
+</g>
+<!-- e1&#45;&gt;e4 -->
+<g id="edge7" class="edge">
+<title>e1:p8&#45;&gt;e4:p8</title>
+<path fill="none" stroke="black" d="M240,-73.5C260,-73.5 257.39,-53.83 276,-46.5 284.73,-43.06 360,-46.89 360,-37.5"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-28",
+  "year": 1396,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, architects use CAD to __________.",
+  "options": [
+    "create graphs",
+    "inspect buildings",
+    "make cartographic materials",
+    "create three-dimensional models"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-3"
+}

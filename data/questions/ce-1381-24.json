@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-24",
+  "year": 1381,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "To develop a custom design, a designer should ...... .",
+  "options": [
+    "achieve a regularity of the logic function",
+    "achieve a proper design density by manual intervention",
+    "have a complete presupposition of the design parts appropriate for both custom design and automated solution",
+    "provide the opportunity for streams of up to 64 data bits"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-6"
+}

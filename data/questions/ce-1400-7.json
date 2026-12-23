@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-7",
+  "number": 7,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Rhoda’s budget is so tight that she felt it would be ………… to buy herself even a ten-dollar pair of earrings.",
+  "options": [
+    "plausible",
+    "tangible",
+    "sufficient",
+    "extravagant"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

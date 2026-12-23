@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-4",
+  "number": 4,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "As a supporter of the value of free trade, Bennett was often called upon to give speeches around the world ………… the virtues of unencumbered commerce.",
+  "options": [
+    "monitoring",
+    "purchasing",
+    "praising",
+    "exchanging"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

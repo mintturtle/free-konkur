@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-39",
+  "year": 1398,
+  "number": 39,
+  "subject": "معادلات دیفرانسیل",
+  "topic": "معادلات دیفرانسیل",
+  "text": "جواب $y(t)$ در معادله دیفرانسیل–انتگرالی $y'(t)+\\int_0^t y(x)\\cos(t-x)\\,dx=\\cos t$ با شرط اولیه $y(0)=0$ کدام است؟",
+  "options": [
+    "$\\sqrt2t\\cos(\\sqrt2t)$",
+    "$\\sqrt2\\cos(\\sqrt2t)$",
+    "$\\frac{\\sqrt2}{2}t\\sin(\\sqrt2t)$",
+    "$\\frac{\\sqrt2}{2}\\sin(\\sqrt2t)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

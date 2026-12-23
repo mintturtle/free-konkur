@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-16",
+  "year": 1394,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Suggest a suitable title for the provided passage",
+  "options": [
+    "The future of Internet governance",
+    "Management of IoT services and applications",
+    "Vision Tactile Internet - The next wave of future innovation area",
+    "tam The Internet, one of the most disruptive technologies of the 20th century"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-1"
+}

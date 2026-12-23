@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-23",
+  "year": 1403,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 2, ERA’s founders and early personnel included all of the following EXCEPT ………… .",
+  "options": [
+    "physicists",
+    "mathematicians",
+    "electrical engineers",
+    "electronics engineers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-3"
+}

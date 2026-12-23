@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-1",
+  "number": 1,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The two groups of students should be taught differently in that their learning needs are quite ………….",
+  "options": [
+    "bizarre",
+    "distinct",
+    "stable",
+    "reckless"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

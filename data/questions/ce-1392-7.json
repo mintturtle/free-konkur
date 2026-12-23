@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-7",
+  "number": 7,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "With ………… approval, the parliament accepted the new law that would prohibit companies from discriminating according to race in their hiring practices.",
+  "options": [
+    "intrinsic",
+    "fanatical",
+    "sporadic",
+    "unanimous"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

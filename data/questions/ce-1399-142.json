@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-142",
+  "year": 1399,
+  "number": 142,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و SQL",
+  "text": "با توجه به جدول $STUD(s\\#,sname,City,avg,clg\\#)$ (شماره دانشجویی، نام، محل تولد، معدل و شماره دانشکده)، کدام عبارت جبری درست است؟",
+  "options": [
+    "$\\Pi_{city}(\\sigma_{avg>16}(STUD))=\\sigma_{avg>16}(\\Pi_{city}(STUD))$",
+    "$\\sigma_{city}(\\Pi_{avg>16}(STUD))=\\Pi_{avg>16}(\\sigma_{city}(STUD))$",
+    "$\\Pi_{city}(\\sigma_{avg>16}(STUD))$",
+    "$\\sigma_{avg>16}(\\Pi_{city}(STUD))$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-26",
+  "year": 1405,
+  "number": 26,
+  "subject": "ریاضی عمومی",
+  "topic": "اعداد مختلط",
+  "text": "مقدار $\\max\\{\\lvert z-w\\rvert:z^4=1,w^4=-4,z,w\\in\\mathbb C\\}$ کدام است؟",
+  "options": [
+    "$\\sqrt2$",
+    "$\\sqrt3$",
+    "$\\sqrt5$",
+    "$\\sqrt6$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

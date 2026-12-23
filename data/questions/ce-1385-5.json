@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-5",
+  "year": 1385,
+  "number": 5,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements may best describe the point which the passage makes?",
+  "options": [
+    "iPod is simpler to use.",
+    "Sony Digital Player may take on the iPod.",
+    "Sony Digital Player can rival with the iPod.",
+    "iPod may not be as efficient but is by far easier to be used."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-2"
+}

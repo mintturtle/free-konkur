@@ -1,0 +1,21 @@
+{
+  "id": "ce-1395-5",
+  "number": 5,
+  "year": 1395,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Living apes—chimpanzees, gorillas, orangutans, gibbons and siamangs—and humans share a constellation of ………… that set them apart from other primates.",
+  "options": [
+    "demands",
+    "certainties",
+    "disciplines",
+    "traits"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

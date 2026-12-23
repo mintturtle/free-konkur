@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-17",
+  "year": 1397,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following has NOT been stated as a concern of systems engineering?",
+  "options": [
+    "agility",
+    "optimization",
+    "systems design",
+    "problem discovery"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-1"
+}

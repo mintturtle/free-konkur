@@ -1,0 +1,22 @@
+{
+  "id": "ce-1387-13",
+  "year": 1387,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "it",
+    "them",
+    "themselves",
+    "one another"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1387-en-0"
+}

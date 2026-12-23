@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="228" viewBox="0 0 535 228" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>Y برابر AND ورودی‌های A و C، X برابر AND نقیض A و B، و W برابر OR دو خروجی و کلاک DFF است. D نقیض Z است. تأخیر معکوس‌کننده A برابر ۲۰ و سایر گیت‌ها ۵ است. C و B یک هستند.</title>
+<path d="M130 53h30a22 22 0 0 1 0 44h-30Z" />
+<text x="153" y="81" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">5</text>
+<path d="M130 161h30a22 22 0 0 1 0 44h-30Z" />
+<text x="153" y="189" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">5</text>
+<path d="M61 65H130M61 85H130M81 85V113M81 153V173H130M61 193H130M182 75H208V118H246M182 183H208V140H246M240 105Q260 129 240 153Q286 153 300 129Q286 105 240 105ZM300 129H350" />
+<path d="M63 113H99L81 145Z" />
+<circle cx="81" cy="149" r="4" fill="white"/>
+<circle cx="81" cy="85" r="3" fill="#153e3b"/>
+<rect x="350" y="66" width="100" height="102" fill="white"/>
+<text x="400.0" y="123.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">DFF</text>
+<path d="M350 119l11 10 -11 10M450 86H500M475 86V28H429V12L398 28L429 44V28M390 28H327V86H350" />
+<circle cx="394" cy="28" r="4" fill="white"/>
+<circle cx="475" cy="86" r="3" fill="#153e3b"/>
+<text x="33" y="70" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">C=1</text>
+<text x="32" y="90" text-anchor="middle" fill="#153e3b" stroke="none" font-size="14">A:1→0</text>
+<text x="34" y="198" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B=1</text>
+<text x="81" y="128" text-anchor="middle" fill="#153e3b" stroke="none" font-size="12">20</text>
+<text x="265" y="135" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">5</text>
+<text x="370" y="91" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D</text>
+<text x="432" y="91" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Q</text>
+<text x="514" y="91" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Z</text>
+<text x="409" y="33" text-anchor="middle" fill="#153e3b" stroke="none" font-size="13">5</text>
+<text x="195" y="67" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Y</text>
+<text x="195" y="202" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">X</text>
+<text x="325" y="121" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">W</text>
+</svg>

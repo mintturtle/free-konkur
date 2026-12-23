@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-10",
+  "number": 10,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Computers operate using ………… numbers (the values 0 and 1).",
+  "options": [
+    "dual",
+    "scant",
+    "trivial",
+    "binary"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

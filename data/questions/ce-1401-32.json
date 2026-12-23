@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-32",
+  "year": 1401,
+  "number": 32,
+  "subject": "ریاضی عمومی",
+  "topic": "حسابان",
+  "text": "حاصل $\\displaystyle\\lim_{x\\to\\infty}(\\sin\\sqrt{x+1}-\\sin\\sqrt{x})$ کدام است؟",
+  "options": [
+    "صفر",
+    "$1$",
+    "$\\frac{\\sqrt2}{2}$",
+    "حد وجود ندارد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-18",
+  "year": 1390,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Few airlines want to impose a total ban on their passengers using electronic devices because",
+  "options": [
+    "they don’t believe there is such a danger as radio interference.",
+    "they have other less-intrusive safety measures to fall back on.",
+    "most passengers refuse to take a plane which bans the use of radio and cassette players.",
+    "the harmful effect of electromagnetic interference is yet to be proved."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-1"
+}

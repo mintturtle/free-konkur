@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-13",
+  "year": 1394,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "although",
+    "however",
+    "so that",
+    "then"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-0"
+}

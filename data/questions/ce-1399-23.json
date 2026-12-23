@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-23",
+  "year": 1399,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is more appropriate as a title for this passage?",
+  "options": [
+    "Notorious Software Bugs",
+    "Prominent Debugging Methods",
+    "Bugs: Hardware and Software",
+    "Bugs: Unavoidable Causes and Consequences"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-2"
+}

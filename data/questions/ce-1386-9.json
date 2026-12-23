@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-9",
+  "year": 1386,
+  "number": 9,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the author, the posterity will react to the multitude of digital pictures left for them with ………….",
+  "options": [
+    "relentlessness",
+    "reluctance",
+    "gluttony",
+    "refusal"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-2"
+}

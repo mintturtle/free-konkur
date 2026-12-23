@@ -1,0 +1,21 @@
+{
+  "id": "ce-1401-9",
+  "number": 9,
+  "year": 1401,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Teachers who consider cartoons and comic books ………… to students’ literacy skills often use class time to deride these media.",
+  "options": [
+    "indispensable",
+    "conducive",
+    "harmful",
+    "pertinent"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

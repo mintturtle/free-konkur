@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-107",
+  "year": 1396,
+  "number": 107,
+  "subject": "پایگاه داده",
+  "topic": "SQL",
+  "text": "سه رابطه قایقران Sailors(sid, sname)، رزرو Reservation(sid, bid, day) و قایق Boats(bid, bname, color) را در نظر بگیرید. کدام دستور SQL نام قایقران‌هایی را می‌یابد که همه قایق‌ها را رزرو کرده‌اند؟",
+  "options": [
+    "SELECT sname FROM Sailors S WHERE NOT EXISTS ((SELECT bid FROM Boats B) EXCEPT (SELECT bid FROM Reservation R WHERE R.bid=B.bid AND R.sid=S.sid))",
+    "SELECT sname FROM Sailors S WHERE EXISTS ((SELECT bid FROM Boats B) EXCEPT (SELECT bid FROM Reservation R WHERE R.bid=B.bid AND R.sid=S.sid))",
+    "SELECT sname FROM Sailors S WHERE NOT EXISTS (SELECT bid FROM Boats B WHERE NOT EXISTS (SELECT * FROM Reservation R WHERE R.bid=B.bid AND R.sid=S.sid))",
+    "SELECT sname FROM Sailors S WHERE EXISTS (SELECT bid FROM Boats B WHERE EXISTS (SELECT * FROM Reservation R WHERE R.bid=B.bid AND R.sid=S.sid))"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

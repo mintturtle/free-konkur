@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-29",
+  "year": 1395,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What kind of screen would you need to view pictures if you use your digital clone?",
+  "options": [
+    "Any screen that used for virtual reality applications",
+    "No screen needed as the pictures come directly inside your mind",
+    "Special type of screen that is only used for virtual reality applications",
+    "Tiny screens that are implanted inside the brain by nanotransmitters"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-3"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ce-1396-129",
+  "year": 1396,
+  "number": 129,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو",
+  "text": "مسئله رنگ‌آمیزی گراف زیر را با سه رنگ در نظر بگیرید و فرض کنید WA و NSW هر دو قرمزند. یال‌ها عبارت‌اند از WA–NT، WA–SA، NT–SA، NT–Q، SA–Q، SA–NSW، SA–V، Q–NSW و NSW–V. بهترین روشی که می‌توان این ناسازگاری را پیدا کرد کدام است؟",
+  "options": [
+    "Arc Consistency",
+    "All Diff Heuristic",
+    "Forward Checking",
+    "Resource Constraint Heuristic"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1396-129.svg",
+    "alt": "گراف مجاورت ناحیه‌های استرالیا."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-62",
+  "year": 1396,
+  "number": 62,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های صوری",
+  "text": "فرض کنید $\\varepsilon$ بیانگر رشته تهی و $n_a(\\omega)$ بیانگر تعداد $a$ در رشته $\\omega$ باشد. زبان گرامر $S\\to ABSa\\mid\\varepsilon$، $A\\to a$، $B\\to b\\mid bb$، $AB\\to BA$ کدام است؟",
+  "options": [
+    "$L(G)=\\{\\omega=a^kb^ma^k:k\\le m\\le 2k\\}$",
+    "$L(G)=\\{\\omega a^k:\\omega\\in(a+b)^*,\\ n_a(\\omega)=k,\\ k\\le n_b(\\omega)\\le2k\\}$",
+    "$L(G)=\\{\\omega\\in(a,b)^*:n_a(\\omega)=2k,\\ k\\le n_b(\\omega)\\le2k\\}$",
+    "$L(G)=\\{\\omega a^k:\\omega\\in(a+b)^*,\\ n_a(\\omega)=k,\\ (n_b(\\omega)=k\\ \\text{or}\\ n_b(\\omega)=2k)\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

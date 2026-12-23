@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-120",
+  "year": 1401,
+  "number": 120,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و نرمال‌سازی",
+  "text": "اگر رابطهٔ $R(X,Y,Z,S,T,U,W)$ با وابستگی‌های $F=\\{S\\to X,T\\to Y,X\\to Y,XY\\to TUZ\\}$ تا سطح سوم نرمال‌سازی شود، پاسخ کدام است؟",
+  "options": [
+    "$R_1(\\underline{S,W}),R_{21}(\\underline X,Z,T,U),R_{22}(\\underline T,Y)$",
+    "$R_1(\\underline{S,W}),R_2(\\underline S,X,Y,Z,T,U),R_{21}(\\underline S,X),R_{221}(\\underline X,Z,T,U)$",
+    "$R_1(\\underline{S,W}),R_2(\\underline S,X,Y,Z,T,U),R_{21}(\\underline S,X),R_{22}(\\underline X,Y,Z,T,U)$",
+    "$R_1(\\underline{S,W}),R_{21}(\\underline S,X),R_{221}(\\underline X,Z,T,U),R_{22}(\\underline T,Y)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

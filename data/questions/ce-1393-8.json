@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-8",
+  "number": 8,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "When Eileen ………… me to a fight, I could see the hatred in her eyes.",
+  "options": [
+    "strengthened",
+    "derived",
+    "challenged",
+    "justified"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

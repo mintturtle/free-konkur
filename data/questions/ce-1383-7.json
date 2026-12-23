@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-7",
+  "year": 1383,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In next 2-3 years it is estimated that the number of computers in schools will ………….",
+  "options": [
+    "triple at least",
+    "continue as it is today",
+    "be at least twice that of today",
+    "be considerably lower than the number today"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

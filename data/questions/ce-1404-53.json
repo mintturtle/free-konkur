@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-53",
+  "year": 1404,
+  "number": 53,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "تبدیل فوریه",
+  "text": "اگر تبدیل فوریه دو سیگنال $x(t)$ و $y(t)$ را به‌ترتیب $X(j\\omega)$ و $Y(j\\omega)$ بنامیم، آنگاه مقدار سیگنال $z(t)=x(t)*y(t)$ در $t=0$ کدام است؟ ($*$ علامت کانولوشن و $\\dagger$ علامت مزدوج است.)",
+  "options": [
+    "$[X(j\\omega)Y(j\\omega)]_{\\omega=0}$",
+    "$[X(j\\omega)y^\\dagger(j\\omega)]_{\\omega=0}$",
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}X(j\\omega)y^\\dagger(j\\omega)d\\omega$",
+    "$\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}X(j\\omega)Y(j\\omega)d\\omega$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

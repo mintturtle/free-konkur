@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-44",
+  "year": 1395,
+  "number": 44,
+  "subject": "ریاضیات گسسته",
+  "topic": "مجموعه‌ها",
+  "text": "کدام یک از عبارات زیر نادرست است؟",
+  "options": [
+    "$A-(C\\cup B)=(A-B)-C$",
+    "$A-(B\\cup C)=(B-C)-A$",
+    "$C-(B\\cup A)=(C-B)-A$",
+    "$B-(A\\cup C)=(B-C)-A$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

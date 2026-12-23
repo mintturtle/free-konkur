@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-28",
+  "year": 1391,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, the kernel is typically responsible for",
+  "options": [
+    "running the application code.",
+    "controlling environmental entities.",
+    "interacting with the computer user directly.",
+    "sequencing low-level processes for execution."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-3"
+}

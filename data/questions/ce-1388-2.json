@@ -1,0 +1,21 @@
+{
+  "id": "ce-1388-2",
+  "number": 2,
+  "year": 1388,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Educational standards are ………… year by year because of a lack of funds.",
+  "options": [
+    "preceding",
+    "overlapping",
+    "degenerating",
+    "restricting"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-18",
+  "year": 1392,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, efficient search algorithms can promote green computing by",
+  "options": [
+    "reducing energy consumption.",
+    "eliminating the need for processing resources.",
+    "enhancing the recyclability of software products.",
+    "abolishing the use of bio-hazardous materials."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-1"
+}

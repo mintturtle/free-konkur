@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-12",
+  "year": 1398,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (12)?",
+  "options": [
+    "had a reduced",
+    "they reduced",
+    "were reduced",
+    "that it reduced"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-0"
+}

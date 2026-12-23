@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-16",
+  "year": 1381,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The vitality of current decision making process for the Internet derives from ........",
+  "options": [
+    "satellite transmission",
+    "the research community involvement",
+    "typical standards processes that forms consensus decisions",
+    "the broad involvement of the many communities that have interests in the Internet"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-4"
+}

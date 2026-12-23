@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-5",
+  "number": 5,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The efforts to revive the local economy after the departure of the town’s largest employer were eased by the construction of a new arts center that would infuse the community with much-needed ………….",
+  "options": [
+    "revenue",
+    "scheme",
+    "schedule",
+    "survival"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

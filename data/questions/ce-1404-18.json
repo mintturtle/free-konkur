@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-18",
+  "year": 1404,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 1, ………….",
+  "options": [
+    "the Chinese were the first people to discover mathematical laws",
+    "early computers were able to do simple mathematical operations",
+    "unlike older tools, modern computers do not require logical operations",
+    "logical operations refer to a unique approach to manufacturing computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-2"
+}

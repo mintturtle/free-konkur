@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-7",
+  "year": 1381,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What has been emerged for long distance communications in the developing nations?",
+  "options": [
+    "Wireless local loop.",
+    "Satellite transmission.",
+    "Loose formula of employing fixed cellular.",
+    "Both of fixed cellular networks and satellite transmission."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-2"
+}

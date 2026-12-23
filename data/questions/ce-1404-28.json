@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-28",
+  "year": 1404,
+  "number": 28,
+  "subject": "ریاضی عمومی",
+  "topic": "مشتق ضمنی",
+  "text": "فرض کنید $\\begin{cases}x^2+y^3\\sin z+y=2\\\\2x^3yz-y^2e^z+1=0\\end{cases}$. مقدار $\\frac{dz}{dy}$ در نقطه $(1,1,0)$ واقع بر منحنی $\\vec r(y)=(x(y),y,z(y))$ کدام است؟",
+  "options": [
+    "$2$",
+    "$\\frac12$",
+    "$0$",
+    "$-2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

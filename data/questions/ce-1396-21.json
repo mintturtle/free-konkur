@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-21",
+  "year": 1396,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "With what topic is the passage mainly concerned?",
+  "options": [
+    "Creation of new viruses",
+    "New code propagation techniques",
+    "Viral code propagation vectors",
+    "The spread of computer viruses"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-2"
+}

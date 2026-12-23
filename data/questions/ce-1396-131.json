@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-131",
+  "year": 1396,
+  "number": 131,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو",
+  "text": "کدام عبارت می‌تواند به طور دقیق بیانگر جمله زیر باشد؟ یک انسانی که خوب است ($R$)، انتخاب‌شدنی است ($E$) اگر خوش‌بین باشد ($C$)، در غیر این صورت انتخاب‌شدنی نیست.",
+  "options": [
+    "$(R\\land E)\\Leftrightarrow C$",
+    "$R\\Rightarrow(E\\Leftrightarrow C)$",
+    "$R\\Rightarrow((C\\Rightarrow E)\\lor\\neg E)$",
+    "هیچ‌کدام"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

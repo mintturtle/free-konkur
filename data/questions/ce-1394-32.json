@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-32",
+  "year": 1394,
+  "number": 32,
+  "subject": "ریاضی مهندسی",
+  "topic": "معادله لاپلاس",
+  "text": "معادله لاپلاس در مختصات قطبی $\\frac1r\\frac\\partial{\\partial r}(r\\frac{\\partial u}{\\partial r})+\\frac1{r^2}\\frac{\\partial^2u}{\\partial\\theta^2}=0$ را همراه با شرط مرزی $u(a,\\theta)=\\begin{cases}2\\theta&0<\\theta<\\pi\\\\0&\\pi<\\theta<2\\pi\\end{cases}$ در نظر بگیرید. مقدار $u(0,\\theta)$ کدام است؟",
+  "options": [
+    "$2\\pi$",
+    "$\\pi$",
+    "$\\frac\\pi2$",
+    "$0$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

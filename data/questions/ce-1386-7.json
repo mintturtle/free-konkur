@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-7",
+  "year": 1386,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements reveals the most heartfelt feeling of the author?",
+  "options": [
+    "The multitude of digital pictures is vibrant and informal.",
+    "Pictures should have captions unlike the past pictures for which there were no captions and metadata.",
+    "Faded pictures of the past kept in a shoe box have more sentimental value than the multitude of digital pictures taken today.",
+    "All of the above."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-2"
+}

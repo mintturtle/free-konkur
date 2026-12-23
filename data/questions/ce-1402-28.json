@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-28",
+  "year": 1402,
+  "number": 28,
+  "subject": "ریاضی عمومی",
+  "topic": "انتگرال",
+  "text": "مقدار $\\int_1^2\\frac{1}{x^3+x}\\,dx$ کدام است؟",
+  "options": [
+    "$\\ln(2\\sqrt{10})$",
+    "$\\ln\\sqrt{\\frac85}$",
+    "$\\frac\\pi2-\\tan^{-1}(2)$",
+    "$\\frac\\pi2-\\tan^{-1}(2)+\\ln2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

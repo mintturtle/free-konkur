@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-107",
+  "year": 1398,
+  "number": 107,
+  "subject": "کامپایلر",
+  "topic": "تجزیه نحوی",
+  "text": "برای یک گرامر مستقل از متن $G$ جدول تجزیه زیر به وسیله روش تجزیه LL(1) تولید شده است. در این خصوص کدام مورد صحیح است؟\n$\\begin{array}{cccccc}&a&b&c&d&\\text{end}\\\\S&S\\to\\alpha_1&S\\to\\alpha_1&S\\to\\alpha_1&S\\to\\beta_1&\\\\A&A\\to\\alpha_2&A\\to\\beta_2&A\\to\\beta_2&&\\\\B&&B\\to\\alpha_3&B\\to\\beta_3&B\\to\\beta_3&\\end{array}$",
+  "options": [
+    "$\\operatorname{Follow}(A)=\\{b,c\\},\\;\\operatorname{First}(A)=\\{a,\\varepsilon\\}$",
+    "$\\operatorname{Follow}(A)=\\{c\\},\\;\\operatorname{First}(A)=\\{a,b,\\varepsilon\\}$",
+    "$\\operatorname{Follow}(B)=\\{b\\},\\;\\operatorname{First}(B)=\\{c,d\\}$",
+    "$\\operatorname{Follow}(B)=\\{d\\},\\;\\operatorname{First}(B)=\\{b,c,\\varepsilon\\}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1,
+      2
+    ]
+  }
+}

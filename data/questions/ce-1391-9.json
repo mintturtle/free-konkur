@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-9",
+  "number": 9,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Heavy rains had ………… the expedition’s progress through the north-west of the country.",
+  "options": [
+    "abandoned",
+    "hindered",
+    "evaded",
+    "distressed"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

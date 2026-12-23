@@ -1,0 +1,21 @@
+{
+  "id": "ce-1402-3",
+  "number": 3,
+  "year": 1402,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Warning: Anyone caught stealing from these premises will be ………….",
+  "options": [
+    "exonerated",
+    "intensified",
+    "prosecuted",
+    "legitimized"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

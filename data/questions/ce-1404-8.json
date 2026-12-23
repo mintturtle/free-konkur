@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-8",
+  "year": 1404,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (8)?",
+  "options": [
+    "to be opened",
+    "that were opening",
+    "were opened",
+    "opening"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-0"
+}

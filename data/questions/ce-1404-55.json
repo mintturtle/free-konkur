@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-55",
+  "year": 1404,
+  "number": 55,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "تبدیل فوریه",
+  "text": "تبدیل فوریه سیگنال $(\\frac13)^{\\lvert n\\rvert}$ کدام است؟",
+  "options": [
+    "$\\frac4{3-5\\cos\\omega}$",
+    "$\\frac4{5-3\\cos(\\omega)}$",
+    "$\\frac3{5-4\\cos\\omega}$",
+    "$\\frac3{4-5\\cos\\omega}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-10",
+  "number": 10,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "It is often an attorney’s job to construe the meaning of a contract and then share that ………… with a client and, if needed, with a judge or jury.",
+  "options": [
+    "justification",
+    "interpretation",
+    "transformation",
+    "condemnation"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

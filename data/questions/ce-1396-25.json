@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-25",
+  "year": 1396,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "With which of the following conclusions would the author most probably agree?",
+  "options": [
+    "Viral code propagation vectors have evolved over the years.",
+    "The concept of a computer virus is relatively new.",
+    "Many organizations have benefited from the spread of computer viruses.",
+    "Researchers have been unable to investigate the behavior of propagation vectors."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-2"
+}

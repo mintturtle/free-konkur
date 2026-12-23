@@ -1,0 +1,24 @@
+{
+  "id": "ce-1404-87",
+  "year": 1404,
+  "number": 87,
+  "subject": "معماری کامپیوتر",
+  "topic": "انتقال ثبات",
+  "text": "کد معادل با معماری زیر، در زبان RTL چیست؟",
+  "options": [
+    "$CLK:R_2\\leftarrow R_1$",
+    "$CLK:R_1\\leftarrow R_2$",
+    "$P:R_1\\leftarrow R_2$",
+    "$P:R_2\\leftarrow R_1$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1404-87.svg",
+    "alt": "گذرگاه n بیتی از R1 به R2 است. سیگنال P مدار کنترل به Load ثبات R2 متصل است و هر دو ثبات و مدار کنترل کلاک مشترک دارند."
+  }
+}

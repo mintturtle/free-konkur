@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-16",
+  "year": 1397,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "You can infer from the passage that -----------.",
+  "options": [
+    "Large or complex projects are rarely decommissioned",
+    "In manufacturing engineering, processes are iteratively minimized",
+    "In systems engineering, failures are prioritized prior to resolution",
+    "Manufacturing engineering is only concerned with the technical aspects of large or complex projects"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-1"
+}

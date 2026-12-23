@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-8",
+  "year": 1403,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (8)?",
+  "options": [
+    "which depending",
+    "and depended",
+    "for depended",
+    "that depended"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-0"
+}

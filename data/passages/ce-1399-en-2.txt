@@ -1,0 +1,5 @@
+Many software bugs are merely annoying or inconvenient, but some can have extremely serious consequences - either financially or as a threat to human well-being. The following are a number of recent ones:
+
+• An astronomical satellite was destroyed on March 26, 2016, when a thruster fired in the wrong direction, causing the spacecraft to spin faster instead of stabilizing it.
+• In early 2019, a transportation-rental firm discovered a firmware bug in its electric scooters that could cause them to brake unexpectedly, which might hurl and injure riders.
+• An unmanned spacecraft's mission to the moon was rendered unsuccessful on April 11, 2019, due to a software bug in its engine control system, which prevented it from slowing down during its final descent on the moon's surface. Engineers attempted to correct this bug by remotely rebooting the engine, but by the time they regained control of it, the spacecraft could not slow down in time to avert a hard crash-landing that disintegrated it.

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-50",
+  "year": 1397,
+  "number": 50,
+  "subject": "ریاضیات گسسته",
+  "topic": "ریاضیات گسسته",
+  "text": "تابع مولد دنبالهٔ $\\binom{n-1}{0},\\binom n1,\\binom{n+1}{2},\\ldots$ کدام است؟",
+  "options": [
+    "$\\frac1{1-x}$",
+    "$\\frac1{1-x^n}$",
+    "$\\frac1{(1-x)^2}$",
+    "$\\frac1{(1-x)^n}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

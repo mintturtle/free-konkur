@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-30",
+  "year": 1392,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that",
+  "options": [
+    "code refactoring and hardware refactoring are likely to be performed in tandem.",
+    "code refactoring will ultimately replace software testing.",
+    "code refactoring affects most of the non-functional aspects of the system.",
+    "code refactoring is most probably performed by programmers."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-3"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-19",
+  "year": 1395,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "A phrase like “no thanks” typed in an internet chat:",
+  "options": [
+    "It would be interpreted correctly as a polite refusal",
+    "It would be interpreted correctly after a rough commute home",
+    "Might be interpreted as a sardonic dismissal while it was not",
+    "It would be interpreted much easier after a rough commute home."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-1"
+}

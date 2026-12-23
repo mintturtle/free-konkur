@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-3",
+  "number": 3,
+  "year": 1386,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In what functional category does Mechanical Turk serve?",
+  "options": [
+    "Utility computing.",
+    "Computing capacity.",
+    "Collaborative filtering.",
+    "Renting out physical infrastructure."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-1"
+}

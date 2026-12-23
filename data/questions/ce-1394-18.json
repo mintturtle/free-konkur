@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-18",
+  "year": 1394,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following phrases is NOT highlighted about Tactile Internet in the provided passage?",
+  "options": [
+    "One of the key features for Tactile Internet is low latency",
+    "The market impact of Tactile Internet is unknown as a new concept",
+    "A tangible platform to provide new opportunities for emerging technologies including smart phones",
+    "The Tactical Internet’s demands on future digital infrastructure and its expected impact on society are enormous"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-1"
+}

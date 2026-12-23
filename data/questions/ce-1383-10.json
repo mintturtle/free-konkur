@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-10",
+  "year": 1383,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Determine the meaning of the quoted word from the context of the passage: Manufacturers are \"donating\" computers to schools.",
+  "options": [
+    "going",
+    "deducting",
+    "giving",
+    "dedicating"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-11",
+  "year": 1392,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "be shaped",
+    "shaped",
+    "is shaped",
+    "be shaping"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-0"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-3",
+  "number": 3,
+  "year": 1382,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the author, which group of programmers needs to study low-level and software development tools?",
+  "options": [
+    "Introductory level programmers.",
+    "Advanced graphics programmers.",
+    "Undergraduate university students.",
+    "Graphics application programmers."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-1"
+}

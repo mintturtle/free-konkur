@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-17",
+  "year": 1401,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "All of the following are the main jobs of search engines EXCEPT ----------.",
+  "options": [
+    "providing list of the best-matching web pages",
+    "providing an index from the information stored",
+    "providing the search in descending ranked order",
+    "providing information that agrees with the user's past viewpoint"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-1"
+}

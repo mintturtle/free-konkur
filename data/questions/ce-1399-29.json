@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-29",
+  "year": 1399,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following is not a challenge to social computing?",
+  "options": [
+    "Processing big social data",
+    "Investigating heterogeneous human properties in social networks",
+    "Advent of complex features in social networks",
+    "Collection of large data from social multimedia"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-3"
+}

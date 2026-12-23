@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-105",
+  "year": 1396,
+  "number": 105,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تحلیل نحوی",
+  "text": "کدام مورد رابطه درست گرامرها با یکدیگر را نشان می‌دهد؟",
+  "options": [
+    "$LL(1)\\subset SLR(1)\\subset LALR(1)\\subset LR(1)$",
+    "$SLR(1)\\subset LL(1)\\subset LALR(1)\\subset LR(1)$",
+    "$LL(1)\\subset LR(1)$ و $SLR(1)\\subset LALR(1)\\subset LR(1)$",
+    "$LL(1)\\subset LALR(1)\\subset LR(1)$ و $SLR(1)\\subset LALR(1)\\subset LR(1)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

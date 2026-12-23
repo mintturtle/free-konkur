@@ -1,0 +1,60 @@
+<svg width="296pt" height="98pt"
+ viewBox="0.00 0.00 296.00 98.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 94)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-94 292,-94 292,4 -4,4"/>
+<!-- in -->
+<g id="node1" class="node">
+<title>in</title>
+<text text-anchor="middle" x="27" y="-41.3" font-family="Times,serif" font-size="14.00">ورود</text>
+</g>
+<!-- A -->
+<g id="node5" class="node">
+<title>A</title>
+<ellipse fill="none" stroke="black" cx="108" cy="-45" rx="18" ry="18"/>
+<text text-anchor="middle" x="108" y="-41.3" font-family="Times,serif" font-size="14.00">A</text>
+</g>
+<!-- in&#45;&#45;A -->
+<g id="edge1" class="edge">
+<title>in&#45;&#45;A</title>
+<path fill="none" stroke="black" d="M54.31,-45C65.98,-45 79.38,-45 89.75,-45"/>
+</g>
+<!-- out -->
+<g id="node2" class="node">
+<title>out</title>
+<text text-anchor="middle" x="261" y="-41.3" font-family="Times,serif" font-size="14.00">خروج</text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<ellipse fill="none" stroke="black" cx="180" cy="-72" rx="18" ry="18"/>
+<text text-anchor="middle" x="180" y="-68.3" font-family="Times,serif" font-size="14.00">B</text>
+</g>
+<!-- B&#45;&#45;out -->
+<g id="edge4" class="edge">
+<title>B&#45;&#45;out</title>
+<path fill="none" stroke="black" d="M197.37,-66.41C207.85,-62.82 221.7,-58.09 233.7,-53.99"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<ellipse fill="none" stroke="black" cx="180" cy="-18" rx="18" ry="18"/>
+<text text-anchor="middle" x="180" y="-14.3" font-family="Times,serif" font-size="14.00">C</text>
+</g>
+<!-- C&#45;&#45;out -->
+<g id="edge5" class="edge">
+<title>C&#45;&#45;out</title>
+<path fill="none" stroke="black" d="M197.37,-23.59C207.85,-27.18 221.7,-31.91 233.7,-36.01"/>
+</g>
+<!-- A&#45;&#45;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&#45;B</title>
+<path fill="none" stroke="black" d="M125.24,-51.26C136.54,-55.62 151.56,-61.42 162.85,-65.77"/>
+</g>
+<!-- A&#45;&#45;C -->
+<g id="edge3" class="edge">
+<title>A&#45;&#45;C</title>
+<path fill="none" stroke="black" d="M125.24,-38.74C136.54,-34.38 151.56,-28.58 162.85,-24.23"/>
+</g>
+</g>
+</svg>

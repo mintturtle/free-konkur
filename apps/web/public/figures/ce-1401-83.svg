@@ -1,0 +1,96 @@
+<svg width="429pt" height="158pt"
+ viewBox="0.00 0.00 429.00 158.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 154)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-154 425,-154 425,4 -4,4"/>
+<!-- M -->
+<g id="node1" class="node">
+<title>M</title>
+<polygon fill="none" stroke="black" points="292,-98 192,-98 192,-60 292,-60 292,-98"/>
+<text text-anchor="middle" x="242" y="-82.8" font-family="Times,serif" font-size="14.00">MUX</text>
+<text text-anchor="middle" x="242" y="-67.8" font-family="Times,serif" font-size="14.00">S₁=A, S₀=B</text>
+</g>
+<!-- F(A,B,C,D) -->
+<g id="node6" class="node">
+<title>F(A,B,C,D)</title>
+<polygon fill="none" stroke="black" points="421,-97 329,-97 329,-61 421,-61 421,-97"/>
+<text text-anchor="middle" x="375" y="-75.3" font-family="Times,serif" font-size="14.00">F(A,B,C,D)</text>
+</g>
+<!-- M&#45;&gt;F(A,B,C,D) -->
+<g id="edge8" class="edge">
+<title>M&#45;&gt;F(A,B,C,D)</title>
+<path fill="none" stroke="black" d="M292.15,-79C300.81,-79 309.88,-79 318.7,-79"/>
+<polygon fill="black" stroke="black" points="318.9,-82.5 328.9,-79 318.9,-75.5 318.9,-82.5"/>
+</g>
+<!-- N -->
+<g id="node2" class="node">
+<title>N</title>
+<polygon fill="none" stroke="black" points="145,-122 91,-122 91,-86 145,-86 145,-122"/>
+<text text-anchor="middle" x="118" y="-100.3" font-family="Times,serif" font-size="14.00">NOT</text>
+</g>
+<!-- N&#45;&gt;M -->
+<g id="edge4" class="edge">
+<title>N&#45;&gt;M</title>
+<path fill="none" stroke="black" d="M145.17,-98.64C156,-96.42 169.02,-93.75 181.93,-91.1"/>
+<polygon fill="black" stroke="black" points="182.65,-94.53 191.74,-89.09 181.24,-87.67 182.65,-94.53"/>
+<text text-anchor="middle" x="168.5" y="-97.8" font-family="Times,serif" font-size="14.00">I₂</text>
+</g>
+<!-- G -->
+<g id="node3" class="node">
+<title>G</title>
+<polygon fill="none" stroke="black" points="145,-68 91,-68 91,-32 145,-32 145,-68"/>
+<text text-anchor="middle" x="118" y="-46.3" font-family="Times,serif" font-size="14.00">NOR</text>
+</g>
+<!-- G&#45;&gt;M -->
+<g id="edge7" class="edge">
+<title>G&#45;&gt;M</title>
+<path fill="none" stroke="black" d="M145.17,-56.22C156,-58.79 169.02,-61.89 181.93,-64.96"/>
+<polygon fill="black" stroke="black" points="181.2,-68.38 191.74,-67.29 182.82,-61.57 181.2,-68.38"/>
+<text text-anchor="middle" x="168.5" y="-65.8" font-family="Times,serif" font-size="14.00">I₃</text>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="none" stroke="black" points="54,-122 0,-122 0,-86 54,-86 54,-122"/>
+<text text-anchor="middle" x="27" y="-100.3" font-family="Times,serif" font-size="14.00">C</text>
+</g>
+<!-- C&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>C&#45;&gt;M</title>
+<path fill="none" stroke="black" d="M54.2,-118.05C65.23,-123.21 78.41,-128.42 91,-131 114.51,-135.83 121.74,-136.9 145,-131 166.44,-125.57 188.27,-114.29 205.69,-103.62"/>
+<polygon fill="black" stroke="black" points="207.79,-106.43 214.37,-98.13 204.05,-100.51 207.79,-106.43"/>
+<text text-anchor="middle" x="118" y="-138.8" font-family="Times,serif" font-size="14.00">I₀</text>
+</g>
+<!-- C&#45;&gt;N -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;N</title>
+<path fill="none" stroke="black" d="M54.22,-104C62.55,-104 71.91,-104 80.82,-104"/>
+<polygon fill="black" stroke="black" points="80.97,-107.5 90.97,-104 80.97,-100.5 80.97,-107.5"/>
+</g>
+<!-- C&#45;&gt;G -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;G</title>
+<path fill="none" stroke="black" d="M54.22,-88.09C63,-82.76 72.93,-76.74 82.26,-71.08"/>
+<polygon fill="black" stroke="black" points="84.23,-73.98 90.97,-65.8 80.6,-67.99 84.23,-73.98"/>
+</g>
+<!-- D -->
+<g id="node5" class="node">
+<title>D</title>
+<polygon fill="none" stroke="black" points="54,-36 0,-36 0,0 54,0 54,-36"/>
+<text text-anchor="middle" x="27" y="-14.3" font-family="Times,serif" font-size="14.00">D</text>
+</g>
+<!-- D&#45;&gt;M -->
+<g id="edge2" class="edge">
+<title>D&#45;&gt;M</title>
+<path fill="none" stroke="black" d="M54.25,-9.94C78.43,-3.86 114.99,1.89 145,-8 171.8,-16.84 197.25,-36.35 215.2,-52.69"/>
+<polygon fill="black" stroke="black" points="213.22,-55.63 222.9,-59.93 218.01,-50.53 213.22,-55.63"/>
+<text text-anchor="middle" x="118" y="-11.8" font-family="Times,serif" font-size="14.00">I₁</text>
+</g>
+<!-- D&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="black" d="M54.22,-27.43C62.73,-30.49 72.32,-33.94 81.4,-37.2"/>
+<polygon fill="black" stroke="black" points="80.37,-40.55 90.97,-40.64 82.74,-33.96 80.37,-40.55"/>
+</g>
+</g>
+</svg>

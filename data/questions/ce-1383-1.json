@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-1",
+  "number": 1,
+  "year": 1383,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The expression traditional methods of teaching in the first sentence refers to ………….",
+  "options": [
+    "technological methods of teaching",
+    "teachers, textbooks, and class drills",
+    "teachers who punish students for not learning",
+    "teaching the students with the aid of computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

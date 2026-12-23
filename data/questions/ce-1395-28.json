@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-28",
+  "year": 1395,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "How the brain is mapped to generate a digital clone?",
+  "options": [
+    "By transmitting all neuron activities in the brain by nanotransmitters to a special helmet",
+    "By transmitting all the neuron activities through wires protruding from the scalp",
+    "By detecting electronic activities of brain using a MRI scanner",
+    "By taking precise pictures of the brain using advanced tools"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-3"
+}

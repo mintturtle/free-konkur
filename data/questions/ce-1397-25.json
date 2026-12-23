@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-25",
+  "year": 1397,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following is true about DevOps?",
+  "options": [
+    "It is dominant in business-oriented organizations.",
+    "It is mainly concerned with coding and testing.",
+    "It can replace \"software as a service\" solutions.",
+    "It can increase overall development speed."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-3"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-119",
+  "year": 1397,
+  "number": 119,
+  "subject": "هوش مصنوعی",
+  "topic": "هوش مصنوعی",
+  "text": "سه عبارت $\\alpha,\\beta,\\gamma$ را در منطق گزاره‌ای در نظر بگیرید. اگر $\\alpha\\models\\beta$ و $\\alpha\\not\\models\\gamma$، کدام مورد در خصوص ارضاپذیری و استلزام درست است؟",
+  "options": [
+    "$\\beta\\lor\\gamma$ ممکن است ارضاپذیر نباشد.",
+    "$\\alpha\\Rightarrow\\gamma$ ارضاناپذیر است.",
+    "$\\alpha$ حتماً ارضاپذیر است.",
+    "$\\gamma\\not\\models(\\alpha\\Rightarrow\\beta)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

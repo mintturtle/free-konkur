@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-63",
+  "year": 1397,
+  "number": 63,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "نظریه زبان‌ها و ماشین‌ها",
+  "text": "زبان گرامر مستقل از متن زیر کدام است؟\n\n$$\\begin{aligned}S&\\to aB\\mid bA\\\\A&\\to a\\mid aS\\mid bAA\\\\B&\\to b\\mid bS\\mid aBB\\end{aligned}$$",
+  "options": [
+    "رشته‌هایی با تعداد $a$ و $b$ برابر",
+    "رشته‌هایی با تعداد $a$ زوج و تعداد $b$ فرد",
+    "رشته‌هایی با تعداد $a$ فرد و تعداد $b$ زوج",
+    "رشته‌هایی با تعداد $a$ و $b$ زوج"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ],
+    "scoring": "positive-only"
+  }
+}

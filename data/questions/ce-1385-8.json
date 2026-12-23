@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-8",
+  "year": 1385,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Use of a Vaio Pocket is compared to the use of ………….",
+  "options": [
+    "a Grid Sense",
+    "an automated teller machine",
+    "a device with rubber-covered bumps",
+    "a display with its corresponding functions"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-2"
+}

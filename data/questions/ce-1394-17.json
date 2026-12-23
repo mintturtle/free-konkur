@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-17",
+  "year": 1394,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided passage, which of the suggested platforms has increased people communication?",
+  "options": [
+    "Automation and transport systems",
+    "Mobile internet and IoTs",
+    "Voice services",
+    "Social media"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-1"
+}

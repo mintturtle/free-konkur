@@ -1,0 +1,22 @@
+{
+  "id": "ce-1395-14",
+  "year": 1395,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "produces",
+    "is produced by",
+    "and produce",
+    "and producing"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1395-en-0"
+}

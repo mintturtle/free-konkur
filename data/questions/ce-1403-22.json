@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-22",
+  "year": 1403,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why does the author mention ERA in paragraph 1?",
+  "options": [
+    "As it was famous for its high-tech laboratories",
+    "As it was a company where theory and practice best intersected",
+    "As it demonstrates the position of engineers in a leading company",
+    "As it was the most advanced engineering firm cooperating with the US Navy"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-3"
+}

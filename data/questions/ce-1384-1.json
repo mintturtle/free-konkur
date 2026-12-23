@@ -1,0 +1,22 @@
+{
+  "id": "ce-1384-1",
+  "number": 1,
+  "year": 1384,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, the Genoa Color Technologies Ltd. is a company ………….",
+  "options": [
+    "producing more colors for its TV sets.",
+    "manufacturing TV sets with better resolution.",
+    "that has developed a combination of five primaries.",
+    "that has tried to bring close the quality of a TV image to that of the cinema."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1384-en-1"
+}

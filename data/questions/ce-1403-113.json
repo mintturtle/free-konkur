@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-113",
+  "year": 1403,
+  "number": 113,
+  "subject": "پایگاه داده",
+  "topic": "پیوند جداول",
+  "text": "فرض کنید دو جدول داریم.\n— جدول Employees با ستون‌های Name، EmployeeID، DepartmentID، Age و Salary.\n— جدول Departments با ستون‌های DepartmentID، DepartmentName و Budget.\n— ستون DepartmentID در جدول Employees، کلید خارجی مرتبط با ستون DepartmentID در جدول Departments است.\n\nکدام پرس‌وجو به‌درستی نام هر کارمند را همراه با نام دپارتمان مربوطه نشان می‌دهد؟",
+  "options": [
+    "```sql\nSELECT Employees.Name, Employees.DepartmentID\nFROM Employees;\n```",
+    "```sql\nSELECT Employees.Name, Departments.DepartmentName\nFROM Employees RIGHT OUTER JOIN Departments\nWHERE Employees.DepartmentID = Departments.DepartmentID;\n```",
+    "```sql\nSELECT Employees.Name, Departments.DepartmentName\nFROM Employees INNER JOIN Departments\nON Employees.DepartmentID = Departments.DepartmentID;\n```",
+    "```sql\nSELECT Employees.Name, Departments.DepartmentName\nFROM Employees LEFT OUTER JOIN Departments\nON Employees.EmployeeID = Departments.DepartmentID;\n```"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

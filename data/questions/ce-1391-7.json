@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-7",
+  "number": 7,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The company has ………… $1000 to the team to get the project started.",
+  "options": [
+    "ascribed",
+    "bestowed",
+    "deposited",
+    "allocated"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

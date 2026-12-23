@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-7",
+  "number": 7,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The audience clearly loved the play—the ………… was deafening. So it’s not surprising that it got glowing reviews.",
+  "options": [
+    "merit",
+    "rivalry",
+    "applause",
+    "benediction"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

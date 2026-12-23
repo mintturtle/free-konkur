@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-11",
+  "year": 1391,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "roads of durable system",
+    "system of durable roads",
+    "durable system of roads",
+    "durable road of systems"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-0"
+}

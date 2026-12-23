@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-9",
+  "number": 9,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Everything man-made around you was ………… a thought in someone’s head.",
+  "options": [
+    "socially",
+    "originally",
+    "quickly",
+    "desirably"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

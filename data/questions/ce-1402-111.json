@@ -1,0 +1,21 @@
+{
+  "id": "ce-1402-111",
+  "year": 1402,
+  "number": 111,
+  "subject": "پایگاه داده",
+  "topic": "محدودیت SQL",
+  "text": "یک سیستم مدیریت کتابخانه براساس جداول زیر طراحی شده است.\nMember (MemID, Name, Age, MemType)\nBook (ISBN, Title, Author, Publisher)\nBorrowed (MemID, ISBN, BorrowDate, ReturnDate)\nکدام مورد این محدودیت که «هر فرد با نوع عضویت عادی (Regular) نمی‌تواند بیش از ۲ بار یک کتاب را به امانت ببرد» را با استفاده از اظهار (Assertion) به‌درستی توصیف می‌کند؟",
+  "options": [
+    "CREATE ASSERTION BookConstraint CHECK (NOT EXISTS (SELECT * FROM Member WHERE MemType='regular' AND EXISTS (SELECT * FROM Borrowed AS B1 WHERE EXISTS (SELECT * FROM Borrowed AS B2 WHERE B1.ISBN=B2.ISBN AND B1.BorrowDate<>B2.BorrowDate))))",
+    "CREATE ASSERTION BookConstraint CHECK (NOT EXISTS (SELECT ISBN FROM Book WHERE (SELECT COUNT(*) FROM Borrowed NATURAL JOIN Member WHERE MemType='regular') > 2))",
+    "CREATE ASSERTION BookConstraint CHECK (NOT EXISTS (SELECT * FROM Member WHERE MemType='regular' AND NOT EXISTS (SELECT * FROM Borrowed WHERE Member.MemID=Borrowed.MemID GROUP BY ISBN HAVING COUNT(*) > 2)))",
+    "CREATE ASSERTION BookConstraint CHECK (NOT EXISTS (SELECT * FROM Member NATURAL JOIN Borrowed NATURAL JOIN Book WHERE MemType='regular' GROUP BY ISBN, MemID HAVING COUNT(*) > 2))"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ],
+    "scoring": "positive-only"
+  }
+}

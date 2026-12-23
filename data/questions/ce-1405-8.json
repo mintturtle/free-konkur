@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-8",
+  "year": 1405,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (8)?",
+  "options": [
+    "that studies",
+    "studies",
+    "studying",
+    "and study"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-10"
+}

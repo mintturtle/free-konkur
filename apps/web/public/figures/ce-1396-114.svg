@@ -1,0 +1,94 @@
+<svg width="278pt" height="240pt"
+ viewBox="0.00 0.00 278.16 239.65" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 228.85)">
+<title>regions</title>
+<polygon fill="white" stroke="transparent" points="-10.8,10.8 -10.8,-228.85 267.36,-228.85 267.36,10.8 -10.8,10.8"/>
+<!-- WA -->
+<g id="node1" class="node">
+<title>WA</title>
+<ellipse fill="none" stroke="black" cx="28.28" cy="-155.18" rx="28.07" ry="28.07"/>
+<text text-anchor="middle" x="28.28" y="-151.48" font-family="Times,serif" font-size="14.00">WA</text>
+</g>
+<!-- NT -->
+<g id="node2" class="node">
+<title>NT</title>
+<ellipse fill="none" stroke="black" cx="111.08" cy="-191.18" rx="26.74" ry="26.74"/>
+<text text-anchor="middle" x="111.08" y="-187.48" font-family="Times,serif" font-size="14.00">NT</text>
+</g>
+<!-- WA&#45;&#45;NT -->
+<g id="edge1" class="edge">
+<title>WA&#45;&#45;NT</title>
+<path fill="none" stroke="black" d="M54.48,-166.58C64.62,-170.98 76.17,-176.01 86.19,-180.36"/>
+</g>
+<!-- SA -->
+<g id="node3" class="node">
+<title>SA</title>
+<ellipse fill="none" stroke="black" cx="114.68" cy="-119.18" rx="25.41" ry="25.41"/>
+<text text-anchor="middle" x="114.68" y="-115.48" font-family="Times,serif" font-size="14.00">SA</text>
+</g>
+<!-- WA&#45;&#45;SA -->
+<g id="edge2" class="edge">
+<title>WA&#45;&#45;SA</title>
+<path fill="none" stroke="black" d="M54.68,-144.19C66.29,-139.35 79.82,-133.71 91.09,-129.01"/>
+</g>
+<!-- NT&#45;&#45;SA -->
+<g id="edge3" class="edge">
+<title>NT&#45;&#45;SA</title>
+<path fill="none" stroke="black" d="M112.45,-163.96C112.76,-157.75 113.09,-151.17 113.39,-145.02"/>
+</g>
+<!-- Q -->
+<g id="node4" class="node">
+<title>Q</title>
+<ellipse fill="none" stroke="black" cx="197.48" cy="-173.18" rx="19.6" ry="19.6"/>
+<text text-anchor="middle" x="197.48" y="-169.48" font-family="Times,serif" font-size="14.00">Q</text>
+</g>
+<!-- NT&#45;&#45;Q -->
+<g id="edge4" class="edge">
+<title>NT&#45;&#45;Q</title>
+<path fill="none" stroke="black" d="M137.48,-185.69C150.48,-182.98 165.89,-179.77 177.83,-177.28"/>
+</g>
+<!-- SA&#45;&#45;Q -->
+<g id="edge5" class="edge">
+<title>SA&#45;&#45;Q</title>
+<path fill="none" stroke="black" d="M136.01,-133.09C149.9,-142.15 167.78,-153.81 180.67,-162.22"/>
+</g>
+<!-- NSW -->
+<g id="node5" class="node">
+<title>NSW</title>
+<ellipse fill="none" stroke="black" cx="219.08" cy="-115.58" rx="37.45" ry="37.45"/>
+<text text-anchor="middle" x="219.08" y="-111.88" font-family="Times,serif" font-size="14.00">NSW</text>
+</g>
+<!-- SA&#45;&#45;NSW -->
+<g id="edge6" class="edge">
+<title>SA&#45;&#45;NSW</title>
+<path fill="none" stroke="black" d="M140.22,-118.3C152.66,-117.88 167.85,-117.35 181.57,-116.88"/>
+</g>
+<!-- V -->
+<g id="node6" class="node">
+<title>V</title>
+<ellipse fill="none" stroke="black" cx="179.48" cy="-65.18" rx="18.27" ry="18.27"/>
+<text text-anchor="middle" x="179.48" y="-61.48" font-family="Times,serif" font-size="14.00">V</text>
+</g>
+<!-- SA&#45;&#45;V -->
+<g id="edge7" class="edge">
+<title>SA&#45;&#45;V</title>
+<path fill="none" stroke="black" d="M134.48,-102.69C144.45,-94.38 156.32,-84.49 165.36,-76.96"/>
+</g>
+<!-- Q&#45;&#45;NSW -->
+<g id="edge8" class="edge">
+<title>Q&#45;&#45;NSW</title>
+<path fill="none" stroke="black" d="M204.44,-154.64C204.88,-153.46 205.34,-152.25 205.8,-151.02"/>
+</g>
+<!-- NSW&#45;&#45;V -->
+<g id="edge9" class="edge">
+<title>NSW&#45;&#45;V</title>
+<path fill="none" stroke="black" d="M195.82,-85.98C194.2,-83.92 192.62,-81.9 191.11,-79.98"/>
+</g>
+<!-- T -->
+<g id="node7" class="node">
+<title>T</title>
+<ellipse fill="none" stroke="black" cx="175.88" cy="-18.38" rx="18.27" ry="18.27"/>
+<text text-anchor="middle" x="175.88" y="-14.68" font-family="Times,serif" font-size="14.00">T</text>
+</g>
+</g>
+</svg>

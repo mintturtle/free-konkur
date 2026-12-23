@@ -1,0 +1,21 @@
+{
+  "id": "ce-1389-3",
+  "number": 3,
+  "year": 1389,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "They accused the President of ………… information from Congress.",
+  "options": [
+    "surrendering",
+    "withholding",
+    "terminating",
+    "abolishing"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

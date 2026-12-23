@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-50",
+  "year": 1395,
+  "number": 50,
+  "subject": "ساختمان داده",
+  "topic": "هرم",
+  "text": "بیشینه تعداد گره‌های با ارتفاع $h$ در یک هرم با $n$ عنصر برابر کدام گزینه است؟",
+  "options": [
+    "$\\lceil\\frac n{2^{h+1}}\\rceil$",
+    "$\\lceil\\frac n{2^h}\\rceil$",
+    "$\\lfloor\\frac n{2^{h+1}}\\rfloor$",
+    "$\\lfloor\\frac n{2^h}\\rfloor$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

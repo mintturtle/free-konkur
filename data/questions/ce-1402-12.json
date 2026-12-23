@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-12",
+  "year": 1402,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The size of the lexicon ………… .",
+  "options": [
+    "can be controlled via replacing word derivatives with the stem",
+    "is controlled by word derivatives with the same stem",
+    "cannot be controlled as it includes plenty of words",
+    "is controlled by word derivatives"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-1"
+}

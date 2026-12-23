@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-110",
+  "year": 1398,
+  "number": 110,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "بانک اطلاعاتی ماشین‌ها و تصادفات را در نظر بگیرید. کدام راننده پرهزینه‌ترین تصادف را داشته است؟ (نام راننده و میزان خسارت به زبان SQL برگردانده شود.)\n```text\nPerson(SSN, name, address)\nCar(License, year, model)\nAccident(License, accident-date, driver, damage-amount)\nOwns(SSN, License)\n```",
+  "options": [
+    "`(select driver, damage-amount from Accident) except (select a.driver, a.damage-amount from Accident a, Accident b where a.damage-amount < b.damage-amount and a.driver <> b.driver)`",
+    "`select driver, damage-amount from Accident where damage-amount in (select max(damage-amount) from Accident)`",
+    "`select driver, damage-amount from Accident where damage-amount = max(damage-amount)`",
+    "همه موارد صحیح است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

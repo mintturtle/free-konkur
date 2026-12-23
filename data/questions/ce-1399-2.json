@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-2",
+  "number": 2,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The advertisement for the weight loss pills is very ………… since studies have shown they’re ineffective.",
+  "options": [
+    "persistent",
+    "interminable",
+    "sensitive",
+    "misleading"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

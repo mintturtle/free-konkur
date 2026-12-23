@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-11",
+  "year": 1397,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "to debit",
+    "is debited",
+    "debits",
+    "debiting"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-0"
+}

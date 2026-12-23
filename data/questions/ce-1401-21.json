@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-21",
+  "year": 1401,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The best title for this passage is ----------.",
+  "options": [
+    "What is common with data corruption?",
+    "Understanding bad sector options.",
+    "Debunking bad sector recovery.",
+    "How bad sector recovery works?"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-2"
+}

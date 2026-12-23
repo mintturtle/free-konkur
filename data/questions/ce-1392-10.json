@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-10",
+  "number": 10,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "As one of the most popular writers of the 20th century, Jack Kerouac authored several books that ………… to a wide variety of readers.",
+  "options": [
+    "appeal",
+    "attribute",
+    "appear",
+    "devote"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

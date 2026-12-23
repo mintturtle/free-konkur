@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-30",
+  "year": 1404,
+  "number": 30,
+  "subject": "ریاضی عمومی",
+  "topic": "سطح دوران",
+  "text": "مساحت رویه حاصل از دوران خم $x=e^t\\cos t$ و $y=e^t\\sin t$ در بازه $[0,\\frac{\\pi}{2}]$ حول محور $x$ کدام است؟",
+  "options": [
+    "$\\frac{\\sqrt2\\pi}{5}(e^{\\pi/2}+1)$",
+    "$\\frac{\\sqrt2\\pi}{5}(e^\\pi+1)$",
+    "$\\frac{2\\sqrt2}{5}(2e^{\\pi/2}+1)$",
+    "$\\frac{2\\sqrt2\\pi(2e^\\pi+1)}5$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

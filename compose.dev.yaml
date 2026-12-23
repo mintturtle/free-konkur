@@ -1,0 +1,17 @@
+services:
+  api:
+    build:
+      target: base
+    command: pnpm --filter api dev
+    volumes:
+      - ./apps/api/src:/app/apps/api/src
+      - ./apps/questions.ts:/app/apps/questions.ts
+  web:
+    build:
+      target: base
+    command: pnpm --filter web dev
+    environment:
+      API_URL: http://api:4000
+    volumes:
+      - ./apps/web/app:/app/apps/web/app
+      - ./apps/questions.ts:/app/apps/questions.ts

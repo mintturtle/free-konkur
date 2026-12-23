@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-30",
+  "year": 1401,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The writer's tone of this passage is ----------.",
+  "options": [
+    "curious",
+    "superficial",
+    "apprehensive",
+    "persuasive"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-3"
+}

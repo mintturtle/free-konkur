@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170">
+ <g stroke="#222" stroke-width="2" fill="none">
+ <path d="M25 119H270m-9 -5 9 5-9 5M150 154V20m-5 9 5-9 5 9"/>
+ <path d="M70 119V69H150L230 119"/>
+ </g>
+ <g fill="#222" font-family="sans-serif" font-size="15">
+ <text x="155" y="24">x(t)</text><text x="273" y="124">t</text>
+ <text x="61" y="139">−1</text><text x="223" y="139">1</text><text x="154" y="65">1</text>
+ </g></svg>

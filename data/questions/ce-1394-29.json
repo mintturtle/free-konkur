@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-29",
+  "year": 1394,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided passage, which one of the followings best describes the main financial driver for Big Data innovations?",
+  "options": [
+    "The ever growing market for big data for the overall IT market across different disciplines.",
+    "Big Data and Service Sharing in big data banks and resources, portals, platforms, and open-sources, technology and tools.",
+    "Diverse data mining and machine learning algorithms, open-source platforms & tools, and cloud DB technology and big data access technologies.",
+    "Big Data applications in real world and service projects for major application domains, including energy and environment, medical and healthcare, library, social media and networking, and education."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-4"
+}

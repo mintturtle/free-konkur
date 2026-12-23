@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-27",
+  "year": 1401,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In connectionless type, data is sent outward ----------.",
+  "options": [
+    "by defining point of origin",
+    "without regard for the recipient",
+    "with the least error on the receiver's end",
+    "by demanding bi-directional communications"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-3"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-21",
+  "year": 1381,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be concluded from the text that customization ...... .",
+  "options": [
+    "may lead to impairments in a circuit design",
+    "can improve the maximum operating frequency",
+    "may worsen a circuit configuration",
+    "can increase the delays"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-6"
+}

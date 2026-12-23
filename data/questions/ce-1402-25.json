@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-25",
+  "year": 1402,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, an instance of a relatively old machine considered to have artificial intelligence is a ----------.",
+  "options": [
+    "calculator",
+    "self-driving car",
+    "computer translator",
+    "chess-playing computer"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-3"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-3",
+  "number": 3,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Strong storms have been ………… our efforts to find flood survivors.",
+  "options": [
+    "surmising",
+    "hampering",
+    "demarcating",
+    "submitting"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1387-11",
+  "year": 1387,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "like",
+    "to like",
+    "being liked",
+    "liking"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1387-en-0"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ce-1402-94",
+  "year": 1402,
+  "number": 94,
+  "subject": "الکترونیک دیجیتال",
+  "topic": "مدار CMOS",
+  "text": "مدار زیر چه تابعی را پیاده‌سازی می‌کند؟",
+  "options": [
+    "$Out=(A\\oplus B)P$",
+    "$Out=P+\\overline{AB}C$",
+    "$Out=\\bar CP+(\\bar A+\\bar B)\\bar P$",
+    "$Out=(\\bar C+P)A+\\overline{AB}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1402-94.svg",
+    "alt": "شبکه NAND ورودی‌های A و B و وارونگر C، متصل به دو گیت عبور با ورودی‌های کنترلی مکمل."
+  }
+}

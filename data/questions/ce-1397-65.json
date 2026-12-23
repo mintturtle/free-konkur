@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-65",
+  "year": 1397,
+  "number": 65,
+  "subject": "مدار منطقی",
+  "topic": "مدار منطقی",
+  "text": "برای توابع $f$ و $g$ داده‌شده، عبارت ساده‌شدهٔ تابع $F=f\\cdot g$ مطابق با کدام مورد است؟\n\n$$f=wxy'+y'z+w'yz'+x'yz'$$\n\n$$g=(w+x+y'+z')(x'+y'+z)(w'+y+z')$$",
+  "options": [
+    "$x'yz'+y'zw'+xy'z'w$",
+    "$x'yz'+yzw'+xy'zw'$",
+    "$y'+z'w'+xz+x'w$",
+    "$y'zw+xyz'w'$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

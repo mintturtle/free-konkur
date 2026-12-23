@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-26",
+  "year": 1397,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The author's purpose in writing this passage is to -----------.",
+  "options": [
+    "show that the hackers are not as bad as people think",
+    "warn the reader to avoid hacker while on the internet",
+    "convince the readers that gray hats are mostly ethical",
+    "inform the readers about various types of hackers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-4"
+}

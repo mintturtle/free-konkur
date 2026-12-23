@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-19",
+  "year": 1402,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Based on the passage, ----------.",
+  "options": [
+    "benefits of CAPTCHAs have been doubled in today’s technology.",
+    "CAPTCHAs usually ask the user to answer a simple question.",
+    "thousands of users employ CAPTCHAs to promote company products daily.",
+    "bots reduce the quality of service of a given system by abusing or consuming resources."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-2"
+}

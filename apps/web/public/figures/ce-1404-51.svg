@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="346" viewBox="0 0 535 346" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>سیگنال از صفر تا یک ارتفاع یک دارد، سپس تا زمان دو خطی به صفر می‌رسد. گزینه‌ها به‌ترتیب با زمان‌های شروع، شکست و پایان: (−۲/۳،۰،۲/۳)، (−۳/۲،۰،۳/۲)، (−۳،−۳/۲،۰)، (−۷/۳،−۵/۳،−۱).</title>
+<g transform="translate(140 0)">
+<path d="M10 75H235l-7 -4m7 4l-7 4M66 86V10l-4 7m4 -7l4 7" stroke-width="1.3"/>
+<text x="244" y="80" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">t</text>
+<text x="54" y="32" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M130 30V75" stroke-dasharray="3 3" stroke-width="1"/>
+<path d="M66 75V30L130 30H130L194 75" stroke-width="2.6"/>
+<text x="66" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">0</text>
+<text x="130" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">1</text>
+<text x="194" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">2</text>
+<text x="27" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">x(t)</text>
+</g>
+<g transform="translate(275 114)">
+<path d="M10 75H235l-7 -4m7 4l-7 4M124 86V10l-4 7m4 -7l4 7" stroke-width="1.3"/>
+<text x="244" y="80" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">t</text>
+<text x="112" y="32" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M124 30V75" stroke-dasharray="3 3" stroke-width="1"/>
+<path d="M57 75V75L124 30H191L191 75" stroke-width="2.6"/>
+<text x="57" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−2/3</text>
+<text x="191" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">2/3</text>
+<text x="27" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1)</text>
+</g>
+<g transform="translate(5 114)">
+<path d="M10 75H235l-7 -4m7 4l-7 4M124 86V10l-4 7m4 -7l4 7" stroke-width="1.3"/>
+<text x="244" y="80" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">t</text>
+<text x="112" y="32" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M124 30V75" stroke-dasharray="3 3" stroke-width="1"/>
+<path d="M34 75V75L124 30H214L214 75" stroke-width="2.6"/>
+<text x="34" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−3/2</text>
+<text x="214" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">3/2</text>
+<text x="27" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">2)</text>
+</g>
+<g transform="translate(275 230)">
+<path d="M10 75H235l-7 -4m7 4l-7 4M207 86V10l-4 7m4 -7l4 7" stroke-width="1.3"/>
+<text x="244" y="80" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">t</text>
+<text x="195" y="32" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M120 30V75" stroke-dasharray="3 3" stroke-width="1"/>
+<path d="M33 75V75L120 30H207L207 75" stroke-width="2.6"/>
+<text x="33" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−3</text>
+<text x="120" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−3/2</text>
+<text x="207" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">0</text>
+<text x="27" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">3)</text>
+</g>
+<g transform="translate(5 230)">
+<path d="M10 75H235l-7 -4m7 4l-7 4M207 86V10l-4 7m4 -7l4 7" stroke-width="1.3"/>
+<text x="244" y="80" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">t</text>
+<text x="195" y="32" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M81 30V75" stroke-dasharray="3 3" stroke-width="1"/>
+<path d="M31 75V75L81 30H132L132 75" stroke-width="2.6"/>
+<text x="31" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−7/3</text>
+<text x="81" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−5/3</text>
+<text x="132" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="15">−1</text>
+<text x="27" y="22" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">4)</text>
+</g>
+</svg>

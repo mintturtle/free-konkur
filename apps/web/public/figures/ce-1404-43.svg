@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="215" viewBox="0 0 460 215" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>یال‌ها در هر دو جهت میان ۱ و ۲، ۱ و ۳، ۲ و ۳، ۴ و ۵ هستند و هر رأس یک حلقه دارد.</title>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path fill="#153e3b" stroke="none" d="M0 0L6 3L0 6Z"/></marker></defs>
+<path d="M82 45Q138 23 188 85" marker-end="url(#a)"/>
+<path d="M185 103Q129 110 81 62" marker-end="url(#a)"/>
+<path d="M55 71Q17 111 55 155" marker-end="url(#a)"/>
+<path d="M78 155Q104 110 78 71" marker-end="url(#a)"/>
+<path d="M85 169Q158 171 195 113" marker-end="url(#a)"/>
+<path d="M188 96Q130 109 74 153" marker-end="url(#a)"/>
+<path d="M285 132Q306 64 375 68" marker-end="url(#a)"/>
+<path d="M377 86Q354 150 293 148" marker-end="url(#a)"/>
+<path d="M55 37c-40 -55 -58 13 -9 14" marker-end="url(#a)"/>
+<circle cx="65" cy="53" r="18" fill="white"/>
+<text x="65" y="59" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">1</text>
+<path d="M215 80c40 -55 58 13 9 14" marker-end="url(#a)"/>
+<circle cx="205" cy="96" r="18" fill="white"/>
+<text x="205" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">2</text>
+<path d="M55 156c-40 -55 -58 13 -9 14" marker-end="url(#a)"/>
+<circle cx="65" cy="172" r="18" fill="white"/>
+<text x="65" y="178" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">3</text>
+<path d="M403 59c40 -55 58 13 9 14" marker-end="url(#a)"/>
+<circle cx="393" cy="75" r="18" fill="white"/>
+<text x="393" y="81" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">4</text>
+<path d="M265 133c-40 -55 -58 13 -9 14" marker-end="url(#a)"/>
+<circle cx="275" cy="149" r="18" fill="white"/>
+<text x="275" y="155" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">5</text>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-14",
+  "year": 1391,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (14)?",
+  "options": [
+    "used",
+    "using",
+    "be used",
+    "was used"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-0"
+}

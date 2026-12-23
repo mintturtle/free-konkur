@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-34",
+  "year": 1400,
+  "number": 34,
+  "subject": "ریاضی عمومی",
+  "topic": "انتگرال ناسره",
+  "text": "مقدار $\\int_1^\\infty\\frac{6^x}{9^x-4^x}\\,dx$ کدام است؟",
+  "options": [
+    "$\\frac{\\ln5}{\\ln3.5}$",
+    "$\\frac{\\ln3}{\\ln2.5}$",
+    "$\\frac{\\ln5}{\\ln2.25}$",
+    "$\\frac{\\ln3}{\\ln1.75}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

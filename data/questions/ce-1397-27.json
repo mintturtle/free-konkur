@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-27",
+  "year": 1397,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "You can infer from paragraph 2 that white hat hackers -----------.",
+  "options": [
+    "ask permission before entering a computer network",
+    "often ensure the security of organization's information system",
+    "usually report the illegal happenings occurred in cyber environments",
+    "use dissimilar methods compared to other hackers for breaking into computer network."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-4"
+}

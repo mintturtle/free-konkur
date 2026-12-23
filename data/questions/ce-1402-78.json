@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-78",
+  "year": 1402,
+  "number": 78,
+  "subject": "مدار منطقی",
+  "topic": "ساده‌سازی تابع",
+  "text": "عبارت ساده‌شده تابع زیر کدام است؟\n$F(A,B,C,D)=(A+B+\\bar C+\\bar D)(\\bar A+C+\\bar D)(\\bar A+B+\\bar C+\\bar D)(\\bar B+C)(\\bar B+\\bar C)(A+\\bar B)(\\bar B+\\bar D)$",
+  "options": [
+    "$\\bar B(\\bar D+\\bar A\\bar C)$",
+    "$\\bar A\\bar B+\\bar B\\bar D$",
+    "$\\bar B(\\bar A+\\bar D)$",
+    "$\\bar B(\\bar C+\\bar D)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

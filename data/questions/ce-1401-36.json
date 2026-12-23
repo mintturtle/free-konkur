@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-36",
+  "year": 1401,
+  "number": 36,
+  "subject": "ریاضی عمومی",
+  "topic": "حسابان",
+  "text": "مشتق جهتی تابع $f(x,y)=\\begin{cases}\\frac{x}{x-y}&x\\ne y\\\\0&x=y\\end{cases}$ در نقطهٔ $(0,0)$ در راستای کدام بردار موجود است؟",
+  "options": [
+    "$\\mathbf j$ و $\\mathbf i+\\mathbf j$",
+    "$\\mathbf i$ و $\\mathbf i-\\mathbf j$",
+    "$\\mathbf i$ و $\\mathbf i+\\mathbf j$",
+    "$\\mathbf j$ و $\\mathbf i-\\mathbf j$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

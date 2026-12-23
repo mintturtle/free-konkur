@@ -1,0 +1,21 @@
+{
+  "id": "ce-1403-2",
+  "number": 2,
+  "year": 1403,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Be sure your child wears sunscreen whenever she’s ………… to the sun.",
+  "options": [
+    "demonstrated",
+    "confronted",
+    "invulnerable",
+    "exposed"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

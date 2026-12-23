@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-42",
+  "year": 1405,
+  "number": 42,
+  "subject": "ریاضیات گسسته",
+  "topic": "تابع مولد",
+  "text": "تابع مولد معمولی مربوط به تعداد جواب‌های صحیح و نامنفی معادله $x_1+2x_2+\\cdots+kx_k=n$ کدام است؟",
+  "options": [
+    "$(\\sum_{i=0}^\\infty x^i)+(\\sum_{i=0}^\\infty x^{2i})+\\cdots+(\\sum_{i=0}^\\infty x^{ki})$",
+    "$(\\sum_{i=0}^\\infty x^i)\\times(\\sum_{i=0}^\\infty x^{2i})\\cdots(\\sum_{i=0}^\\infty x^{ki})$",
+    "$(\\sum_{i=0}^\\infty x^i)^{1+2+\\cdots+k}$",
+    "$\\binom{n+k-1}{k-1}\\sum_{i=0}^\\infty x^i$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-99",
+  "year": 1399,
+  "number": 99,
+  "subject": "سیستم عامل",
+  "topic": "هم‌روندی و حافظه",
+  "text": "الگوریتم زیر ساختار فرایند $P_i$ برای حل مسئله ناحیه بحرانی در حضور n فرایند است. کدام گزینه صحیح است؟",
+  "options": [
+    "سه شرط مسئله ناحیه بحرانی (انحصار متقابل، پیشرفت، انتظار محدود) را برای n دلخواه برآورده می‌کند.",
+    "سه شرط را تنها برای $n=2$ برآورده می‌کند.",
+    "شرط پیشرفت را تنها برای n بزرگ‌تر از ۲ برآورده نمی‌کند.",
+    "شرط پیشرفت را هرگز برآورده نمی‌کند."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "code": "do {\n  waiting[i] = true;\n  key = true;\n  while (waiting[i] && key)\n    key = test_and_set(&lock);\n  waiting[i] = false;\n  /* critical section */\n  j = (i + 1) % n;\n  while (!waiting[j])\n    j = (j + 1) % n;\n  if (j == i)\n    lock = false;\n  /* remainder section */\n} while (true);"
+}

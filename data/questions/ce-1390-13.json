@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-13",
+  "year": 1390,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (13)?",
+  "options": [
+    "To be an area of",
+    "With an area of",
+    "Across an area with",
+    "To be an area with"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-0"
+}

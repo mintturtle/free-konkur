@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-23",
+  "year": 1396,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “self-contained” in Paragraph 2 could best be replaced by __________.",
+  "options": [
+    "liberal",
+    "modified",
+    "available",
+    "independent"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-2"
+}

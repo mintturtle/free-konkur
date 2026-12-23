@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-25",
+  "year": 1398,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The above passage mainly ………… .",
+  "options": [
+    "compares two data storage technologies",
+    "talks about the motivations for data storage advancements",
+    "discusses the pros and cons of an old technology as a solution to a recent problem",
+    "reviews the history of data storage systems"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-2"
+}

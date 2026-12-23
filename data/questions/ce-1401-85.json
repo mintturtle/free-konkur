@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-85",
+  "year": 1401,
+  "number": 85,
+  "subject": "مدار منطقی",
+  "topic": "مدارهای ترکیبی و ترتیبی",
+  "text": "کدام مورد ساده‌شدهٔ تابع $F(a,b,c,d)=(ab(c+\\overline{bd})+\\overline{ab})(\\overline{c+d})$ است؟",
+  "options": [
+    "$\\bar c\\bar d$",
+    "$cd$",
+    "$(\\bar a+\\bar b)cd$",
+    "$ab\\bar c\\bar d+\\bar a\\bar b\\bar c\\bar d$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-27",
+  "year": 1391,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that",
+  "options": [
+    "not all computers require an operating system.",
+    "not every operating system incorporates a kernel.",
+    "users can never directly interact with an operating system.",
+    "application programs can never be run without an operating system."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-3"
+}

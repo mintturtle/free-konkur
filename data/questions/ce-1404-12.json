@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-12",
+  "year": 1404,
+  "number": 12,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined word “them” in paragraph 1 refers to ………….",
+  "options": [
+    "standards",
+    "network spaces",
+    "activities",
+    "network users"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-1"
+}

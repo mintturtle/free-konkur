@@ -1,0 +1,21 @@
+{
+  "id": "ce-1401-4",
+  "number": 4,
+  "year": 1401,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "This system, which for many years subsequently was regarded as authoritative, has been subjected to ………… criticism by later economists, and it is perhaps not too much to say that it now possesses mainly a historical interest.",
+  "options": [
+    "shaky",
+    "vigorous",
+    "feeble",
+    "transient"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

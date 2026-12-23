@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-3",
+  "number": 3,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Animal rights is not just a philosophy—it is a social movement that ………… society’s traditional view that all nonhuman animals exist solely for human use.",
+  "options": [
+    "asserts",
+    "magnifies",
+    "distinguishes",
+    "challenges"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

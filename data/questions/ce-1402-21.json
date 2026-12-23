@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-21",
+  "year": 1402,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “it” in paragraph 1 refers to ----------.",
+  "options": [
+    "artificial intelligence",
+    "human intelligence",
+    "machine",
+    "idea"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-3"
+}

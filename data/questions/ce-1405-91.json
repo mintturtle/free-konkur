@@ -1,0 +1,24 @@
+{
+  "id": "ce-1405-91",
+  "year": 1405,
+  "number": 91,
+  "subject": "الکترونیک دیجیتال",
+  "topic": "ترانزیستور عبوری",
+  "text": "با صرف‌نظر از اثر بدنه و با فرض $V_{DD}>2\\lvert V_{tp}\\rvert>2V_{tn}$، ولتاژ نهایی گره out چقدر می‌شود؟ فرض کنید ولتاژ آستانه ترانزیستورهای NMOS و PMOS به‌ترتیب برابر با $V_{tn}$ و $V_{tp}$ باشد. دو NMOS سری با گیت‌های متصل به $V_{DD}$ بین تغذیه و out قرار دارند. از سمت دیگر یک PMOS با گیت متصل به $\\lvert V_{tp}\\rvert$ بین out و تغذیه است. خازن $C_L$ از out به زمین متصل است.",
+  "options": [
+    "$\\max(V_{DD}-V_{tn},V_{DD}-\\lvert V_{tp}\\rvert)$",
+    "$\\min(V_{DD}-V_{tn},V_{DD}-\\lvert V_{tp}\\rvert)$",
+    "$V_{DD}-2V_{tn}$",
+    "$V_{DD}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1405-91.svg",
+    "alt": "دو NMOS سری و یک PMOS متصل به خازن خروجی"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-9",
+  "number": 9,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "For years no one could make this particular therapy work in animals larger than rodents, but now two research groups have demonstrated its ………… in dogs.",
+  "options": [
+    "efficacy",
+    "restriction",
+    "sympathy",
+    "vulnerability"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

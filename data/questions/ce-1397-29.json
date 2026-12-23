@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-29",
+  "year": 1397,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It's stated in the passage that the hackers -----------.",
+  "options": [
+    "are cordial computer programmers that use bugs or exploits to break into computer systems",
+    "are experienced computer experts using their technical knowledge to overcome a problem",
+    "have a level of knowledge sometimes equal or superior to the creators' themselves",
+    "have malicious forgers to damage computers and computer networks"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-4"
+}

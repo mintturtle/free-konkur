@@ -1,0 +1,21 @@
+{
+  "id": "ce-1392-1",
+  "number": 1,
+  "year": 1392,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Yet life is not literature, nor is literature life; the two are ………….",
+  "options": [
+    "consistent",
+    "distinct",
+    "temporary",
+    "adequate"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

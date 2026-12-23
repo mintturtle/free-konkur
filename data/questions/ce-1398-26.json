@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-26",
+  "year": 1398,
+  "number": 26,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following can be inferred from the passage?",
+  "options": [
+    "Adherence to SOLID can facilitate software maintenance.",
+    "The Interface Segregation Principle was promoted by Michael Feathers.",
+    "Concretions are harmful to agility.",
+    "The SOLID acronym was introduced in 2000."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-3"
+}

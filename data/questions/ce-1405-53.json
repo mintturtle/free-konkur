@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-53",
+  "year": 1405,
+  "number": 53,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "تبدیل لاپلاس",
+  "text": "ناحیه همگرایی سیگنال زیر، کدام است؟\n$x(t)=e^{-t}u(-t)+2e^{-2t}u(t)$",
+  "options": [
+    "$-\\infty<\\operatorname{Re}(s)<-1$",
+    "$-2<\\operatorname{Re}(s)<-1$",
+    "$-2<\\operatorname{Re}(s)<+\\infty$",
+    "$-1<\\operatorname{Re}(s)<2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

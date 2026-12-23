@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-8",
+  "number": 8,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "After a week the jury had still not reached a ………….",
+  "options": [
+    "status quo",
+    "sequence",
+    "verdict",
+    "suspect"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

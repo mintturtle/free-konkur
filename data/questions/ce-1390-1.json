@@ -1,0 +1,21 @@
+{
+  "id": "ce-1390-1",
+  "number": 1,
+  "year": 1390,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "These ideas are not quite new; they ………… ancient philosophers.",
+  "options": [
+    "put over",
+    "depart for",
+    "give rise to",
+    "descend from"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

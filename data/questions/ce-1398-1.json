@@ -1,0 +1,21 @@
+{
+  "id": "ce-1398-1",
+  "number": 1,
+  "year": 1398,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Animal husbandry is the branch of agriculture ………… with animals that are raised for meat, fiber, milk, eggs, or other products.",
+  "options": [
+    "handled",
+    "concerned",
+    "included",
+    "interfered"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

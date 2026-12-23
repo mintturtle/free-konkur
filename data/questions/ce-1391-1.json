@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-1",
+  "number": 1,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The geology student made a surprising discovery; the volcano believed to be ………… was about to erupt.",
+  "options": [
+    "dormant",
+    "temporary",
+    "affable",
+    "vulnerable"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

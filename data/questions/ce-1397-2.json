@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-2",
+  "number": 2,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "I want your help with my literature review. ………… to the e-mail are some questions. Please answer them.",
+  "options": [
+    "Raised",
+    "Posed",
+    "Inquired",
+    "Attached"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

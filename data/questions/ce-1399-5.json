@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-5",
+  "number": 5,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Two days after the flood, fortunately the seawater finally began to ………… from our house.",
+  "options": [
+    "recede",
+    "secede",
+    "proceed",
+    "intercede"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

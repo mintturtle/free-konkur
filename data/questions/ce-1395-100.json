@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-100",
+  "year": 1395,
+  "number": 100,
+  "subject": "هوش مصنوعی",
+  "topic": "منطق گزاره‌ای",
+  "text": "کدام‌یک از جملات زیر نادرست است؟",
+  "options": [
+    "اگر $\\alpha\\land\\beta\\Rightarrow\\gamma$ همیشه درست باشد آنگاه حداقل یکی از دو جمله $\\alpha\\Rightarrow\\gamma$ و $\\beta\\Rightarrow\\gamma$ همیشه درست است.",
+    "اگر $\\alpha\\lor\\beta\\Rightarrow\\gamma$ همیشه درست باشد آنگاه هر دو جمله $\\alpha\\Rightarrow\\gamma$ و $\\beta\\Rightarrow\\gamma$ همیشه درست هستند.",
+    "$\\alpha$ یک جمله همیشه درست است اگر و فقط اگر $\\mathrm{True}\\Rightarrow\\alpha$ همیشه درست باشد.",
+    "$\\alpha\\Rightarrow\\beta$ همیشه درست است اگر و فقط اگر $\\alpha\\land\\neg\\beta$ یک جمله غیرقابل ارضا باشد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

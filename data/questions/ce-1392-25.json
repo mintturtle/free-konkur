@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-25",
+  "year": 1392,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that in the future,",
+  "options": [
+    "VoIP will replace traditional phones in all areas and applications.",
+    "Internet telephony will continue to prosper.",
+    "VoIP will only be used by ADSL users.",
+    "the Internet will mainly be used for carrying voice traffic."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-2"
+}

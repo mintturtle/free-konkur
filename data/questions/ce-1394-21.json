@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-21",
+  "year": 1394,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the provided passage:",
+  "options": [
+    "Personal information used by authority helps securing the Internet",
+    "People are happy to reveal their information to as personal property.",
+    "It becomes more complicated when the data is divulged to the marketing sector without their consent.",
+    "Legitimate reasons for the government cause criminal and terrorist activity on the internet."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-2"
+}

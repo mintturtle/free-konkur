@@ -1,0 +1,22 @@
+{
+  "id": "ce-1385-1",
+  "number": 1,
+  "year": 1385,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What does the passage suggest?",
+  "options": [
+    "A search engine for text.",
+    "A search engine for video.",
+    "A search engine for speech.",
+    "All of the above."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1385-en-1"
+}

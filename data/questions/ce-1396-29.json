@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-29",
+  "year": 1396,
+  "number": 29,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Where in the passage does the author discuss the greatest advantage of computer graphics?",
+  "options": [
+    "Lines 3–5",
+    "Lines 5–7",
+    "Lines 9–11",
+    "Lines 15–17"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-3"
+}

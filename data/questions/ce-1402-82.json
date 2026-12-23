@@ -1,0 +1,25 @@
+{
+  "id": "ce-1402-82",
+  "year": 1402,
+  "number": 82,
+  "subject": "مدار منطقی",
+  "topic": "ثبات",
+  "text": "کد Verilog/VHDL زیر را در نظر بگیرید. با توجه به مقادیر ورودی‌ها که به‌صورت شکل موج داده شده‌اند، خروجی $Z$ کدام است؟",
+  "options": [
+    "شکل موج ۱",
+    "شکل موج ۲",
+    "شکل موج ۳",
+    "شکل موج ۴"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "code": "module ParReg (A, load, clear, clk, Z);\n  input A, load, clear, clk; output Z;\n  wire [7:0] A; wire load, clear, clk;\n  reg [7:0] Z;\n  always @(posedge clk)\n    if (!clear) Z = 0;\n    else if (load) Z = A;\nendmodule\n\nentity ParReg is\n  port (A: in bit_vector; clk, load, clear: in bit; Z: out bit_vector);\nend entity ParReg;\narchitecture RTL of ParReg is\nbegin\n  L: process(clk)\n  begin\n    if rising_edge(clk) then\n      if clear = '0' then Z <= (others => '0');\n      elsif load = '1' then Z <= A;\n      end if;\n    end if;\n  end process;\nend architecture RTL;",
+  "figure": {
+    "src": "/figures/ce-1402-82.svg",
+    "alt": "شکل موج ورودی D، کلاک، clear و load و چهار شکل موج پیشنهادی برای Z."
+  }
+}

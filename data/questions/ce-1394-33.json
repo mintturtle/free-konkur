@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-33",
+  "year": 1394,
+  "number": 33,
+  "subject": "ریاضی مهندسی",
+  "topic": "انتگرال مختلط",
+  "text": "حاصل انتگرال مختلط $\\oint_{\\lvert z\\rvert=2}z^3\\bar z e^{1/(z-1)}\\,dz$ کدام است؟",
+  "options": [
+    "$\\frac{7\\pi i}3$",
+    "$\\frac{13\\pi i}3$",
+    "$\\frac{18\\pi i}3$",
+    "$\\frac{19\\pi i}3$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

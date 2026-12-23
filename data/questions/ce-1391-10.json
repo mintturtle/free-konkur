@@ -1,0 +1,21 @@
+{
+  "id": "ce-1391-10",
+  "number": 10,
+  "year": 1391,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The rattlesnake is the most ………… snake in the United States.",
+  "options": [
+    "venomous",
+    "zealous",
+    "haphazard",
+    "ancestral"
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

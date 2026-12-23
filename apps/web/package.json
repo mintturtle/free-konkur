@@ -1,0 +1,27 @@
+{
+  "name": "web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fluentui/react-components": "9",
+    "@fluentui/react-icons": "2",
+    "@griffel/react": "1",
+    "dexie": "4",
+    "katex": "^0.19.1",
+    "next": "16.2.6",
+    "react": "19",
+    "react-dom": "19",
+    "write-excel-file": "^4.1.23"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "24",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "typescript": "5"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-3",
+  "number": 3,
+  "year": 1383,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "A computer is a robot teacher because it ………….",
+  "options": [
+    "is human",
+    "teaches machines",
+    "shows human emotions",
+    "enables students to learn through mechanical means"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

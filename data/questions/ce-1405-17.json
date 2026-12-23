@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-17",
+  "year": 1405,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following best describes the function of paragraph 2?",
+  "options": [
+    "It explains a fact which in a way undermines the main argument of the previous paragraph.",
+    "It elaborates on the potential of a computer system to pave the way for future advancements.",
+    "It refers to the historical development of a computer system mentioned in paragraph 1.",
+    "It demonstrates the initial steps taken for the manufacturing of computer hardwares."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-20"
+}

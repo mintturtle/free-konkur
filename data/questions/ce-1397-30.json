@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-30",
+  "year": 1397,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which type of hacker is most likely to disappear in the future?",
+  "options": [
+    "The gray hat hacker",
+    "The black hat hacker",
+    "The white hat hacker",
+    "They are all likely to disappear"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-4"
+}

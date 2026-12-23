@@ -1,0 +1,21 @@
+{
+  "id": "ce-1403-7",
+  "number": 7,
+  "year": 1403,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "He liked the ease and glitter of the life, and the luster ………… on him by being a member of this group of rich and conspicuous people.",
+  "options": [
+    "conferred",
+    "equivocated",
+    "attained",
+    "fabricated"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

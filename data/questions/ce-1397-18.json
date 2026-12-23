@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-18",
+  "year": 1397,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, systems engineering -----------.",
+  "options": [
+    "deals with different environmental issues",
+    "is most effective when applied in moderation",
+    "deals with diverse aspects of complex systems",
+    "is concerned with systems of low-to-moderate complexity"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-113",
+  "year": 1397,
+  "number": 113,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "رابطه‌های Student(Stid, StName, …)، Course(Cid, CName, …) و StudentCourse(Stid, Cid, grade) به ترتیب $K>0$، $N>0$ و $M>0$ سطر دارند. با اجرای دستور زیر حداقل و حداکثر تعداد سطرهای خروجی کدام است؟\n\n```\nSELECT * FROM Student LEFT OUTER JOIN StudentCourse\n```",
+  "options": [
+    "حداقل $K$ و حداکثر $K+N-1$",
+    "حداقل ۱ و حداکثر $K+N-1$",
+    "حداقل $N$ و حداکثر $K+N$",
+    "حداقل $K$ و حداکثر $K+N$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1,
+      4
+    ],
+    "scoring": "positive-only"
+  }
+}

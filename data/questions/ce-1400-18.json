@@ -1,0 +1,22 @@
+{
+  "id": "ce-1400-18",
+  "year": 1400,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 2, the new wave of automation can ………….",
+  "options": [
+    "eradicate blue-collar jobs",
+    "create many white-collar jobs",
+    "eliminate many middle-class jobs",
+    "have micro-economic effects but not macro-economic ones"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1400-en-1"
+}

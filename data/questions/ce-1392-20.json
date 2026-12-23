@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-20",
+  "year": 1392,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, results of research related to green computing",
+  "options": [
+    "may be challenged.",
+    "are usually ignored by the industry.",
+    "are seldom verified by search engines.",
+    "may be misused."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-1"
+}

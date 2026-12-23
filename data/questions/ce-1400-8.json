@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-8",
+  "number": 8,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "When the climbers reached the peak of the tallest mountain in the world, they felt it was a ………… occasion and were filled with pride.",
+  "options": [
+    "momentary",
+    "moribund",
+    "meticulous",
+    "momentous"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

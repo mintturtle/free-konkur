@@ -1,0 +1,22 @@
+{
+  "id": "ce-1382-11",
+  "year": 1382,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to those who were surveyed, what are the most important reasons for doing online banking?",
+  "options": [
+    "It is convenient and save their time.",
+    "Internet is available at their workplace.",
+    "It is less expensive to do their banking on the Web.",
+    "It is hard to find teller windows in their neighborhood."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1382-en-2"
+}

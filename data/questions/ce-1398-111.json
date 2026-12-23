@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-111",
+  "year": 1398,
+  "number": 111,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "با توجه به بانک اطلاعاتی ماشین‌ها و تصادفات، کدام شماره پلاک ماشین در بیش از یک تصادف درگیر بوده است؟ (پاسخ به زبان SQL و سطرهای تکراری فقط یک‌بار نشان داده شوند.)\n`Accident(License, accident-date, driver, damage-amount)`",
+  "options": [
+    "`select distinct A.License from Accident A where A.License in (select B.License from Accident B where A.accident-date <> B.accident-date)`",
+    "`select License from Accident group by License having count(accident-date) > 1`",
+    "`select A.License from Accident A, Accident B where A.License = B.License and A.accident-date <> B.accident-date`",
+    "موارد ۱ و ۲ صحیح است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

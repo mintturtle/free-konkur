@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-30",
+  "year": 1390,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is most important for these new sites?",
+  "options": [
+    "Users’ desire to learn coding",
+    "Users’ desire to acquire technical skills",
+    "Users’ desire to read interesting content written by professionals",
+    "Users’ desire to communicate with each other"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-3"
+}

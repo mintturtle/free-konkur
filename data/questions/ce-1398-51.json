@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-51",
+  "year": 1398,
+  "number": 51,
+  "subject": "طراحی الگوریتم",
+  "topic": "تحلیل الگوریتم",
+  "text": "پاسخ رابطه بازگشتی $T(n)=T(n/\\log n)+O(1)$ کدام است؟",
+  "options": [
+    "$O(\\log n)$",
+    "$O(\\log\\log n)$",
+    "$O(\\log n/\\log\\log n)$",
+    "$O(\\log n/(\\log\\log n)^2)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

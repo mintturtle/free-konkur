@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="232" viewBox="0 0 360 232" font-family="Arial,sans-serif" font-size="16" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round">
+<title>چهار مسیر ترانزیستوری از ورودی‌های A و B و مکمل B به خروجی مشترک</title>
+<path d="M38 80 H80 M130 80 H230 M280 80 H322"/>
+<text x="22" y="86" text-anchor="middle" fill="#122525" stroke="none">B̅</text>
+<text x="338" y="86" text-anchor="middle" fill="#122525" stroke="none">B</text>
+<circle cx="180" cy="80" r="2.6" fill="#153e3b"/>
+<path d="M38 155 H80 M130 155 H230 M280 155 H322"/>
+<text x="22" y="161" text-anchor="middle" fill="#122525" stroke="none">A</text>
+<text x="338" y="161" text-anchor="middle" fill="#122525" stroke="none">A</text>
+<circle cx="180" cy="155" r="2.6" fill="#153e3b"/>
+<g transform="translate(105 80) rotate(90)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="105" y="37" text-anchor="middle" fill="#122525" stroke="none">A</text>
+<g transform="translate(255 80) rotate(90)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<text x="255" y="37" text-anchor="middle" fill="#122525" stroke="none">A</text>
+<g transform="translate(105 155) rotate(-90)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-15"/>
+</g>
+<text x="105" y="210" text-anchor="middle" fill="#122525" stroke="none">B̅</text>
+<g transform="translate(255 155) rotate(-90)">
+<path d="M0 -25 V-12 H-10 V12 H0 V25 M-15 -12 V12 M-36 0 H-23"/>
+<circle cx="-19" cy="0" r="4"/>
+</g>
+<text x="255" y="210" text-anchor="middle" fill="#122525" stroke="none">B</text>
+<path d="M180 80 V155"/>
+<text x="203" y="123" text-anchor="middle" fill="#122525" stroke="none">Out</text>
+</svg>

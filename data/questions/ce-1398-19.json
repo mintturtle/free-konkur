@@ -1,0 +1,22 @@
+{
+  "id": "ce-1398-19",
+  "year": 1398,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In a single-core CPU, computational power could NOT be increased any more by ………… .",
+  "options": [
+    "increasing the number of transistors",
+    "reducing the size of transistors",
+    "raising the clock rate",
+    "reducing the power supplied"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1398-en-1"
+}

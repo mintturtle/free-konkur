@@ -1,0 +1,21 @@
+{
+  "id": "ce-1404-7",
+  "number": 7,
+  "year": 1404,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Relations between Communist China and the Soviet Union have unfortunately begun to ………… again after a period of relative restraint in their ideological quarrel. We can only hope that common sense prevails again.",
+  "options": [
+    "ameliorate",
+    "deteriorate",
+    "solemnize",
+    "petrify"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

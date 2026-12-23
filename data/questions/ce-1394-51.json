@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-51",
+  "year": 1394,
+  "number": 51,
+  "subject": "ساختمان داده",
+  "topic": "لیست پیوندی",
+  "text": "گره $x$ باید بعد از گره $n$ در یک لیست دوسویه درج شود. کدام گزینه اشاره‌گرها را به درستی مقداردهی می‌کند؟ ترتیب عملیات از چپ به راست است و $\\mathrm{next}[n]$ وجود دارد.",
+  "options": [
+    "$\\mathrm{next}[x]=\\mathrm{next}[n];\\ \\mathrm{prev}[x]=\\mathrm{prev}[\\mathrm{next}[n]];\\ \\mathrm{next}[n]=x;\\ \\mathrm{prev}[\\mathrm{next}[n]]=x$",
+    "$\\mathrm{next}[n]=x;\\ \\mathrm{prev}[x]=n;\\ \\mathrm{next}[\\mathrm{prev}[n]]=x;\\ \\mathrm{prev}[\\mathrm{next}[x]]=x$",
+    "$\\mathrm{next}[n]=x;\\ \\mathrm{prev}[x]=n;\\ \\mathrm{next}[\\mathrm{prev}[x]]=x;\\ \\mathrm{prev}[\\mathrm{next}[x]]=x$",
+    "$\\mathrm{next}[x]=\\mathrm{next}[n];\\ \\mathrm{prev}[x]=n;\\ \\mathrm{next}[n]=x;\\ \\mathrm{prev}[\\mathrm{next}[x]]=x$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

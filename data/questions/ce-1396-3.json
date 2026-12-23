@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-3",
+  "number": 3,
+  "year": 1396,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The teacher was gratified to see two older students ………… to settle the playground dispute between a number of third and fourth graders.",
+  "options": [
+    "raise",
+    "encourage",
+    "promote",
+    "intervene"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

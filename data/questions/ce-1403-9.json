@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-9",
+  "year": 1403,
+  "number": 9,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (9)?",
+  "options": [
+    "have employed",
+    "employed",
+    "were employed",
+    "employing"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-0"
+}

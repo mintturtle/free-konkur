@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-23",
+  "year": 1401,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, recovering original data from a sector ----------.",
+  "options": [
+    "is usually possible up to an extent",
+    "is fully possible only in our tests in a lab",
+    "is carried out by omitting the random bytes",
+    "is a consequence of using the proper approach"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-2"
+}

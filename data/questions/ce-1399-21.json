@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-21",
+  "year": 1399,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following can be inferred from the passage?",
+  "options": [
+    "Some software bugs are impossible to detect.",
+    "Software bugs are usually corrected by rebooting the system.",
+    "Some software bugs may go undetected until they cause serious harm.",
+    "Software bugs can be detected efficiently through test-driven development."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-2"
+}

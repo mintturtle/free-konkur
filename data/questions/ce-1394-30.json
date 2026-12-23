@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-30",
+  "year": 1394,
+  "number": 30,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements is incorrect?",
+  "options": [
+    "The big data market grows six times faster than the overall IT market.",
+    "Existing hardware platforms are not fast enough for performing calculations of huge amounts of “Big Data.”",
+    "The larger the datasets, organizations can create, manipulate, and manage big data.",
+    "Current standard tools, machine learning and data mining algorithms cannot tackle the search and analysis of massive datasets."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-4"
+}

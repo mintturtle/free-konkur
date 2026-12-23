@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-23",
+  "year": 1390,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In paragraph 1 “restrict” is closest in meaning to:",
+  "options": [
+    "limit",
+    "narrow",
+    "contract",
+    "restore"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-2"
+}

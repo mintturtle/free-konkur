@@ -1,0 +1,21 @@
+{
+  "id": "ce-1394-3",
+  "number": 3,
+  "year": 1394,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The physician advised the ………… man to lose weight if he wanted to not be afflicted with different medical complications.",
+  "options": [
+    "craven",
+    "sturdy",
+    "immense",
+    "obese"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

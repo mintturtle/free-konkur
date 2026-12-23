@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-18",
+  "year": 1402,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which sentence, according to the passage, is incorrect?",
+  "options": [
+    "A common type of CAPTCHA asks the user to type letters with distorted images on the screen.",
+    "CAPTCHAs are used to differentiate between human users and bots.",
+    "CAPTCHA can promote company products through advertising.",
+    "CAPTCHAs are easy for human beings to answer."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-2"
+}

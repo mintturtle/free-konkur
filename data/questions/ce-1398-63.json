@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-63",
+  "year": 1398,
+  "number": 63,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های منظم",
+  "text": "زبان $L=\\{ab,aa,baa\\}$ و رشته‌های زیر را در نظر بگیرید.\n$w_1=\\text{abaabaaabaa}$، $w_2=\\text{aaaabaaaa}$، $w_3=\\text{baaaaabaaaab}$، $w_4=\\text{baaaaabaa}$.\nفرض کنید $L^*$ بیانگر بستار ستاره‌ای زبان $L$ باشد. کدام رشته‌ها در $L^*$ قرار دارند؟",
+  "options": [
+    "$w_1,w_2,w_3$",
+    "$w_1,w_3,w_4$",
+    "$w_1,w_2,w_4$",
+    "$w_2,w_3,w_4$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

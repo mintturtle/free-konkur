@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-24",
+  "year": 1402,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “inherent” in paragraph 2 is closest in meaning to ----------.",
+  "options": [
+    "major",
+    "intentional",
+    "insignificant",
+    "fundamental"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-3"
+}

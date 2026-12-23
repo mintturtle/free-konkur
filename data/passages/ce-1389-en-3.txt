@@ -1,0 +1,17 @@
+For information proc-
+essing, the advantage of full text in magnetic-tape
+form lies in the potential of language data process-
+ing. An example is the preparation of a concor-
+dance—an alphabetic list of significant words from
+a text, showing the context within which each ap-
+pears. Computer-produced examples include con-
+cordances of the Dead Sea Scrolls and the works
+of St. Thomas Aquinas. This technique has been
+used in reference systems to produce indexes to
+books and, from key words in titles, to articles.
+
+Computation of the statistics of texts—word frequencies, lengths, distributions, and associations—has application in reference systems. H. P. Luhn suggested that the words appearing most frequently in a text could be automatically assigned as subject terms. Word associations have been used to construct thesauri and classifications such as those used in libraries.
+
+Deeper analysis of text requires an ability for the computer to handle syntax and semantics. Experimental programs include rules for determining the syntax of sentences. Each program derives the structure of a sentence from the syntactic classes for the words in it, as specified in a dictionary stored in the computer. Comparable techniques have been used as aids in stylistic research on authorship. For example, a computer analysis of style, based on patterns of word usage, was used to substantiate assignments of authorship in the Federalist papers.
+
+The most ambitious application of language data processing has been machine translation from one language to another, one of the tasks first suggested by Bush. The results to date are far from a complete mechanization of high-quality translations, but they may produce translations adequate as aids.

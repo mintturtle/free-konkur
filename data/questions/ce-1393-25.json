@@ -1,0 +1,22 @@
+{
+  "id": "ce-1393-25",
+  "year": 1393,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "To attack a smart grid system, cyber intruders can send ………… to control the infrastructure.",
+  "options": [
+    "RF signals",
+    "Security threat",
+    "Computer signals",
+    "Cybersecurity alarm"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1393-en-2"
+}

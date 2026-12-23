@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-28",
+  "year": 1394,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The underlined term “Emergent” in the provided passage means:",
+  "options": [
+    "Critical",
+    "Emergency",
+    "Prominent",
+    "interesting"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-4"
+}

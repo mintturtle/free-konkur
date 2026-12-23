@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-20",
+  "year": 1402,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It’s stated in the passage that CAPTCHAs ----------.",
+  "options": [
+    "might be simply designed, but it may not be resolved easily",
+    "display a message on the screen for users to follow",
+    "degrade the service quality of software systems",
+    "can get the users’ attention to company products"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-2"
+}

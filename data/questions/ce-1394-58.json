@@ -1,0 +1,20 @@
+{
+  "id": "ce-1394-58",
+  "year": 1394,
+  "number": 58,
+  "subject": "مدار منطقی",
+  "topic": "ساده‌سازی تابع",
+  "text": "تعداد PI (prime implicant) و EPI (essential prime implicant) برای تابع $f(a,b,c,d)=\\sum m(0,2,4,5,8,10,11,13,15)$، به ترتیب از راست به چپ کدام است؟",
+  "options": [
+    "۶ و ۱",
+    "۷ و ۱",
+    "۷ و ۲",
+    "۸ و ۲"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

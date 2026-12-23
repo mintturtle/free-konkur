@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-5",
+  "number": 5,
+  "year": 1396,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Her maudlin display of tears at work did not impress her new boss, who felt she should try to control her ………….",
+  "options": [
+    "emotions",
+    "secrets",
+    "errors",
+    "restrictions"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

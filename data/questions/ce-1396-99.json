@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-99",
+  "year": 1396,
+  "number": 99,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیستم‌های گسسته",
+  "text": "بین سیگنال $x(t)$ با تبدیل فوریه $X(j\\omega)=3u(\\omega+3)-3u(\\omega-3)$ و سیگنال $v(t)$ رابطه $x(t)=v(t)\\cos(\\frac32t)$ برقرار است. سیگنال $v(t)$ کدام است؟",
+  "options": [
+    "$6\\operatorname{sinc}(\\frac3{2\\pi}t)\\cos(\\frac32t)$",
+    "$6\\operatorname{sinc}(\\frac1{2\\pi}t)$",
+    "$6\\operatorname{sinc}(\\frac3\\pi t)$",
+    "$6\\operatorname{sinc}(\\frac3{2\\pi}t)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ],
+    "scoring": "positive-only"
+  }
+}

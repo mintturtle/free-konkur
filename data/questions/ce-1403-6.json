@@ -1,0 +1,21 @@
+{
+  "id": "ce-1403-6",
+  "number": 6,
+  "year": 1403,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "His victory sparked a rare wave of ………… in his home country. Nicaraguans poured into the streets, honking car-horns and waving the national flag.",
+  "options": [
+    "serendipity",
+    "tranquility",
+    "aspersion",
+    "euphoria"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

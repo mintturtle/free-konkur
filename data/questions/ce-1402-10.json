@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-10",
+  "year": 1402,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (10)?",
+  "options": [
+    "suffer",
+    "they are suffered",
+    "to suffer",
+    "suffering"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-0"
+}

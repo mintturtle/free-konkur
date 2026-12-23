@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-22",
+  "year": 1402,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why is “psychology” mentioned in paragraph 1?",
+  "options": [
+    "To name one of the disciplines among others that are used in building machines with artificial intelligence.",
+    "To point out that it is not the only discipline on which artificial intelligence is based.",
+    "To show how it is related to other disciplines such as mathematics and linguistics.",
+    "To state that artificial intelligence is also applied to this field."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-3"
+}

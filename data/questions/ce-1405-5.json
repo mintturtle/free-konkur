@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-5",
+  "year": 1405,
+  "number": 5,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "For decades, the hygiene hypothesis has posited that the germs we are exposed to in early childhood can ………… us from developing allergies.",
+  "options": [
+    "desist",
+    "prescribe",
+    "cease",
+    "prevent"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

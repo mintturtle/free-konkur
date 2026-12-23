@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-34",
+  "year": 1396,
+  "number": 34,
+  "subject": "ریاضی مهندسی",
+  "topic": "توابع مختلط",
+  "text": "مقدار انتگرال $I=\\oint_C\\frac{e^{-z}\\,dz}{(z-1)^4}$ روی دایره $C$ با $\\lvert z\\rvert=3$ در جهت مثبت کدام است؟",
+  "options": [
+    "$\\frac{i\\pi}{6e}$",
+    "$\\frac{i\\pi}{3e}$",
+    "$-\\frac{i\\pi}{6e}$",
+    "$-\\frac{i\\pi}{3e}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

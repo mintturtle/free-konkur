@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-28",
+  "year": 1399,
+  "number": 28,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 2, studying social networks through questionnaires ______.",
+  "options": [
+    "produces data that cannot be analyzed without professional software",
+    "normally provides insufficient data due to lack of enough volunteers",
+    "can only reveal the essential mechanism of social events",
+    "does not result in a full understanding of social events"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-3"
+}

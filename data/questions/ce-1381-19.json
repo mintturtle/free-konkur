@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-19",
+  "year": 1381,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following statements is correct about micro-world? Micro-world is ...... .",
+  "options": [
+    "less filled with pain and ambiguity than real life",
+    "a theater of numbers similar to fishes living in an aquarium",
+    "more filled with ambiguity but less filled with pain than real life",
+    "an imaginary and not necessarily predictable world of children"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-5"
+}

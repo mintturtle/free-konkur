@@ -1,0 +1,21 @@
+{
+  "id": "ce-1400-2",
+  "number": 2,
+  "year": 1400,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "That ugly vacant lot ………… from the beauty of the neighborhood.",
+  "options": [
+    "depletes",
+    "derives",
+    "detracts",
+    "deviates"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1394-11",
+  "year": 1394,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (11)?",
+  "options": [
+    "not necessary for the",
+    "necessarily none of the",
+    "not necessarily the",
+    "for no necessary"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1394-en-0"
+}

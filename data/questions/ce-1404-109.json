@@ -1,0 +1,21 @@
+{
+  "id": "ce-1404-109",
+  "year": 1404,
+  "number": 109,
+  "subject": "پایگاه داده",
+  "topic": "SQL",
+  "text": "جدول کتاب به‌صورت زیر، مفروض است. خروجی دستور SELECT چیست؟",
+  "options": [
+    "کتاب‌هایی که قیمت آنها بیش از میانگین قیمت کتاب‌ها است.",
+    "کل اطلاعات جدول را بازیابی می‌کند.",
+    "میانگین قیمت کتاب‌ها",
+    "خطا دارد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "code": "Books (ISBN, bName, Price)\nSELECT Price FROM Books\nWHERE Price >= Avg(Price);"
+}

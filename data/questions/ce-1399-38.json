@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-38",
+  "year": 1399,
+  "number": 38,
+  "subject": "معادلات دیفرانسیل",
+  "topic": "حل معادله",
+  "text": "تبدیل لاپلاس تابع $f(t)=\\begin{cases}\\cos t&0\\le x<\\pi\\\\0&x\\ge\\pi\\end{cases}$ کدام است؟",
+  "options": [
+    "$\\frac{2e^{-\\pi s}}{s^2+1}$",
+    "$\\frac{2se^{-\\pi s}}{s^2+1}$",
+    "$\\frac{s(1+e^{-\\pi s})}{s^2+1}$",
+    "$\\frac{s(1-e^{-\\pi s})}{s^2+1}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

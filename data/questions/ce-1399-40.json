@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-40",
+  "year": 1399,
+  "number": 40,
+  "subject": "معادلات دیفرانسیل",
+  "topic": "حل معادله",
+  "text": "جواب خصوصی معادله دیفرانسیل $y''-2y'+y=\\frac{e^x}{x}$ کدام است؟",
+  "options": [
+    "$y=xe^x\\ln x$",
+    "$y=2xe^x\\ln x$",
+    "$y=\\frac{2e^x\\ln x}{x}$",
+    "$y=\\frac{e^x\\ln x}{x}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1401-35",
+  "year": 1401,
+  "number": 35,
+  "subject": "ریاضی عمومی",
+  "topic": "حسابان",
+  "text": "طول قوس منحنی $y=\\ln(\\frac{e^x+1}{e^x-1})$ از نقطهٔ $x=1$ تا نقطهٔ $x=2$ کدام است؟",
+  "options": [
+    "$\\ln(e^2-\\frac1{e^2})$",
+    "$\\ln(e^2+\\frac1{e^2})$",
+    "$\\ln(e-\\frac1e)$",
+    "$\\ln(e+\\frac1e)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

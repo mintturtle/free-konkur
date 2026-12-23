@@ -1,0 +1,21 @@
+{
+  "id": "ce-1397-3",
+  "number": 3,
+  "year": 1397,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "There is no single or widely used definition of children's literature. It can be ………… defined as anything that children read or more specifically defined as fiction, non-fiction, poetry, or drama intended for and used by children and young people.",
+  "options": [
+    "broadly",
+    "optimistically",
+    "controversially",
+    "neutrally"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

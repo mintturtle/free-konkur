@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-19",
+  "year": 1405,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage provides sufficient information to answer which of the following questions?\nI. In which country was the first computer introduced?\nII. What is the name of the most common error in computer systems?\nIII. What was among the first problems operating systems needed to solve?",
+  "options": [
+    "I and II",
+    "I and III",
+    "Only III",
+    "Only II"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-20"
+}

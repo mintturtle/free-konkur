@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-70",
+  "year": 1405,
+  "number": 70,
+  "subject": "هوش مصنوعی",
+  "topic": "مدل زبانی",
+  "text": "کدام مورد جزو کاستی‌های مدل‌های زبانی توالی به توالی (sequence-to-sequence) نیست؟",
+  "options": [
+    "پردازش ترتیبی کندتر (Slower sequential processing)",
+    "محدودیت اندازه متن ثابت (Fixed context size limit)",
+    "سوگیری زمینه نزدیک (Nearby context bias)",
+    "بیش‌برازش سریع (Quick Overfitting)"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

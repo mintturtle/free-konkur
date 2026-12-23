@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-16",
+  "year": 1401,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "There are different search engines in terms of ----------.",
+  "options": [
+    "speed and efficiency of the search results",
+    "the technique used to provide the search results",
+    "the authority of the provided search results",
+    "the relevance of the set they give back"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-1"
+}

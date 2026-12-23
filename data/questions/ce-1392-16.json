@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-16",
+  "year": 1392,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage is mainly about:",
+  "options": [
+    "Google’s hazards for the environment.",
+    "reducing the negative impact of computing on the environment.",
+    "increasing the energy efficiency of search algorithms.",
+    "the pros and cons of using cost-effective strategies in IT environments."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-1"
+}

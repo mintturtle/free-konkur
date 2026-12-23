@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-20",
+  "year": 1403,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage provides sufficient information to answer which of the following questions?\nI. What is the most frequent task in the programming process?\nII. Who first used the term bug in the context of computer programming?\nIII. What is the prerequisite for the progress of research into debugging?",
+  "options": [
+    "Only I",
+    "Only II",
+    "I and III",
+    "Only III"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-101",
+  "year": 1404,
+  "number": 101,
+  "subject": "سیستم عامل",
+  "topic": "زمان‌بندی پردازنده",
+  "text": "کدام روش زمان‌بندی، از نوع تقدم اکید و غیرقبضه‌ای (non preemptive) است؟",
+  "options": [
+    "کوتاه‌ترین کار (Shortest Job First)",
+    "صف (FIFO)",
+    "نوبتی چرخشی (Round Robin)",
+    "نرخ یکنواخت (Rate Monotonic)"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

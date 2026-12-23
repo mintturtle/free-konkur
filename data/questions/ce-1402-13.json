@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-13",
+  "year": 1402,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It’s stated in the passage that ………… .",
+  "options": [
+    "the lexicon has more impact on the accuracy of the system than words",
+    "words have more impact on the accuracy of the system than the lexicon",
+    "increasing the number of words in the lexicon improves the accuracy of the system",
+    "accuracy for the performance of the system can be improved via replacing word derivatives with the stem"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-1"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1394-10",
+  "number": 10,
+  "year": 1394,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Without liquids or food, people typically ………… after 10 to 14 days.",
+  "options": [
+    "diminish",
+    "recede",
+    "falter",
+    "perish"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

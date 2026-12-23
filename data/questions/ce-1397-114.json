@@ -1,0 +1,24 @@
+{
+  "id": "ce-1397-114",
+  "year": 1397,
+  "number": 114,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "در نمودار ER، موجودیت Student با صفات Sid (کلید) و SName، و Course با صفات Cid (کلید) و CName، با رابطهٔ S_C دارای صفت Grade به هم متصل‌اند. کدام مورد برای پرس‌وجوی «نام دانشجویانی که معدل آن‌ها از میانگین نمرات همهٔ دروس دانشگاه بیشتر است» نادرست است؟",
+  "options": [
+    "```\nSELECT SName FROM Student T1,\n (SELECT S_C.Sid FROM S_C\n  GROUP BY S_C.Sid HAVING AVG(grade) > (SELECT AVG(grade) FROM S_C)) T2\n WHERE T1.Sid = T2.Sid\n```",
+    "```\nSELECT SName FROM Student T1\n WHERE EXISTS (SELECT '1' FROM S_C WHERE T1.Sid = S_C.Sid\n  GROUP BY S_C.Sid HAVING AVG(grade) > (SELECT AVG(grade) FROM S_C))\n```",
+    "```\nSELECT SName FROM Student\n WHERE Sid IN (SELECT Sid FROM S_C\n  GROUP BY Sid HAVING AVG(grade) > (SELECT AVG(grade) FROM S_C))\n```",
+    "```\nSELECT SName FROM Student,S_C\n WHERE Student.Sid = S_C.Sid AND AVG(grade) > (SELECT AVG(grade) FROM S_C)\n```"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1397-114.svg",
+    "alt": "رابطهٔ S_C دارای صفت Grade و متصل به Student و Course است."
+  }
+}

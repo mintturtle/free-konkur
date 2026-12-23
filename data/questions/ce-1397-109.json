@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-109",
+  "year": 1397,
+  "number": 109,
+  "subject": "پایگاه داده",
+  "topic": "پایگاه داده",
+  "text": "پس از اجرای دستورات زیر به ترتیب مشخص شده، تعداد سطرهای جدول Person کدام است؟\n\n```\nCREATE TABLE person (\n  personID int, managerID int, level int,\n  PRIMARY KEY (personID),\n  FOREIGN KEY (managerID) REFERENCES person(personID)\n    ON DELETE CASCADE ON UPDATE RESTRICT\n);\nINSERT INTO person VALUES\n  (14,NULL,1), (12,14,2), (11,12,3), (13,12,3),\n  (15,12,3), (10,14,2), (17,10,3), (18,10,3);\nDELETE FROM person WHERE level = 2;\n```",
+  "options": [
+    "۶",
+    "۸",
+    "۱",
+    "۰"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

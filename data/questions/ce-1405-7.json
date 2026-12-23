@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-7",
+  "year": 1405,
+  "number": 7,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Some people suffer from a chronic case of rabid chauvinism; they brandish the banners and shields of their own tribe and ………… those of the others.",
+  "options": [
+    "exculpate",
+    "excoriate",
+    "extrapolate",
+    "expatiate"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-6",
+  "year": 1405,
+  "number": 6,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "I was in need of money and not at all ………… about experiments, so I concurred and received the new medicine at the local hospital.",
+  "options": [
+    "affluent",
+    "plausible",
+    "respective",
+    "apprehensive"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-17",
+  "year": 1403,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “they” in paragraph 2 refers to ………… .",
+  "options": [
+    "the anomalies",
+    "program bugs",
+    "these results",
+    "statistical routines"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-2"
+}

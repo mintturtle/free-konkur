@@ -1,0 +1,23 @@
+{
+  "id": "ce-1403-46",
+  "year": 1403,
+  "number": 46,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "زبان‌های منظم",
+  "text": "ماشین متناهی $M$ به شکل زیر مفروض است. $L(M)$ معادل زبان تعریف‌شده توسط کدام مورد است؟",
+  "options": [
+    "$S\\to Sb\\mid aAb\\mid\\varepsilon,\\ A\\to Sa\\mid bAa$",
+    "$S\\to Sb\\mid Ab\\mid\\varepsilon,\\ A\\to Sa\\mid Ab$",
+    "$(aa\\mid abab\\mid abaab^*a\\mid b)^*$",
+    "$S\\to bS\\mid aAaS\\mid aAbaS\\mid\\varepsilon,\\ A\\to aS\\mid bA$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  },
+  "figure": {
+    "src": "/figures/ce-1403-46.svg",
+    "alt": "حالت آغاز و پذیرش q₀ و حالت پذیرش q₂. گذارهای q₀ به q₁ و برعکس با a، گذارهای q₀ به q₂ و برعکس با b، گذار q₂ به q₁ با a و حلقه q₁ با b."
+  }
+}

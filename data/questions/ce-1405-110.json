@@ -1,0 +1,21 @@
+{
+  "id": "ce-1405-110",
+  "year": 1405,
+  "number": 110,
+  "subject": "پایگاه داده",
+  "topic": "جبر رابطه‌ای",
+  "text": "دستور زیر معادل ترکیب چند عملگر جبر رابطه‌ای است؟",
+  "options": [
+    "۵",
+    "۴",
+    "۳",
+    "۱"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "code": "Select A,B,C\nFrom T1,T2 as N\nWhere T1.id = T2.id and N.D > 17"
+}

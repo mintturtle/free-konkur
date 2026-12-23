@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-149",
+  "year": 1399,
+  "number": 149,
+  "subject": "پایگاه داده",
+  "topic": "مدل رابطه‌ای و SQL",
+  "text": "جدول Node(NID, Name, Color, Description) اطلاعات گره‌ها و Edge(NID1, NID2, EdgeType) یال جهت‌دار از NID1 به NID2 را ذخیره می‌کند. کدام مورد درباره پرس‌وجوهای SQL زیر درست است؟",
+  "options": [
+    "پرس‌وجوی اول شماره گره‌هایی را می‌دهد که یال خروجی دارند اما یال ورودی ندارند.",
+    "پرس‌وجوی دوم شماره گره‌هایی را می‌دهد که درجه خروجی آن‌ها کمتر از درجه ورودی است.",
+    "پرس‌وجوی دوم شماره گره‌هایی را می‌دهد که درجه ورودی آن‌ها کمتر از درجه خروجی است.",
+    "گزینه‌های ۱ و ۲ صحیح هستند."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "code": "select distinct NID from node, edge where NID = edge.NID2\nand not exists (select * from edge where edge.NID1 = NID);\n\nselect T1.NID from\n(select count(NID1) as cnt, NID from node left outer join edge on\n edge.NID1 = NID group by NID) T1,\n(select count(NID2) as cnt, NID from node left outer join edge on\n edge.NID2 = NID group by NID) T2\nwhere T1.NID = T2.NID and T1.cnt < T2.cnt;"
+}

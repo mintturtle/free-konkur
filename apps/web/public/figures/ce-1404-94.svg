@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="238" viewBox="0 0 310 238" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>مقاومت یک کیلواهم بین VDD و خروجی، ترانزیستور NMOS بین خروجی و زمین با گیت متصل به VDD.</title>
+<path d="M153 140v20h-18v32h18v20M129 160v32M99 176H129" />
+<text x="79" y="181" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">VDD</text>
+<path d="M153 18V46l-6 4 12 6 -12 6 12 6 -12 6 6 4V140M153 113H243" />
+<circle cx="153" cy="18" r="3" fill="#153e3b"/>
+<circle cx="153" cy="113" r="3" fill="#153e3b"/>
+<path d="M135 212h36m-30 0l-7 8m19 -8l-7 8m19 -8l-7 8" />
+<text x="185" y="23" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">VDD</text>
+<text x="208" y="66" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">R = 1 kΩ</text>
+<text x="268" y="119" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Vout</text>
+</svg>

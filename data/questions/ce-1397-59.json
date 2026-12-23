@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-59",
+  "year": 1397,
+  "number": 59,
+  "subject": "طراحی الگوریتم",
+  "topic": "طراحی الگوریتم",
+  "text": "برای دنباله‌ای از اعداد متمایز $X=\\langle x_1,\\ldots,x_n\\rangle$، فرض کنید $LIS(X)$ بزرگ‌ترین زیردنبالهٔ صعودی $X$ و $LIS(X,a)$ بزرگ‌ترین زیردنبالهٔ صعودی $X$ که عنصر آخر آن حداکثر $a$ است باشد. چند گزاره درست است؟ در زیر $X_i=\\langle x_1,\\ldots,x_i\\rangle$ و عملگر max دنباله با طول بزرگ‌تر را برمی‌گرداند.\n\n$$\\begin{aligned}LIS(X_n)&=\\max_{i=1}^n(\\langle LIS(X_{i-1},x_i),x_i\\rangle)\\\\LIS(X_n)&=\\langle LIS(X_{n-1},x_n),x_n\\rangle\\\\LIS(X_n)&=\\max(LIS(X_{n-1}),\\langle LIS(X_{n-1},x_n),x_n\\rangle)\\end{aligned}$$",
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

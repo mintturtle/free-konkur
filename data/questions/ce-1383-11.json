@@ -1,0 +1,22 @@
+{
+  "id": "ce-1383-11",
+  "year": 1383,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Determine the meaning of the quoted word from the context of the passage: I am not \"ingenious\" enough to invent a video game.",
+  "options": [
+    "studious",
+    "clever",
+    "glorious",
+    "indigenous"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1383-en-1"
+}

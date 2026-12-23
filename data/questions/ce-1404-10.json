@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-10",
+  "year": 1404,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (10)?",
+  "options": [
+    "The Olympic Games came to have been",
+    "The Olympic Games have come to be",
+    "The fact is the Olympic Games to be",
+    "That the Olympic Games have been"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-0"
+}

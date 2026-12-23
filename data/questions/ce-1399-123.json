@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-123",
+  "year": 1399,
+  "number": 123,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو و منطق",
+  "text": "پایگاه دانش منطق مرتبه اول KB را در نظر بگیرید. کدام مورد نادرست است؟ $$\\begin{aligned}&\\forall x[(\\neg P(x)\\land Q(x,C))\\Rightarrow R(x)]\\\\&\\forall x[S(x,D)\\Rightarrow Q(x,C)]\\\\&\\forall x[R(x)\\Rightarrow T(x)]\\\\&S(A,D)\\land\\neg P(A)\\end{aligned}$$",
+  "options": [
+    "$KB\\vdash T(A)$",
+    "$KB\\vDash\\exists x[Q(x,C)]$",
+    "همه عبارات این پایگاه دانش Horn clause هستند.",
+    "برای این پایگاه دانش رزولوشن می‌تواند درخواست یافتن x را که $T(x)$ درست باشد انجام دهد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1399-18",
+  "year": 1399,
+  "number": 18,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Atmospheric modeling is an application of ______.",
+  "options": [
+    "weather forecasts",
+    "computer-aided engineering",
+    "moving mechanical systems",
+    "differential algebraic systems"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1399-en-1"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1402-27",
+  "year": 1402,
+  "number": 27,
+  "subject": "ریاضی عمومی",
+  "topic": "حد",
+  "text": "مقدار $\\lim_{n\\to\\infty}\\frac{(n!)^{1/n}}{n}$ کدام است؟",
+  "options": [
+    "$e^{-2}$",
+    "$e^{-1}$",
+    "$e$",
+    "$e^2$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

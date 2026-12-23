@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-135",
+  "year": 1396,
+  "number": 135,
+  "subject": "سیگنال‌ها و سیستم‌ها",
+  "topic": "سیستم‌های پیوسته",
+  "text": "حاصل انتگرال $\\int_{-\\infty}^{\\infty}\\frac{\\sin(\\omega)\\sin(2\\omega)}{\\omega^2}\\,d\\omega$ کدام است؟",
+  "options": [
+    "۱",
+    "۲",
+    "$\\pi$",
+    "$2\\pi$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

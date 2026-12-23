@@ -1,0 +1,21 @@
+{
+  "id": "ce-1387-5",
+  "number": 5,
+  "year": 1387,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Under mandatory sentencing, the court has no authority to ………… the prison term.",
+  "options": [
+    "release",
+    "modify",
+    "diminish",
+    "interact"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

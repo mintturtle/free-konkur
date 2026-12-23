@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-19",
+  "year": 1391,
+  "number": 19,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, software engineering jobs",
+  "options": [
+    "are projected to expand.",
+    "will be distributed over the Internet.",
+    "are the fastest growing among all professions.",
+    "will change in nature as applications become more complex."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-1"
+}

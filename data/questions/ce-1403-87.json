@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-87",
+  "year": 1403,
+  "number": 87,
+  "subject": "معماری کامپیوتر",
+  "topic": "کنترل ریزبرنامه‌ای",
+  "text": "کدام‌یک از موارد زیر مشخص‌کننده زیرروال (Subroutine) مربوط به عملیات INDRCT (دسترسی به آدرس غیرمستقیم) در یک واحد کنترل مبتنی بر ریزبرنامه است؟",
+  "options": [
+    "```\nNOP S JMP OVER\nNOP U JMP FETCH\n```",
+    "```\nNOP I CALL INDRCT\nACTDR U JMP NEXT\nWRITE U JMP FETCH\n```",
+    "```\nPCTAR U JMP NEXT\nREAD, INCPC U JMP NEXT\nDRTAR\n```",
+    "```\nREAD U JMP NEXT\nDRTAR U RET\n```"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

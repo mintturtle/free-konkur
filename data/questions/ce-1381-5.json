@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-5",
+  "year": 1381,
+  "number": 5,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the main reason behind the recent attempts on upgrading the communications infrastructure base in the developing countries? To ………….",
+  "options": [
+    "enforce strong information technologies",
+    "avoid the widespread information technologies",
+    "catch up with the widespread and strong information technologies",
+    "maintain their countries’ strong and widespread information technologies"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-2"
+}

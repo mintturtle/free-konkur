@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-27",
+  "year": 1392,
+  "number": 27,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Code refactoring’s ultimate aim is to improve",
+  "options": [
+    "the hardware/software co-design anomalies of the code.",
+    "the maintainability and extensibility of the code.",
+    "the platform dependencies of the system.",
+    "the user-friendliness and efficiency of the system."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-3"
+}

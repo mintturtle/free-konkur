@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="368" viewBox="0 0 390 368" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>PMOS پیش‌شارژ و NMOS پایینی با CLK کنترل می‌شوند. بین خروجی و ترانزیستور پایینی، شاخه A با شاخه شامل B و C موازی در سری با D موازی است.</title>
+<path d="M215 33v20h-18v32h18v20M191 53v32M161 69H183" />
+<circle cx="187" cy="69" r="4" fill="white"/>
+<text x="141" y="74" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">CLK</text>
+<path d="M104 152v20h-18v32h18v20M80 172v32M50 188H80" />
+<text x="30" y="193" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<path d="M234 112v20h-18v32h18v20M210 132v32M180 148H210" />
+<text x="160" y="153" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B</text>
+<path d="M347 112v20h-18v32h18v20M323 132v32M293 148H323" />
+<text x="273" y="153" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">C</text>
+<path d="M284 191v20h-18v32h18v20M260 211v32M230 227H260" />
+<text x="210" y="232" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D</text>
+<path d="M215 273v20h-18v32h18v20M191 293v32M161 309H191" />
+<text x="141" y="314" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">CLK</text>
+<path d="M215 23V33M215 105V112M104 152V112H347M234 184H347M284 184V191M104 224V263H284M215 263V273" />
+<circle cx="215" cy="112" r="3" fill="#153e3b"/>
+<circle cx="234" cy="112" r="3" fill="#153e3b"/>
+<circle cx="284" cy="184" r="3" fill="#153e3b"/>
+<circle cx="215" cy="263" r="3" fill="#153e3b"/>
+<path d="M197 345h36m-30 0l-7 8m19 -8l-7 8m19 -8l-7 8" />
+<text x="215" y="18" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">VDD</text>
+<text x="290" y="101" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Out</text>
+</svg>

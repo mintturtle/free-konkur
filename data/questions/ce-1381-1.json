@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-1",
+  "number": 1,
+  "year": 1381,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the main idea behind the above text? Intel and IBM ………….",
+  "options": [
+    "are dueling against each other",
+    "are claiming against each other",
+    "have manufactured the fastest transistors for microprocessors",
+    "have made the fastest silicon based transistors for very different reasons"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-25",
+  "year": 1391,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The term “cloud” mainly refers to the fact that in cloud computing",
+  "options": [
+    "the underlying infrastructure and providers are obscured.",
+    "processing has no constraints.",
+    "the resources used are all abstract.",
+    "all resources are properly tested."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-2"
+}

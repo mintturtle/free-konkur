@@ -1,0 +1,24 @@
+{
+  "id": "ce-1403-80",
+  "year": 1403,
+  "number": 80,
+  "subject": "مدار منطقی",
+  "topic": "Verilog و VHDL",
+  "text": "کد Verilog/VHDL زیر را در نظر بگیرید. در چهار لبه بالارونده d، زوج‌مقادیر A و B به ترتیب (۱۰،۱۲)، (۱۴،۱۶)، (۵۱،۶) و (۱۰،۱۰) هستند. e در لبه اول صفر و در سه لبه بعدی یک است و میان لبه‌های دوم و سوم یک پالس صفر دارد. مقدار خروجی z پس از چهار سیکل کدام است؟\n```verilog\nmodule exam(A, B, d, e, z);\n  input A, B, d, e;\n  output z;\n  wire [7:0] A, B;\n  wire d, e;\n  reg [7:0] z;\n  always @(posedge d or negedge e)\n    if (!e) z <= 0;\n    else z <= z + A + B;\nendmodule\n```\n```vhdl\nentity exam is\nport(\n  d, e : in bit;\n  A, B : in signed (7 downto 0);\n  z : out signed (7 downto 0));\nend entity exam;\n\narchitecture AR of exam is\nbegin\n  process(d, e)\n  begin\n    if e = '0' then\n      z <= (others => '0');\n    elsif rising_edge(d) then\n      z <= z + A + B;\n    end if;\n  end process;\nend AR;\n```",
+  "options": [
+    "۸۳",
+    "۶۱",
+    "۳۱",
+    "۲۰"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "figure": {
+    "src": "/figures/ce-1403-80.svg",
+    "alt": "شکل موج d و e و مقادیر باس A و B. چهار لبه بالارونده d در حالت‌های ۰، ۱، ۱ و ۱ ورودی e رخ می‌دهند. میان لبه‌های دوم و سوم e به صفر می‌رود."
+  }
+}

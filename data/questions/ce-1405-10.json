@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-10",
+  "year": 1405,
+  "number": 10,
+  "subject": "زبان انگلیسی",
+  "topic": "کلوز تست",
+  "text": "Which choice best fits space (10)?",
+  "options": [
+    "is cognitive with nature",
+    "being in cognitive nature",
+    "is cognitive in nature",
+    "being naturally cognitive"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-10"
+}

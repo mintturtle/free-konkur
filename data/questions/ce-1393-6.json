@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-6",
+  "number": 6,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Even after traveling 62 miles, the ………… runner kept on moving.",
+  "options": [
+    "congenial",
+    "indefatigable",
+    "flimsy",
+    "indifferent"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce-1387-8",
+  "number": 8,
+  "year": 1387,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "She holds the ………… of having been the first woman editor of the Harvard Law Review.",
+  "options": [
+    "coherence",
+    "distinction",
+    "inclination",
+    "complement"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en"
+}

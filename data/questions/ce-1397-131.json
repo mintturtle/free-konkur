@@ -1,0 +1,20 @@
+{
+  "id": "ce-1397-131",
+  "year": 1397,
+  "number": 131,
+  "subject": "هوش مصنوعی",
+  "topic": "هوش مصنوعی",
+  "text": "دو عبارت زیر را در نظر بگیرید. $P$ یک رابطه، $f$ یک تابع، و $a$ یک شیء است. کدام‌یک جملهٔ همیشه درست است؟\n\n$\\mathrm{(i)}\\ (\\forall x\\exists y\\exists z(P(x,y,z)\\lor\\neg\\exists z\\exists u(\\neg P(x,z,u))))\\Rightarrow\\exists x\\exists y P(f(a),x,y)$\n\n$\\mathrm{(ii)}\\ \\forall x\\exists y\\exists z((P(x,y,z)\\lor\\neg\\exists z\\exists u(\\neg P(x,z,u)))\\Rightarrow\\exists x\\exists y P(f(a),x,y))$",
+  "options": [
+    "فقط (i)",
+    "فقط (ii)",
+    "هر دو",
+    "هیچ‌کدام"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

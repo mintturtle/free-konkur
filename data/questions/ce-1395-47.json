@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-47",
+  "year": 1395,
+  "number": 47,
+  "subject": "ساختمان داده",
+  "topic": "مرتبه زمانی",
+  "text": "در هر یک از رابطه‌های زیر به جای $\\square$ کدام‌یک از نمادهای $O$، $o$، $\\Theta$ یا $\\Omega$ را بگذاریم؟ بهترین پاسخ را انتخاب کنید. $$\\log\\log^* n=\\square(\\log^*\\log n)\\\\ \\sum_{i=1}^n\\sqrt i=\\square(n\\sqrt n)$$ تعریف: $\\log^*n=\\min\\{i\\ge0:\\log^{(i)}n\\le1\\}$ و $\\log^{(i)}n=\\log(\\log^{(i-1)}n)$.",
+  "options": [
+    "الف: $O$ و ب: $o$",
+    "الف: $\\Omega$ و ب: $\\Theta$",
+    "الف: $\\Theta$ و ب: $\\Omega$",
+    "الف: $o$ و ب: $\\Theta$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

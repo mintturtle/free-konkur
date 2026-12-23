@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-6",
+  "number": 6,
+  "year": 1396,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The heavy rain did not …………, so they cancelled their camping trip.",
+  "options": [
+    "emerge",
+    "evaporate",
+    "subside",
+    "collapse"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en"
+}

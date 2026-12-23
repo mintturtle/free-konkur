@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-6",
+  "number": 6,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "The business used only to make bicycles, but they’ve now ………… a range of other cycling products.",
+  "options": [
+    "diversified into",
+    "emerged from",
+    "reverted to",
+    "stemmed from"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1404-68",
+  "year": 1404,
+  "number": 68,
+  "subject": "هوش مصنوعی",
+  "topic": "جستجوی تعمیق تکراری",
+  "text": "کدام گزاره درست است؟",
+  "options": [
+    "مرتبه زمانی الگوریتم Iterative Deepening Search به‌دلیل تکرارهای متعدد، بیشتر از BFS است.",
+    "مرتبه زمانی الگوریتم Iterative Deepening Search به‌دلیل تکرارهای متعدد، بیشتر از DFS است.",
+    "مرتبه مصرف حافظه الگوریتم Iterative Deepening Search مانند BFS است، اما برخلاف BFS، جستجو با این الگوریتم کامل است.",
+    "مرتبه مصرف حافظه الگوریتم Iterative Deepening Search مانند DFS است، اما برخلاف DFS، جستجو با این الگوریتم کامل است."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

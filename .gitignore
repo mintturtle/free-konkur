@@ -1,0 +1,8 @@
+/data/computer-engineering/
+*.[pP][dD][fF]
+node_modules/
+.next/
+.env*
+*.tsbuildinfo
+test-results/
+next-env.d.ts

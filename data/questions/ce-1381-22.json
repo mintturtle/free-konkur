@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-22",
+  "year": 1381,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the text, the designer of a circuit macro ...... .",
+  "options": [
+    "customization decreases parasitics but not the stage delays",
+    "minimizes the number of stage delays prior to customization",
+    "does not necessarily have to have an understanding of the circuit topology",
+    "must be aware of the physical and electrical context of the macro within the overall design"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-6"
+}

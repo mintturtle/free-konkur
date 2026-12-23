@@ -1,0 +1,22 @@
+{
+  "id": "ce-1405-22",
+  "year": 1405,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following best expresses the writer’s opinion about the inclusion of dedicated pathways for instructions and data in Harvard architecture, mentioned in paragraph 2?",
+  "options": [
+    "He completely confirms this solution unequivocally.",
+    "He acknowledges its efficacy with some reservations.",
+    "He rejects its suitability entirely.",
+    "He remains silent on this point."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1405-25"
+}

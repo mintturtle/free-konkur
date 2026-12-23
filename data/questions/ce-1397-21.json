@@ -1,0 +1,22 @@
+{
+  "id": "ce-1397-21",
+  "year": 1397,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which of the following is true about programming languages?",
+  "options": [
+    "Many of them are no longer used.",
+    "Many of them can replace natural languages.",
+    "They are the only artificial languages ever constructed.",
+    "They are the only languages that can be used indefinitely."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1397-en-2"
+}

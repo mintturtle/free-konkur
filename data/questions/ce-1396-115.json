@@ -1,0 +1,21 @@
+{
+  "id": "ce-1396-115",
+  "year": 1396,
+  "number": 115,
+  "subject": "هوش مصنوعی",
+  "topic": "رضایت محدودیت و منطق",
+  "text": "در منطق مرتبه اول کدام عبارت «گزاره همواره درست» نیست؟",
+  "options": [
+    "$(\\exists xP(x)\\to Q)\\to(\\forall x(P(x)\\to Q))$",
+    "$((\\neg P\\to Q)\\land(P\\to R))\\to(\\neg P\\to R)$",
+    "$(\\exists x(P(x)\\to Q(x)))\\leftrightarrow(\\forall xP(x)\\to\\exists xP(x))$",
+    "$(\\forall xP(x)\\to Q)\\to(\\forall x(P(x)\\to Q))$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2,
+      4
+    ]
+  }
+}

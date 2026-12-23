@@ -1,0 +1,20 @@
+{
+  "id": "ce-1398-31",
+  "year": 1398,
+  "number": 31,
+  "subject": "ریاضی عمومی",
+  "topic": "ریاضی عمومی",
+  "text": "فرض کنید $z=x+iy$ یک عدد مختلط باشد. مقدار $\\ln\\lvert z^z\\rvert$ کدام است؟",
+  "options": [
+    "$x\\ln\\lvert z\\rvert-y\\arg z$",
+    "$y\\ln\\lvert z\\rvert+x\\arg z$",
+    "$x\\ln\\lvert z\\rvert+y\\arg z$",
+    "$y\\ln\\lvert z\\rvert-x\\arg z$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ce-1398-117",
+  "year": 1398,
+  "number": 117,
+  "subject": "هوش مصنوعی",
+  "topic": "هوش مصنوعی",
+  "text": "با داشتن پایگاه دانش $P\\Rightarrow Q\\land R$، $\neg P\\land R\\Rightarrow S$ و $Q\\Rightarrow P$، رسیدن به کدام‌یک از موارد به انجام بیش از یک مرحله از عمل ترکیب (Resolution) نیاز دارد؟",
+  "options": [
+    "$\neg P\\lor R$",
+    "$\neg Q\\lor P$",
+    "$\neg Q\\lor R$",
+    "$\neg R\\lor S\\lor Q$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  }
+}

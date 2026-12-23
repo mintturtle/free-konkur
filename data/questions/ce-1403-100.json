@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-100",
+  "year": 1403,
+  "number": 100,
+  "subject": "سیستم عامل",
+  "topic": "زمان‌بندی",
+  "text": "اثر کاروانی (Convoy effect) در کدام الگوریتم زمان‌بندی زیر اتفاق می‌افتد؟",
+  "options": [
+    "SJF",
+    "FCFS",
+    "MLFQ",
+    "Round Robin"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

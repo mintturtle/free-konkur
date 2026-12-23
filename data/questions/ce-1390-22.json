@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-22",
+  "year": 1390,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In paragraph 1 “solely” is closest in meaning to which of the following:",
+  "options": [
+    "partly",
+    "entirely",
+    "justifiably",
+    "seriously"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-140",
+  "year": 1399,
+  "number": 140,
+  "subject": "کامپایلر",
+  "topic": "گرامر و تولید کد",
+  "text": "در تولید کد میانی کدام دستور، نیاز به استفاده از عمل Back Patching نیست؟",
+  "options": [
+    "if (expression) statement",
+    "switch (expression) statement",
+    "do statement while (expression)",
+    "while (expression) do statement"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-8",
+  "year": 1381,
+  "number": 8,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to this article, software acquisition ...... .",
+  "options": [
+    "has two-dimensions concerning its problem",
+    "should not be decided by the firms themselves",
+    "has a growing impact only on the U.S. firms",
+    "has growing rate of more than $25 billion"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-3"
+}

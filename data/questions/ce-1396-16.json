@@ -1,0 +1,22 @@
+{
+  "id": "ce-1396-16",
+  "year": 1396,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the author's purpose in writing this passage?",
+  "options": [
+    "To criticize analog recording",
+    "To compare recent improvements in recording",
+    "To present the advantages of the compact disc",
+    "To support the idea of change in the music industry"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1396-en-1"
+}

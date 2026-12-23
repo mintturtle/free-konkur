@@ -1,0 +1,22 @@
+{
+  "id": "ce-1386-5",
+  "number": 5,
+  "year": 1386,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What does Mr. Bezos, Amazon’s Boss, think the company should be recognized as?",
+  "options": [
+    "A retailer.",
+    "A knitting technology.",
+    "A utility computing services.",
+    "A technology and logistics firm."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1386-en-1"
+}

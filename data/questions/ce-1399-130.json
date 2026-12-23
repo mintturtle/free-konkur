@@ -1,0 +1,19 @@
+{
+  "id": "ce-1399-130",
+  "year": 1399,
+  "number": 130,
+  "subject": "هوش مصنوعی",
+  "topic": "جست‌وجو و منطق",
+  "text": "اگر $P(Test\\mid Disease)=0.9$، $P(\\neg Test\\mid\\neg Disease)=0.9$ و $P(Disease)=0.001$، کدام گزینه مقدار تقریبی $P(Disease\\mid Test)$ را نشان می‌دهد؟",
+  "options": [
+    "۰٫۰۰۴",
+    "۰٫۰۴",
+    "۰٫۸",
+    "۰٫۰۸"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [],
+    "scoring": "removed"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ce-1405-46",
+  "year": 1405,
+  "number": 46,
+  "subject": "نظریه زبان‌ها و ماشین‌ها",
+  "topic": "ماشین پشته‌ای",
+  "text": "برای پذیرش زبان $L=\\{a^ib^jc^k\\mid i+k=j,\\ i,j,k\\ge0\\}$ ماشین پذیرنده پشته‌ای PDA زیر طراحی شده است. برای آنکه این PDA به درستی پذیرنده زبان L باشد، کدام‌یک از شرایط زیر لازم و کافی است؟\nشروع در s و حالت نهایی q. گذارها به شکل ورودی، برداشت/افزودن هستند.\n$s\\xrightarrow{a,\\varepsilon/a}s,\\quad s\\xrightarrow{\\varepsilon,\\varepsilon/\\varepsilon}p$\n$p\\xrightarrow{b,a/\\varepsilon}p,\\quad p\\xrightarrow{b,\\varepsilon/b}p,\\quad p\\xrightarrow{\\varepsilon,\\varepsilon/\\varepsilon}q,\\quad q\\xrightarrow{c,b/\\varepsilon}q$",
+  "options": [
+    "حداقل یکی از مسیرهای محاسبه در این ماشین پس از خواندن تمام ورودی به حالت نهایی و پشته خالی برسد.",
+    "حداقل یکی از مسیرهای محاسبه در این ماشین پس از خواندن تمام ورودی به حالت نهایی برسد.",
+    "تمام مسیرهای محاسبه در این ماشین پس از خواندن تمام ورودی به حالت نهایی برسد.",
+    "حداقل یکی از مسیرهای محاسبه در این ماشین به حالتی با پشته خالی برسد."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

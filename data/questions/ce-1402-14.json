@@ -1,0 +1,23 @@
+{
+  "id": "ce-1402-14",
+  "year": 1402,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, which sentence is True?",
+  "options": [
+    "Grammatical characteristics of a word can be used to provide the morphology of code inserted in front of each word.",
+    "The morphological information for each of the stem words can help to reduce the size of lexicon.",
+    "All derivatives of a word in the language are placed in the lexicon.",
+    "A word is kept in the lexicon along with its associated code."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2,
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-1"
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="224" viewBox="0 0 440 224" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>گذرگاه n بیتی از R1 به R2 است. سیگنال P مدار کنترل به Load ثبات R2 متصل است و هر دو ثبات و مدار کنترل کلاک مشترک دارند.</title>
+<rect x="16" y="54" width="112" height="64" fill="white"/>
+<rect x="232" y="57" width="104" height="54" fill="white"/>
+<text x="284.0" y="90.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">R₂</text>
+<rect x="232" y="156" width="104" height="54" fill="white"/>
+<text x="284.0" y="189.0" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">R₁</text>
+<path d="M72 54V24H407M380 24V183H336M380 84H336M128 84H232M284 156V111M278 118L284 111L290 118M276 140L292 127M66 54l6 8 6 -8M336 78l-8 6 8 6M336 177l-8 6 8 6M225 78l7 6 -7 6" />
+<text x="72" y="82" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Control</text>
+<text x="72" y="102" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Circuit</text>
+<text x="148" y="103" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">P</text>
+<text x="199" y="74" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Load</text>
+<text x="304" y="142" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">n</text>
+<text x="412" y="44" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">CLK</text>
+</svg>

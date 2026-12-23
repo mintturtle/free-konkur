@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-13",
+  "year": 1381,
+  "number": 13,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is the main difference between typical standards processes and the Internet process?",
+  "options": [
+    "The roles of typical standards processes continue to grow. This is not true for the Internet process.",
+    "Typical standards processes use the trail and error approach. This is not true for the Internet process.",
+    "Typical standards processes form decisions first, and then proceed to implement them. This is not true for the Internet process.",
+    "Typical standards processes are independent of the resolution of decision issues. This is not true for the Internet process."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-4"
+}

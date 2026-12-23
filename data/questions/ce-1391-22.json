@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-22",
+  "year": 1391,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following can be inferred from the passage?",
+  "options": [
+    "Cloud computing relies on the electricity grid.",
+    "Cloud computing owes its advent to the Internet.",
+    "Cloud computing will replace all other forms of computing.",
+    "Cloud computing has increased the complexity of data processing tasks."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-2"
+}

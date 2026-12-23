@@ -1,0 +1,20 @@
+{
+  "id": "ce-1403-61",
+  "year": 1403,
+  "number": 61,
+  "subject": "طراحی الگوریتم",
+  "topic": "تحلیل بازگشتی",
+  "text": "تابع بازگشتی زیر را در نظر بگیرید. برای $n\\ge3$، کدام گزینه بهترین کاندید برای $f(n)$ است؟\n```c\nint f(int n) {\n  if (n == 0 || n == 1) return n + 1;\n  if (n == 2) return 4;\n  return f(n - 1) + 2 * f(n - 2) + f(n - 3);\n}\n```",
+  "options": [
+    "$f(n)\\le2^n$",
+    "$f(n)\\le3^n$",
+    "$f(n)\\le2^{n+1}$",
+    "$f(n)\\le4^n$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

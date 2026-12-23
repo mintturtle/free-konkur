@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-25",
+  "year": 1401,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The word “outcome” in paragraph 4 means ----------.",
+  "options": [
+    "consequence",
+    "motivation",
+    "observation",
+    "consideration"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-2"
+}

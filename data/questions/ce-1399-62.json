@@ -1,0 +1,20 @@
+{
+  "id": "ce-1399-62",
+  "year": 1399,
+  "number": 62,
+  "subject": "مدار منطقی",
+  "topic": "مدارهای دیجیتال",
+  "text": "فرض کنید تابع $f(a,b,c,d)=\\sum m(0,1,4,7,11,15)+d(5)$ داده شده است. در این تابع کدام گزینه Essential Prime Implicantها را نشان می‌دهد؟",
+  "options": [
+    "$\\bar a\\bar c,acd$",
+    "$\\bar a\\bar c,bcd,acd$",
+    "$\\bar a\\bar c,\\bar a\\bar bd,bcd$",
+    "$\\bar a\\bar c,\\bar a\\bar bd,bcd,acd$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

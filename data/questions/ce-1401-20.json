@@ -1,0 +1,22 @@
+{
+  "id": "ce-1401-20",
+  "year": 1401,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Following the passage, which one is correct?",
+  "options": [
+    "The search results of search engine are listed based on the size of each result's text corpus.",
+    "A customized search engine provides the results following the past selected results of the user.",
+    "An algorithm is used to bubble the search engine's results.",
+    "A search engine with a customized results are more popular."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1401-en-1"
+}

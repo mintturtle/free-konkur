@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-109",
+  "year": 1396,
+  "number": 109,
+  "subject": "پایگاه داده",
+  "topic": "جبر و حساب رابطه‌ای",
+  "text": "عبارت جبر رابطه‌ای «عنوان کتاب‌هایی از انتشارات wiley که توسط هیچ عضوی امانت گرفته نشده» معادل کدام است؟ کتاب‌ها Book(ISBN, Title, Author, Publisher)، اعضا Member(MID, Name, MDate) و امانت کتاب Borrow(MID, ISBN, BDate, Duration) هستند.",
+  "options": [
+    "$\\pi_{Title}(\\sigma_{Publisher='wiley'}(Book))-\\pi_{ISBN}(Borrow)$",
+    "$\\pi_{Title,ISBN}(\\sigma_{Publisher='wiley'}(Book))\\div\\pi_{ISBN}(Borrow)$",
+    "$\\pi_{Title}((\\pi_{ISBN,MID}(Borrow)\\div\\pi_{MID}(Member))\\bowtie Borrow)$",
+    "$\\pi_{Title}((\\pi_{ISBN}(\\sigma_{Publisher='wiley'}(Book))-\\pi_{ISBN}(Borrow))\\bowtie Book)$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  }
+}

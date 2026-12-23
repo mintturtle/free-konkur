@@ -1,0 +1,22 @@
+{
+  "id": "ce-1381-17",
+  "year": 1381,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Why the public has decided to become technical about computers?",
+  "options": [
+    "Because of its ability to control a micro-world.",
+    "Partly, because of the economic pressures favoring open systems.",
+    "Because a mass culture of technical literacy is being born.",
+    "Only because of stalwart marketing of awkward software by Microsoft."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1381-en-5"
+}

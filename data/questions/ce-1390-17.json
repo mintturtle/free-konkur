@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-17",
+  "year": 1390,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is said about the over 100 aircraft incidents in the past 15 years?",
+  "options": [
+    "They may have taken place during takeoff and landing.",
+    "They may have been caused by the damage to the radio systems.",
+    "They were proved to have been caused by the passengers’ portable computers.",
+    "They were suspected to have resulted from electromagnetic interference."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-24",
+  "year": 1392,
+  "number": 24,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "VoIP users",
+  "options": [
+    "may not get the same voice quality all the time.",
+    "may only make long-distance calls.",
+    "cannot call traditional phones.",
+    "have to use walkie-talkie-like devices."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-2"
+}

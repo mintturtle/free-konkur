@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-14",
+  "year": 1403,
+  "number": 14,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to paragraph 2, Dr. Cohen ………… .",
+  "options": [
+    "first made his research public by publishing it in a scientific journal",
+    "made his findings known to an international audience in 1984",
+    "made his findings known to an international audience at National Computer Security Conference",
+    "first made his research public at the International Federation for Information Processing Computer Security Conference"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-1"
+}

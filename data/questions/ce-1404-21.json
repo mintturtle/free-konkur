@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-21",
+  "year": 1404,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Which of the following techniques is used in paragraph 1?",
+  "options": [
+    "Definition",
+    "Statistics",
+    "Cause and effect",
+    "Rhetorical question"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-3"
+}

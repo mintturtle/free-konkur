@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-7",
+  "number": 7,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "As we traveled to college for the first time, the family car was laden with books, clothing, …………, and other necessities.",
+  "options": [
+    "warehouses",
+    "amenities",
+    "fragments",
+    "appliances"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

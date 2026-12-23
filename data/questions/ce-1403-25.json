@@ -1,0 +1,22 @@
+{
+  "id": "ce-1403-25",
+  "year": 1403,
+  "number": 25,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage provides sufficient information to answer which of the following questions?\nI. Where was computer first invented?\nII. In which decade was ERA established?\nIII. How many of the US companies’ staff held electrical engineering degrees?",
+  "options": [
+    "Only I",
+    "Only II",
+    "Only III",
+    "II and III"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1403-en-3"
+}

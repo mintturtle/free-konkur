@@ -1,0 +1,20 @@
+{
+  "id": "ce-1395-31",
+  "year": 1395,
+  "number": 31,
+  "subject": "ریاضی مهندسی",
+  "topic": "سری فوریه",
+  "text": "اگر به ازای $-\\pi<x<\\pi$، $x=-2\\sum_{n=1}^\\infty\\frac{(-1)^n}{n}\\sin(nx)$ و $x^3=-2\\sum_{n=1}^\\infty(\\frac{\\pi^2}{n}-\\frac6{n^3})(-1)^n\\sin(nx)$ باشد، با استفاده از ضرب داخلی این دو تابع، حاصل $\\sum_{n=1}^\\infty\\frac1{n^4}$ کدام است؟",
+  "options": [
+    "$\\frac{\\pi^4}{60}$",
+    "$\\frac{\\pi^4}{90}$",
+    "$\\frac{\\pi^4}{120}$",
+    "$\\frac{\\pi^2}{90}$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      2
+    ]
+  }
+}

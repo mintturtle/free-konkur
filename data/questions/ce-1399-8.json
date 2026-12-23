@@ -1,0 +1,21 @@
+{
+  "id": "ce-1399-8",
+  "number": 8,
+  "year": 1399,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Experienced Iditarod runners tried to ………… Gary Paulsen from competing in the grueling Alaska race, but they were not successful. The writer and his team of sled dogs nearly perished during the race.",
+  "options": [
+    "elicit",
+    "derive",
+    "snatch",
+    "dissuade"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en"
+}

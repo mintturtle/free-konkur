@@ -1,0 +1,22 @@
+{
+  "id": "ce-1392-22",
+  "year": 1392,
+  "number": 22,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What is said about VoIP?",
+  "options": [
+    "Interoperability between different providers is guaranteed.",
+    "It is more reliable than traditional phones.",
+    "It generally requires the use of a PC.",
+    "Not all providers provide an emergency service."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1392-en-2"
+}

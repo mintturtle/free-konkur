@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-16",
+  "year": 1390,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage is mainly about",
+  "options": [
+    "a new regulation for all airlines.",
+    "the defects of electronic devices.",
+    "effective safety measures for air travel.",
+    "a possible cause of aircraft crashes."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-1"
+}

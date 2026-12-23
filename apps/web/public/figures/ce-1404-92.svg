@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="212" viewBox="0 0 410 212" font-family="Arial,sans-serif" stroke="#153e3b" fill="none" stroke-width="2" stroke-linejoin="round"><title>گره میانی به B از طریق NMOS با گیت A و به نقیض D از طریق PMOS با گیت A وصل است. خروجی به این گره از طریق NMOS با گیت D و به B از طریق PMOS با گیت D متصل است.</title>
+<path d="M57 88h20v-18h40v18h20M77 64h40M97 34V64" />
+<text x="97" y="27" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<path d="M57 190h20v-18h40v18h20M77 166h40M97 136V158" />
+<circle cx="97" cy="162" r="4" fill="white"/>
+<text x="97" y="129" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">A</text>
+<path d="M195 88h20v-18h40v18h20M215 64h40M235 34V64" />
+<text x="235" y="27" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D</text>
+<path d="M195 190h20v-18h40v18h20M215 166h40M235 136V158" />
+<circle cx="235" cy="162" r="4" fill="white"/>
+<text x="235" y="129" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D</text>
+<path d="M137 88H195M166 88V190H137M275 88H355M305 88V190H275" />
+<circle cx="166" cy="88" r="3" fill="#153e3b"/>
+<circle cx="305" cy="88" r="3" fill="#153e3b"/>
+<text x="43" y="93" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B</text>
+<text x="43" y="195" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">D̅</text>
+<text x="181" y="195" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">B</text>
+<text x="374" y="93" text-anchor="middle" fill="#153e3b" stroke="none" font-size="16">Out</text>
+</svg>

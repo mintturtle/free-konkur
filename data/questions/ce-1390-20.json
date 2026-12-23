@@ -1,0 +1,22 @@
+{
+  "id": "ce-1390-20",
+  "year": 1390,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "It can be inferred from the passage that the author",
+  "options": [
+    "has overestimated the danger of electromagnetic interference.",
+    "has over looked the importance of passenger satis faction.",
+    "regards it as unreasonable to exercise a total ban on using portable electronic devices during flights.",
+    "is in favor of prohibiting passengers’ use of electronic devices completely."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1390-en-1"
+}

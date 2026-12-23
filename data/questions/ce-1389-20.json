@@ -1,0 +1,22 @@
+{
+  "id": "ce-1389-20",
+  "year": 1389,
+  "number": 20,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "According to the passage, the electronic circuit ………….",
+  "options": [
+    "substituted the relay as a computer component",
+    "contained speedy relays",
+    "was first developed by Aiken",
+    "was made long before the relay computers"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1389-en-1"
+}

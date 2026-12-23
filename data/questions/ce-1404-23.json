@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-23",
+  "year": 1404,
+  "number": 23,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "What does paragraph 3 mainly discuss?",
+  "options": [
+    "The difficulty of constructing quantum computers",
+    "Competing models of computation using quantum technology",
+    "The last challenge to overcome in building quantum computers",
+    "Qubit efficiency and a ground-breaking solution to its optimum realization"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-3"
+}

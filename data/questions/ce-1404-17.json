@@ -1,0 +1,22 @@
+{
+  "id": "ce-1404-17",
+  "year": 1404,
+  "number": 17,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The invention known as the abacus was probably a ………….",
+  "options": [
+    "device",
+    "formula",
+    "game",
+    "sub-discipline"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1404-en-2"
+}

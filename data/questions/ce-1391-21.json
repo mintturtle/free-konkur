@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-21",
+  "year": 1391,
+  "number": 21,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "In cloud computing,",
+  "options": [
+    "data is stored locally, whereas other resources are provided via web browsers.",
+    "end-users are responsible for finding the systems that provide remote services.",
+    "the programs which are made available typically reside on remote computers.",
+    "models of the software system are delivered through scalable service providers."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-2"
+}

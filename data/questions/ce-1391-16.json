@@ -1,0 +1,22 @@
+{
+  "id": "ce-1391-16",
+  "year": 1391,
+  "number": 16,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "The passage is mainly about",
+  "options": [
+    "the loss of jobs in the software industry.",
+    "the rise and fall of the computer programmer.",
+    "job outlook for software engineers and programmers.",
+    "job descriptions for software engineers and programmers."
+  ],
+  "answer": {
+    "status": "preliminary",
+    "correct": [
+      3
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1391-en-1"
+}

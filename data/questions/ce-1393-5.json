@@ -1,0 +1,21 @@
+{
+  "id": "ce-1393-5",
+  "number": 5,
+  "year": 1393,
+  "subject": "زبان انگلیسی",
+  "topic": "واژگان",
+  "text": "Richard is so ………… that his diet consists almost exclusively of catfish and chicken liver-the two most inexpensive foods in the store.",
+  "options": [
+    "frugal",
+    "timid",
+    "selective",
+    "astute"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  },
+  "language": "en"
+}

@@ -1,0 +1,81 @@
+<svg width="353pt" height="179pt"
+ viewBox="0.00 0.00 353.00 179.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 175)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-175 349,-175 349,4 -4,4"/>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="none" stroke="black" points="54,-90 0,-90 0,-54 54,-54 54,-90"/>
+<text text-anchor="middle" x="27" y="-68.3" font-family="Times,serif" font-size="14.00">A</text>
+</g>
+<!-- R -->
+<g id="node3" class="node">
+<title>R</title>
+<polygon fill="none" stroke="black" points="127,-144 100,-126 127,-108 154,-126 127,-144"/>
+<text text-anchor="middle" x="127" y="-122.3" font-family="Times,serif" font-size="14.00">R</text>
+</g>
+<!-- A&#45;&#45;R -->
+<g id="edge1" class="edge">
+<title>A&#45;&#45;R</title>
+<path fill="none" stroke="black" d="M54,-86.33C72.49,-96.52 96.62,-109.81 111.72,-118.13"/>
+<text text-anchor="middle" x="77" y="-104.8" font-family="Times,serif" font-size="14.00">1</text>
+</g>
+<!-- a₀ -->
+<g id="node4" class="node">
+<title>a₀</title>
+<ellipse fill="none" stroke="black" cx="127" cy="-72" rx="27" ry="18"/>
+<text text-anchor="middle" x="127" y="-68.3" font-family="Times,serif" font-size="14.00">a₀</text>
+</g>
+<!-- A&#45;&#45;a₀ -->
+<g id="edge3" class="edge">
+<title>A&#45;&#45;a₀</title>
+<path fill="none" stroke="black" d="M54,-72C68.18,-72 85.68,-72 99.87,-72"/>
+</g>
+<!-- a₁ -->
+<g id="node5" class="node">
+<title>a₁</title>
+<ellipse fill="none" stroke="black" cx="127" cy="-18" rx="27" ry="18"/>
+<text text-anchor="middle" x="127" y="-14.3" font-family="Times,serif" font-size="14.00">a₁</text>
+</g>
+<!-- A&#45;&#45;a₁ -->
+<g id="edge4" class="edge">
+<title>A&#45;&#45;a₁</title>
+<path fill="none" stroke="black" d="M54,-57.67C70.22,-48.73 90.79,-37.4 105.78,-29.14"/>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="none" stroke="black" points="254,-144 200,-144 200,-108 254,-108 254,-144"/>
+<text text-anchor="middle" x="227" y="-122.3" font-family="Times,serif" font-size="14.00">B</text>
+</g>
+<!-- b₀ -->
+<g id="node6" class="node">
+<title>b₀</title>
+<ellipse fill="none" stroke="black" cx="318" cy="-153" rx="27" ry="18"/>
+<text text-anchor="middle" x="318" y="-149.3" font-family="Times,serif" font-size="14.00">b₀</text>
+</g>
+<!-- B&#45;&#45;b₀ -->
+<g id="edge5" class="edge">
+<title>B&#45;&#45;b₀</title>
+<path fill="none" stroke="black" d="M254.22,-133.95C266.53,-137.69 281.09,-142.11 293.09,-145.75"/>
+</g>
+<!-- b₁ -->
+<g id="node7" class="node">
+<title>b₁</title>
+<ellipse fill="none" stroke="black" cx="318" cy="-99" rx="27" ry="18"/>
+<text text-anchor="middle" x="318" y="-95.3" font-family="Times,serif" font-size="14.00">b₁</text>
+</g>
+<!-- B&#45;&#45;b₁ -->
+<g id="edge6" class="edge">
+<title>B&#45;&#45;b₁</title>
+<path fill="none" stroke="black" d="M254.22,-118.05C266.53,-114.31 281.09,-109.89 293.09,-106.25"/>
+</g>
+<!-- R&#45;&#45;B -->
+<g id="edge2" class="edge">
+<title>R&#45;&#45;B</title>
+<path fill="none" stroke="black" d="M154,-126C168.18,-126 185.68,-126 199.87,-126"/>
+<text text-anchor="middle" x="177" y="-129.8" font-family="Times,serif" font-size="14.00">1</text>
+</g>
+</g>
+</svg>

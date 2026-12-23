@@ -1,0 +1,22 @@
+{
+  "id": "ce-1402-11",
+  "year": 1402,
+  "number": 11,
+  "subject": "زبان انگلیسی",
+  "topic": "درک مطلب",
+  "text": "Based on the passage, which one is NOT true?",
+  "options": [
+    "An incorrect word is replaced by a set of correct words which are close to the incorrect one.",
+    "Once a word is found in the lexicon, it indicates that the word is correct.",
+    "There is no way to find concatenated words using the lexicon.",
+    "Concatenated words cannot be recognized by the software."
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      4
+    ]
+  },
+  "language": "en",
+  "passageId": "ce-1402-en-1"
+}

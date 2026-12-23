@@ -1,0 +1,20 @@
+{
+  "id": "ce-1400-31",
+  "year": 1400,
+  "number": 31,
+  "subject": "ریاضی عمومی",
+  "topic": "حد",
+  "text": "اگر $\\lim_{x\\to0}(\\cos x+ax^2)^{\\frac1{x-\\sin x}}=A$ و $A$ عددی کران‌دار باشد، مقدار $a+A$ کدام است؟",
+  "options": [
+    "$\\frac32$",
+    "$1$",
+    "$\\frac34$",
+    "$\\frac12$"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      1
+    ]
+  }
+}

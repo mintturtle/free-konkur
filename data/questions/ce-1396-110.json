@@ -1,0 +1,20 @@
+{
+  "id": "ce-1396-110",
+  "year": 1396,
+  "number": 110,
+  "subject": "پایگاه داده",
+  "topic": "جبر و حساب رابطه‌ای",
+  "text": "کدام عبارت حساب رابطه‌ای معادل «نام دانشجویانی که تمام دروس ۴ واحدی را اخذ کرده‌اند» است؟ STX روی ST(STID, STName, …)، COX روی CO(COID, COName, Credit, …)، و STCOX روی STCO(STID, COID, Semester, Grade) تعریف شده‌اند.",
+  "options": [
+    "STX.STName WHERE FORALL COX (COX.Credit=4 AND EXISTS STCOX (STCOX.STID=STX.STID AND STCOX.COID=COX.COID))",
+    "STX.STName WHERE FORALL COX (COX.Credit!=4 OR NOT EXISTS STCOX (STCOX.STID=STX.STID AND STCOX.COID=COX.COID))",
+    "STX.STName WHERE NOT EXISTS COX (COX.Credit=4 AND NOT EXISTS STCOX (STCOX.STID=STX.STID AND STCOX.COID=COX.COID))",
+    "STX.STName WHERE EXISTS STCOX (STCOX.STID=STX.STID AND EXISTS COX (COX.COID=STCOX.COID AND COX.Credit=4))"
+  ],
+  "answer": {
+    "status": "final",
+    "correct": [
+      3
+    ]
+  }
+}
