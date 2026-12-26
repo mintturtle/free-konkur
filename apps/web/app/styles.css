@@ -65,6 +65,10 @@ nav,
 nav {
   padding-bottom: 22px;
 }
+nav .fui-Badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
 nav .fui-Badge,
 header button:last-child {
   margin-inline-start: auto;
@@ -412,9 +416,6 @@ pre {
 .topics button,
 h1 {
   overflow-wrap: anywhere;
-}
-.topics .fui-Badge {
-  margin-inline-start: auto;
 }
 @media (max-width: 820px) {
   .tools {
