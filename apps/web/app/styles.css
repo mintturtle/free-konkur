@@ -988,3 +988,43 @@ form button[type="submit"] {
     font-size: 25px;
   }
 }
+.report-row,
+.report-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.report-row {
+  justify-content: space-between;
+}
+.report-editor {
+  display: grid;
+  gap: 12px;
+  padding: 3px;
+}
+.report-editor small {
+  color: var(--colorNeutralForeground2);
+}
+.report-editor img {
+  width: 112px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: var(--colorNeutralBackground3);
+}
+.report-editor [role="alert"] {
+  color: var(--colorPaletteRedForeground1);
+}
+.report-sent {
+  position: fixed;
+  bottom: 24px;
+  inset-inline: 16px;
+  margin: auto;
+  width: fit-content;
+  z-index: 1000;
+  background: var(--colorNeutralBackground1);
+  padding: 14px 20px;
+  box-shadow: var(--shadow16);
+  border-radius: 10px;
+}

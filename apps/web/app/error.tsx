@@ -1,4 +1,5 @@
 "use client";
+import { BugReport } from "./bug-report";
 import { Button } from "@fluentui/react-components";
 export default function ErrorPage({ reset }: { reset: () => void }) {
   return (
@@ -8,6 +9,7 @@ export default function ErrorPage({ reset }: { reset: () => void }) {
       <Button appearance="primary" onClick={reset}>
         تلاش دوباره
       </Button>
+      <BugReport screen="error" />
     </section>
   );
 }

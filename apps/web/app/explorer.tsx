@@ -1,4 +1,5 @@
 "use client";
+import { BugReport } from "./bug-report";
 import { Logo } from "./logo";
 import { CopyQuestion } from "./copy-question";
 import { useState, useEffect } from "react";
@@ -429,7 +430,10 @@ export function Explorer({
         <section
           className={`content variant-${variation} ${selecting ? "selecting" : ""}`}
         >
-          <div className="crumb">کارشناسی ارشد　 /　 مهندسی کامپیوتر</div>
+          <div className="report-row">
+            <div className="crumb">کارشناسی ارشد　 /　 مهندسی کامپیوتر</div>
+            <BugReport screen="bank" />
+          </div>
           <h1>
             {current === "shared"
               ? "مجموعه اشتراکی"

@@ -1,3 +1,4 @@
+import { registerBugReports } from "./bug-reports";
 import { registerCollections } from "./collections";
 import Fastify from "fastify";
 import limit from "@fastify/rate-limit";
@@ -8,6 +9,7 @@ export function buildApi() {
   const app = Fastify();
   app.register(limit, { max: 120, timeWindow: "1 minute" });
   registerCollections(app);
+  registerBugReports(app);
   const subject = sql<string>`${q.body}->>'subject'`;
   const topic = sql<string>`${q.body}->>'topic'`;
   const year = sql<number>`(${q.body}->>'year')::int`;

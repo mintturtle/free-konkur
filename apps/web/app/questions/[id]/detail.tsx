@@ -1,4 +1,5 @@
 "use client";
+import { BugReport } from "../../bug-report";
 import { Logo } from "../../logo";
 import { CopyQuestion } from "../../copy-question";
 import { useState } from "react";
@@ -54,6 +55,7 @@ export function Detail({
           <Logo />
         </a>
         <a href="/">بانک سوالات</a>
+        <BugReport screen={q.id} />
       </div>
       <div className="crumb">
         کارشناسی ارشد · مهندسی کامپیوتر ·{" "}

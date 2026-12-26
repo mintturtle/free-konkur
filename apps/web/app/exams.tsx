@@ -1,4 +1,5 @@
 import { CopyQuestion } from "./copy-question";
+import { BugReport } from "./bug-report";
 import { useEffect, useState } from "react";
 import {
   Button,
@@ -157,7 +158,10 @@ export function Exams({
   if (!attempt)
     return (
       <div className="exam">
-        {back}
+        <div className="report-row">
+          {back}
+          <BugReport screen="exam" />
+        </div>
         <h1>{source.items ? "ساخت آزمون" : "آزمون‌ها"}</h1>
         <div className="exam-grid">
           <section className="exam-box">
@@ -326,6 +330,7 @@ export function Exams({
           </Button>
         )}
         <strong>{a.title}</strong>
+        <BugReport screen="exam" />
         {result ? (
           <strong>درصد تمرینی · {percent(a)}</strong>
         ) : (

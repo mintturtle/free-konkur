@@ -70,3 +70,16 @@ With the seeded application running on port 3000 and Chrome installed, run `pnpm
 - Store shared texts once under `data/passages`. The local importer resolves each passageId, includes the passage in search and embeds it in each API result. Printing groups consecutive references to the same passage.
 - Publish standalone diagrams under `apps/web/public/figures` with a site-relative path and descriptive alt text. Keep private materials outside these directories.
 - For final keys, use an empty correct array only for removed questions. The scoring field can also indicate positive-only credit. Multiple entries in correct are accepted alternatives.
+
+## Bug reports
+
+Use **گزارش اشکال** to send a description and optionally attach or paste up to three screenshots (5 MiB combined). Drafts stay in memory while the reporting component remains mounted. The API records the screen or question ID and browser family and major version. Reports are anonymous and may contain sensitive user-provided content.
+
+Only database operators can read reports. The API removes reports older than 30 days at startup and hourly. To review recent submissions without printing the image data, run this query in a private PostgreSQL session.
+
+```sql
+SELECT created_at, id, payload->>'screen' AS screen,
+       payload->>'browser' AS browser, payload->>'description' AS description,
+       jsonb_array_length(payload->'screenshots') AS images
+FROM bug_reports ORDER BY created_at DESC LIMIT 20;
+```
