@@ -86,18 +86,23 @@ FROM bug_reports ORDER BY created_at DESC LIMIT 20;
 
 ## Production deployment
 
-After checks pass on the current `main` commit, GitHub Actions advances
-`production` and connects to the VPS over SSH. The deployment job waits for
-the server to build and start the release, verifies the web and API container
-revisions, then checks the public homepage and question API. A failed deployment
-leaves the workflow red. Re-run the failed job to retry the current release.
+GitHub Actions tests the API, builds Next.js with the production API route,
+and validates a release archive containing the built site, API sources, lockfile,
+and tracked question bank. Pushes to `main` send that artifact over SSH to the
+VPS. Use **Run workflow** on `main` with **deploy** unchecked to validate the
+archive on the server without starting a release. Pull requests only run checks.
 
-The GitHub `production` environment is restricted to `main`. Its secrets are
+The `production` environment is restricted to `main`. Its secrets are
 `DEPLOY_HOST` (public hostname), `DEPLOY_HOST_KEY` (pinned SSH host key type
-and public key), and `DEPLOY_KEY` (dedicated SSH private key). The matching
-public key for `fk-deploy` is restricted to running the operator-installed
-`deploy/ci-deploy.sh` via sudo without arguments. The script accepts the
-expected commit on stdin and starts `free-konkur-deploy.service` only for
-the current production revision. Keep both deployment scripts and the unit
-root-owned and update them separately from application releases. No polling
-timer is required.
+and public key), and `DEPLOY_KEY` (dedicated SSH private key). Restrict the
+matching public key for `fk-deploy` to running the operator-installed
+`deploy/receive.py` via sudo without arguments.
+
+The receiver checks the checksum, archive contents and host-approved runtime
+Dockerfile and Compose file. It serializes activation under `/opt/free-konkur`.
+Keep `activate.sh`, `deploy/Dockerfile.runtime`, `compose.production.yaml` and
+the receiver root-owned. Install changes to these host files separately before
+deploying. The server builds a runtime image without recompiling Next.js,
+seeds the database, and checks both containers and HTTP endpoints. Failed
+startup restores the previous containers. CI also checks the public homepage
+and question API. Re-run a failed deployment job to retry the current release.
