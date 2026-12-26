@@ -30,9 +30,11 @@ jobs:
       - run: pnpm seed
       - run: TEST_PILOT=1 pnpm test
       - run: pnpm build
-  promote:
+  deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: test
+    environment: production
+    timeout-minutes: 25
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -43,8 +45,30 @@ jobs:
         with:
           fetch-depth: 0
       - name: Promote the verified revision
+        id: promote
         run: |
           git fetch origin refs/heads/main
           if [ "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA" ]; then
             git push origin "$GITHUB_SHA:refs/heads/production"
+            echo "current=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Deploy to VPS and verify running revision
+        if: steps.promote.outputs.current == 'true'
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+          DEPLOY_HOST_KEY: ${{ secrets.DEPLOY_HOST_KEY }}
+        run: |
+          umask 077
+          dir=$(mktemp -d)
+          trap 'rm -rf "$dir"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$dir/key"
+          printf 'production %s\n' "$DEPLOY_HOST_KEY" > "$dir/known_hosts"
+          ssh -T -i "$dir/key" -o BatchMode=yes -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=yes -o HostKeyAlias=production \
+            -o UserKnownHostsFile="$dir/known_hosts" -o ConnectTimeout=20 \
+            -o ServerAliveInterval=15 -o ServerAliveCountMax=8 \
+            "fk-deploy@$DEPLOY_HOST" <<< "$GITHUB_SHA"
+          curl -fsS --retry 3 --max-time 20 "https://$DEPLOY_HOST/" >/dev/null
+          curl -fsS --retry 3 --max-time 20 "https://$DEPLOY_HOST/v1/questions?year=1405" |
+            python3 -c 'import json, sys; sys.exit(not json.load(sys.stdin)["total"] > 0)'

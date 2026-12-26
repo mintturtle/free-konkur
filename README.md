@@ -83,3 +83,21 @@ SELECT created_at, id, payload->>'screen' AS screen,
        jsonb_array_length(payload->'screenshots') AS images
 FROM bug_reports ORDER BY created_at DESC LIMIT 20;
 ```
+
+## Production deployment
+
+After checks pass on the current `main` commit, GitHub Actions advances
+`production` and connects to the VPS over SSH. The deployment job waits for
+the server to build and start the release, verifies the web and API container
+revisions, then checks the public homepage and question API. A failed deployment
+leaves the workflow red. Re-run the failed job to retry the current release.
+
+The GitHub `production` environment is restricted to `main`. Its secrets are
+`DEPLOY_HOST` (public hostname), `DEPLOY_HOST_KEY` (pinned SSH host key type
+and public key), and `DEPLOY_KEY` (dedicated SSH private key). The matching
+public key for `fk-deploy` is restricted to running the operator-installed
+`deploy/ci-deploy.sh` via sudo without arguments. The script accepts the
+expected commit on stdin and starts `free-konkur-deploy.service` only for
+the current production revision. Keep both deployment scripts and the unit
+root-owned and update them separately from application releases. No polling
+timer is required.
