@@ -125,3 +125,16 @@ test("typing a second choice keeps the first and applies OR per field", async ({
   await expect(page.locator(".question-row")).toHaveCount(1);
   await expect(page.locator(".collapse")).toHaveText("سوال ۶۱");
 });
+
+test("year filter stays open for consecutive selections", async ({ page }) => {
+  await page.goto("http://localhost:3000/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "فیلترها", exact: true }).click();
+  const year = page.getByLabel("سال آزمون", { exact: true });
+  await year.fill("1405");
+  await page.getByRole("menuitemcheckbox", { name: "۱۴۰۵" }).click();
+  await page.getByRole("menuitemcheckbox", { name: "۱۴۰۴" }).click();
+  await expect(year).toHaveAttribute("aria-expanded", "true");
+  await expect(page.locator(".filter-chip")).toHaveCount(2);
+  await page.keyboard.press("Escape");
+  await expect(year).toHaveAttribute("aria-expanded", "false");
+});

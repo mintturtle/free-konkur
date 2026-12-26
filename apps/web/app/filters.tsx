@@ -65,7 +65,6 @@ function Picker({
         onOptionSelect={(_, d) => {
           select(d.selectedOptions);
           setTyped("");
-          setOpen(false);
         }}
       >
         {matches.map((item) => (
