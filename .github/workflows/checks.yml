@@ -40,6 +40,8 @@ jobs:
       group: production-promotion
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Promote the verified revision
         run: |
           git fetch origin refs/heads/main
